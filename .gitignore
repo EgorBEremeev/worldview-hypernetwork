@@ -13,6 +13,7 @@ dist/
 build/
 .DS_Store
 Thumbs.db
+
 # local input and potentially restricted material; public releases are explicit
 /data/raw/*
 !/data/raw/README.md
@@ -36,3 +37,6 @@ conversations*.json
 /ard/seminar/messages.json
 /ard/seminar/preceding-messages.json
 /ard/seminar/manifest.json
+
+# binaries
+.zip
