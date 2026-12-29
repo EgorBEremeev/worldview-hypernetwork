@@ -10,12 +10,12 @@ research_program:
   canonical_registry: docs/program/worldview-hypernetwork-hypotheses-v1.0.yaml
   manifests: docs/program/baseline-manifest.json
 ard:
-  status: awaiting_export
-  scope: full_seminar_pairs_and_preceding_category_summary
-  reason: 'Запрошен исходный экспорт чата; подготовлен локальный инструмент извлечения.'
+  status: seminar_notes_available
+  scope: single_seminar_notes_and_separate_category_summary
+  seminar_notes: 'ard/seminar/2026-12-28 - Kick-off seminar.md'
   raw_pairs_available: false
   glossary_available: false
-  next: await_author_original_export_and_review
+  next: await_author_instruction_on_category_summary
 publication:
   intended_visibility: public
   license: MIT
@@ -31,8 +31,8 @@ scientific_progress:
   conclusion: none_established
 next_candidates:
   - ref: ARD
-    status: blocked
-    condition: author_provides_usable_transcript_and_approves_public_release
+    status: deferred
+    condition: explicit_author_instruction_on_category_summary
   - ref: T01
     status: proposed
     condition: explicit_research_implementation_task
