@@ -2,6 +2,7 @@
 
 from hashlib import sha256
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -49,13 +50,13 @@ def save_config(workspace, config):
     (workspace / CONFIG).write_text(json.dumps(config), encoding="utf-8")
 
 
-def invoke(workspace, run_id):
+def invoke(workspace, run_id, *, env=None):
     return subprocess.run(
         [
             sys.executable, "-X", "utf8", "-m", "worldview.simulate",
             "--config", CONFIG.as_posix(), "--out", f"experiments/runs/{run_id}",
         ],
-        cwd=workspace, capture_output=True, encoding="utf-8", timeout=30,
+        cwd=workspace, env=env, capture_output=True, encoding="utf-8", timeout=30,
     )
 
 
@@ -100,3 +101,21 @@ def test_full_mode_rejects_modified_config_before_creating_output(smoke_workspac
     assert process.returncode == 2, process.stderr
     assert "sha-256" in process.stderr.lower()
     assert not (smoke_workspace / "experiments" / "runs" / "tampered-config").exists()
+
+def test_full_mode_rejects_consistently_edited_inputs_outside_committed_version(smoke_workspace):
+    config = load_document(smoke_workspace / CONFIG)
+    config["mode"] = "full"
+    save_config(smoke_workspace, config)
+    protocol_file = smoke_workspace / PROTOCOL
+    protocol = load_document(protocol_file)
+    protocol["configuration_sha256"] = sha256((smoke_workspace / CONFIG).read_bytes()).hexdigest()
+    protocol_file.write_text(json.dumps(protocol), encoding="utf-8")
+
+    git_dir = subprocess.check_output(
+        ["git", "rev-parse", "--absolute-git-dir"], cwd=ROOT, encoding="utf-8"
+    ).strip()
+    env = {**os.environ, "GIT_DIR": git_dir, "GIT_WORK_TREE": str(smoke_workspace)}
+    process = invoke(smoke_workspace, "dirty-protocol", env=env)
+    assert process.returncode == 2, process.stdout
+    assert "git" in process.stderr.lower() or "head" in process.stderr.lower()
+    assert not (smoke_workspace / "experiments" / "runs" / "dirty-protocol").exists()

@@ -76,20 +76,52 @@ def _sha256(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def _code_provenance(root):
+def _git_blob(repo, commit, path):
+    result = subprocess.run(
+        ["git", "-C", str(repo), "cat-file", "blob", f"{commit}:{path}"], capture_output=True,
+    )
+    if result.returncode:
+        raise ValueError(f"Файл отсутствует в Git HEAD {commit}: {path}")
+    return result.stdout
+
+
+def _code_provenance(root, *, committed_inputs=None):
     package = Path(__file__).resolve().parents[1]
     repo = next((p for p in (root, *package.parents) if (p / ".git").exists()), root)
     commit = subprocess.run(
         ["git", "-C", str(repo), "rev-parse", "HEAD"], capture_output=True, check=True, text=True,
     ).stdout.strip()
+
+    if committed_inputs is not None:
+        for path, digest in committed_inputs.items():
+            if hashlib.sha256(_git_blob(repo, commit, path)).hexdigest() != digest:
+                raise ValueError(f"Вход отличается от Git HEAD {commit}: {path}")
+
     digest = hashlib.sha256()
+    source_paths = set()
     for path in sorted(package.rglob("*.py")):
-        name = path.relative_to(package).as_posix().encode("utf-8")
+        relative = path.relative_to(package).as_posix()
+        name = relative.encode("utf-8")
         content = path.read_bytes()
+        if committed_inputs is not None:
+            source = f"src/worldview/{relative}"
+            source_paths.add(source)
+            if content != _git_blob(repo, commit, source):
+                raise ValueError(f"Исходник отличается от Git HEAD {commit}: {source}")
         digest.update(len(name).to_bytes(8, "big"))
         digest.update(name)
         digest.update(len(content).to_bytes(8, "big"))
         digest.update(content)
+
+    if committed_inputs is not None:
+        committed_names = subprocess.run(
+            ["git", "-C", str(repo), "ls-tree", "-r", "--name-only", "-z", commit, "--", "src/worldview/"],
+            capture_output=True, check=True,
+        ).stdout.decode("utf-8").split("\0")
+        missing = sorted(name for name in committed_names if name.endswith(".py") and name not in source_paths)
+        if missing:
+            raise ValueError(f"Исходники из Git HEAD {commit} отсутствуют: {', '.join(missing)}")
+
     return {"commit": commit, "version": version("worldview-hypernetwork"), "sha256": digest.hexdigest()}
 
 
@@ -132,7 +164,9 @@ def run_experiment(config_path, output_path, *, root):
         if protocol["configuration"] != config_key or protocol["configuration_sha256"] != inputs[config_key]:
             raise ValueError("Основной запуск требует зафиксированные путь и SHA-256 конфигурации")
 
-    code = _code_provenance(root)
+    if inputs != _available_inputs(paths, root):
+        raise ValueError("Входные файлы изменились во время чтения")
+    code = _code_provenance(root, committed_inputs=inputs if config["mode"] == "full" else None)
     results = RUNNERS[experiment](config, registry)
     if inputs != _available_inputs(paths, root):
         raise ValueError("Входные файлы изменились во время прогона")
