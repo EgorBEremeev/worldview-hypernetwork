@@ -20,12 +20,6 @@
       "sha256": "51b4e5a266ed1259cd0508bef81a03d3aac65c020953352061c92a3da4787b23",
       "size_bytes": 23156,
       "origin": "previously_delivered_artifact"
-    },
-    {
-      "path": "docs/program/worldview-hypernetwork-v1.0.0.zip",
-      "sha256": "0336634b7da88ce3f26dde1d06f403dda3770fcb8947c2f141fdcb36c0844d61",
-      "size_bytes": 20010,
-      "origin": "previously_delivered_artifact"
     }
   ]
 }
