@@ -2,7 +2,7 @@ schema_version: '1.0'
 project: worldview-hypernetwork
 repository: worldview-hypernetwork
 release: v0.1.0-bootstrap
-as_of: '2026-12-29'
+as_of: '2026-12-30'
 research_program:
   version: '1.0'
   status: preserved_unmodified
@@ -23,7 +23,7 @@ publication:
 scientific_progress:
   theory: existing_proposal_preserved
   demo: original_reference_included
-  scientific_python_core: integrated_review_pending
+  scientific_python_core: integrated_and_independently_reviewed
   empirical_data_integration: not_started
   empirical_validation: not_started
   publications: planned_not_submitted
@@ -31,16 +31,23 @@ scientific_progress:
   conclusion: none_established
 synthetic_cycle:
   target: v0.2-synthetic
-  status: in_progress
+  status: ready_for_author_review
   task: work/tasks/agent-session-team-v1.0.md
   contract: docs/methodology/synthetic-v0.2-contract.md
   coordination: work/tasks/TASK-WP0.md
   baseline_commit: 9a192b6ae7ec5602a78dade300f97b596cb3b7f8
+  initial_experiment_commit: d0dc2504cee56a65c84514454af57e577b9129bf
+  final_experiment_commit: 04df705a16fd9033d33aabbb013806c1d2b9ab33
+  package_version: '0.2.0'
+  report: docs/methodology/synthetic-v0.2-results.md
+  review: work/tasks/review-v0.2-synthetic.md
+  handoff: work/tasks/handoff-v0.2-synthetic.md
+  next: author_acceptance
   checkpoints:
     T01: review
     T02: review
-    T03: in_progress
-    WP4: proposed
+    T03: review
+    WP4: accepted
 next_candidates:
   - ref: ARD
     status: deferred
