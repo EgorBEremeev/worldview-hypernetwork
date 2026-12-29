@@ -32,8 +32,6 @@ Thumbs.db
 # private ChatGPT exports: only reviewed ARD material may be deliberately added
 conversations*.json
 /ard-export/
-/ard/seminar/pairs/*
-!/ard/seminar/pairs/.gitkeep
 /ard/seminar/messages.json
 /ard/seminar/preceding-messages.json
 /ard/seminar/manifest.json
