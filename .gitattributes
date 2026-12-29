@@ -3,6 +3,10 @@
 *.yaml text eol=lf
 *.json text eol=lf
 *.py text eol=lf
+/pyproject.toml text eol=lf
+/uv.lock text eol=lf
+/.github/workflows/scientific-checks.yml text eol=lf
+/tests/golden/e01-reference.cjs text eol=lf
 *.zip binary
 # Do not normalize the byte-level evidence / source baseline.
 docs/program/worldview-hypernetwork-* -text

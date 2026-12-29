@@ -1,0 +1,41 @@
+schema_version: '1.0'
+experiment_id: E04
+protocol: hypotheses/protocols/E04-v1.0.0.yaml
+mode: full
+parameters:
+  population_size: 168
+  ring_offsets: [1, 2, 3]
+  edge_frequency: 1.0
+  role_signature_counts: [2, 4, 8]
+  role_distribution: [balanced, imbalanced]
+  dominant_share: 0.75
+  mixing: [assortative, independent, disassortative]
+  minority_stride: 4
+  mechanisms: ["null", compatibility, falling_compatibility]
+  proposal:
+    same: 0.10
+    cross_null: 0.10
+    cross_alternative: 0.20
+  establishment:
+    same: 0.80
+    cross_null: 0.80
+    cross_compatibility: 0.80
+    cross_falling_by_signature_count: {"2": 0.80, "4": 0.75, "8": 0.20}
+  retention: {windows: 3, minimum: 2, probability: 0.70}
+  standard_cross_share: 0.50
+split:
+  train: {first_seed: 401000, count: 30}
+  holdout: {first_seed: 402000, count: 60}
+uncertainty:
+  bootstrap_seed: 403000
+  replicates: 3000
+  familywise_level: 0.95
+  primary_contrasts: 3
+  secondary_level: 0.95
+thresholds:
+  mixing_adjacent_gap: 0.04
+  mixing_minimum_pass_share: 0.90
+  null_margin_per_contact: 0.005
+  positive_margin_per_contact: 0.01
+  falling_margin_per_contact: 0.01
+  interior_peak_margin_per_contact: 0.005

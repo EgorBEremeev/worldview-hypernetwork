@@ -8,6 +8,8 @@ __pycache__/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.hypothesis/
+*.egg-info/
 node_modules/
 dist/
 build/
@@ -38,3 +40,6 @@ conversations*.json
 
 # binaries
 .zip
+
+# local research worktrees
+/.worktrees/

@@ -1,0 +1,33 @@
+{
+  "pair": {"n": 10, "q": 1, "kstar": 1, "j": 45, "v": 9},
+  "societies": [
+    {"n": 10, "eta": 0, "q": 1, "kstar": 1, "local_j": 45, "cross_j": 0, "total_j": 90, "local_rate": 9, "combined_rate": 9, "rate_ratio": 1, "epoch_duration_ratio": 1, "asymptotic_rate_ratio": 1, "asymptotic_duration_ratio": 1},
+    {"n": 10, "eta": 0.5, "q": 1, "kstar": 1, "local_j": 45, "cross_j": 50, "total_j": 140, "local_rate": 9, "combined_rate": 14, "rate_ratio": 1.5555555555555556, "epoch_duration_ratio": 0.6428571428571429, "asymptotic_rate_ratio": 1.5, "asymptotic_duration_ratio": 0.6666666666666666},
+    {"n": 10, "eta": 1, "q": 1, "kstar": 1, "local_j": 45, "cross_j": 100, "total_j": 190, "local_rate": 9, "combined_rate": 19, "rate_ratio": 2.111111111111111, "epoch_duration_ratio": 0.47368421052631576, "asymptotic_rate_ratio": 2, "asymptotic_duration_ratio": 0.5}
+  ],
+  "heterogeneity": [
+    {"masses": [1, 1], "h": 0.5, "gamma": 2, "multiplier": 1.5},
+    {"masses": [25, 25, 25, 25], "h": 0.75, "gamma": 2, "multiplier": 1.75}
+  ],
+  "finite_population_heterogeneity": {"counts": [2, 2], "h": 0.6666666666666666},
+  "higher_order": {"n": 10, "k": 3, "combinations": 120, "rate": 36, "doubling": 4.75, "asymptotic": 4},
+  "boundary": {"participants": ["i", "j"], "r": ["i"], "s": ["j"], "participations_r": 1, "participations_s": 1, "participations_union": 2},
+  "jsd": [
+    {"left": [2, 3], "right": [20, 30], "distance_squared": 0},
+    {"left": [1, 0, 0], "right": [0, 1, 0], "distance_squared": 1},
+    {"left": [1, 1], "right": [1, 0], "distance_squared": 0.31127812445913283}
+  ],
+  "zero_and_unknown": [
+    {"n": 1, "q": 1, "j": 0, "v": 0},
+    {"n": 5, "q": 0, "j": 0, "v": 0},
+    {"n": 0, "q": 1, "j": 0, "v": null},
+    {"n": 5, "q": null, "j": null, "v": null}
+  ],
+  "unknown_w": {"left": [2, 3], "right": null, "distance_squared": null},
+  "units": {
+    "years": {"samples": [[-100, 10, 5], [0, 10, 15], [100, 10, 5]], "kstar": 2, "theta": 200, "population_time": 2000},
+    "centuries": {"samples": [[-1, 10, 500], [0, 10, 1500], [1, 10, 500]], "kstar": 200, "theta": 2, "population_time": 20}
+  },
+  "calendar": {"historical_years": [-2, -1, 1, 2], "astronomical_years": [-1, 0, 1, 2]},
+  "kapitza": {"t1": -100, "t2": 0, "a": 1000, "tc": 100, "lifetime": 20, "population_1": 5, "population_2": 10, "population_time": 693.1471805599454, "lives": 34.657359027997266}
+}

@@ -23,22 +23,28 @@ publication:
 scientific_progress:
   theory: existing_proposal_preserved
   demo: original_reference_included
-  scientific_python_core: not_started
+  scientific_python_core: integrated_review_pending
   empirical_data_integration: not_started
   empirical_validation: not_started
   publications: planned_not_submitted
   products: demo_only
   conclusion: none_established
+synthetic_cycle:
+  target: v0.2-synthetic
+  status: in_progress
+  task: work/tasks/agent-session-team-v1.0.md
+  contract: docs/methodology/synthetic-v0.2-contract.md
+  coordination: work/tasks/TASK-WP0.md
+  baseline_commit: 9a192b6ae7ec5602a78dade300f97b596cb3b7f8
+  checkpoints:
+    T01: review
+    T02: review
+    T03: in_progress
+    WP4: proposed
 next_candidates:
   - ref: ARD
     status: deferred
     condition: explicit_author_instruction_on_category_summary
-  - ref: T01
-    status: proposed
-    condition: explicit_research_implementation_task
-  - ref: T02
-    status: proposed
-    condition: explicit_research_implementation_task
   - ref: E02
     status: proposed
     condition: retrieve_original_Kapitsa_parameters_and_data
