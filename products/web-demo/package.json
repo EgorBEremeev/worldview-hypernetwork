@@ -1,0 +1,8 @@
+{
+  "name": "worldview-hypernetwork",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Математическая модель собственного исторического времени гиперсети человек — мир",
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "engines": { "node": ">=18" }
+}

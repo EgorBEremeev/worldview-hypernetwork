@@ -1,0 +1,45 @@
+schema_version: '1.0'
+project: worldview-hypernetwork
+repository: worldview-hypernetwork
+release: v0.1.0-bootstrap
+as_of: '2026-12-29'
+research_program:
+  version: '1.0'
+  status: preserved_unmodified
+  root: docs/program/
+  canonical_registry: docs/program/worldview-hypernetwork-hypotheses-v1.0.yaml
+  manifests: docs/program/baseline-manifest.json
+ard:
+  status: awaiting_export
+  scope: full_seminar_pairs_and_preceding_category_summary
+  reason: 'Запрошен исходный экспорт чата; подготовлен локальный инструмент извлечения.'
+  raw_pairs_available: false
+  glossary_available: false
+  next: await_author_original_export_and_review
+publication:
+  intended_visibility: public
+  license: MIT
+  raw_ard_release: review_required
+scientific_progress:
+  theory: existing_proposal_preserved
+  demo: original_reference_included
+  scientific_python_core: not_started
+  empirical_data_integration: not_started
+  empirical_validation: not_started
+  publications: planned_not_submitted
+  products: demo_only
+  conclusion: none_established
+next_candidates:
+  - ref: ARD
+    status: blocked
+    condition: author_provides_usable_transcript_and_approves_public_release
+  - ref: T01
+    status: proposed
+    condition: explicit_research_implementation_task
+  - ref: T02
+    status: proposed
+    condition: explicit_research_implementation_task
+  - ref: E02
+    status: proposed
+    condition: retrieve_original_Kapitsa_parameters_and_data
+note: Программа и её календарь не переписаны; данный файл отражает только состояние репозитория, не меняет приоритеты исследования.

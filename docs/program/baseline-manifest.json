@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "baseline_date": "2026-12-28",
+  "status": "reference_read_only",
+  "artifacts": [
+    {
+      "path": "docs/program/worldview-hypernetwork-research-program-v1.0.md",
+      "sha256": "42107ddb361bd2410448a91ff28899db90712c1377c3ae5f817af0d8fbab1e2a",
+      "size_bytes": 153144,
+      "origin": "previously_delivered_artifact"
+    },
+    {
+      "path": "docs/program/worldview-hypernetwork-data-experiments-v1.0.md",
+      "sha256": "7b81fe7ee4d2c2f47f14c0e58b0b23e39b20ad6398e407738ea7a2ec39be6452",
+      "size_bytes": 107683,
+      "origin": "previously_delivered_artifact"
+    },
+    {
+      "path": "docs/program/worldview-hypernetwork-hypotheses-v1.0.yaml",
+      "sha256": "51b4e5a266ed1259cd0508bef81a03d3aac65c020953352061c92a3da4787b23",
+      "size_bytes": 23156,
+      "origin": "previously_delivered_artifact"
+    },
+    {
+      "path": "docs/program/worldview-hypernetwork-v1.0.0.zip",
+      "sha256": "0336634b7da88ce3f26dde1d06f403dda3770fcb8947c2f141fdcb36c0844d61",
+      "size_bytes": 20010,
+      "origin": "previously_delivered_artifact"
+    }
+  ]
+}

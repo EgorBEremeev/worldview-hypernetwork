@@ -1,0 +1,38 @@
+# local credentials, environment
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+node_modules/
+dist/
+build/
+.DS_Store
+Thumbs.db
+# local input and potentially restricted material; public releases are explicit
+/data/raw/*
+!/data/raw/README.md
+/data/staging/*
+!/data/staging/README.md
+/data/normalized/*
+!/data/normalized/README.md
+/data/snapshots/*
+!/data/snapshots/README.md
+/ard/seminar/inbox/
+/experiments/runs/*
+!/experiments/runs/README.md
+/notebooks/.ipynb_checkpoints/
+*.local
+
+# private ChatGPT exports: only reviewed ARD material may be deliberately added
+conversations*.json
+/ard-export/
+/ard/seminar/pairs/*
+!/ard/seminar/pairs/.gitkeep
+/ard/seminar/messages.json
+/ard/seminar/preceding-messages.json
+/ard/seminar/manifest.json

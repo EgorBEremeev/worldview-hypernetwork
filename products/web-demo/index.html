@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Собственное историческое время · Гиперсеть «человек — мир»</title>
+  <link rel="stylesheet" href="src/style.css">
+  <script defer src="src/model.js"></script>
+  <script defer src="src/app.js"></script>
+</head>
+<body>
+<main class="shell">
+  <header class="page-head">
+    <h1>Собственное историческое время</h1>
+    <p>Спектрально-сетевая модель отношений «человек — мир»</p>
+  </header>
+  <nav class="jump" aria-label="Разделы">
+    <a href="#societies">Связность</a><a href="#orders">Порядок отношений</a><a href="#heterogeneity">Неоднородность</a><a href="#spectra">Спектр</a><a href="#clock">Историческое время</a>
+  </nav>
+
+  <section class="panel" id="societies" aria-labelledby="societies-title">
+    <h2 id="societies-title">Взаимодействие двух обществ</h2>
+    <p class="muted">Общая численность постоянна. Меняется доступность связей между обществами.</p>
+    <div class="hero-grid">
+      <div class="network-figure">
+        <svg id="network" viewBox="0 0 480 240" role="img" aria-labelledby="network-title network-desc">
+          <title id="network-title">Два общества с изменяемыми межобщественными связями</title>
+          <desc id="network-desc">Схематическое изображение двух групп по семь условных узлов. Межгрупповые связи становятся интенсивнее при увеличении связности.</desc>
+          <g id="local-edges"></g><g id="cross-edges"></g><g id="nodes"></g>
+          <text x="115" y="207" text-anchor="middle" class="graph-text">Общество A</text>
+          <text x="365" y="207" text-anchor="middle" class="graph-text">Общество B</text>
+        </svg>
+        <p class="figure-note">Условные узлы, а не изображение всех членов обществ.</p>
+      </div>
+      <div class="controls">
+        <div class="range-head"><label for="connectivity">Межобщественная связность, η</label><output id="connectivity-value" for="connectivity">50%</output></div>
+        <input id="connectivity" type="range" min="0" max="100" step="5" value="50">
+        <div class="range-ends"><span>Изоляция</span><span>Полная интеграция</span></div>
+        <label for="society-size">Численность каждого общества, N</label>
+        <input id="society-size" type="number" min="2" max="1000000000" step="1" value="1000" inputmode="numeric">
+        <div class="result-grid live" aria-live="polite">
+          <div class="result"><span>Скорость собственного времени</span><strong id="rate-ratio">1,50×</strong></div>
+          <div class="result"><span>Относительная длительность эпохи</span><strong id="duration-ratio">66,6%</strong></div>
+        </div>
+        <div id="pair-detail" class="muted small"></div>
+        <p class="formula">v/v₀ = 1 + ηN/(N − 1) ≈ 1 + η</p>
+        <p id="society-error" class="error" role="status" hidden></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="orders" aria-labelledby="orders-title">
+    <h2 id="orders-title">Взаимодействия высших порядков</h2>
+    <p class="muted">Число возможных k-элементных сочетаний и ускорение при удвоении населения при постоянной доступности взаимодействий.</p>
+    <div class="compact-control"><label for="order-population">Численность, N</label><input id="order-population" type="number" min="4" max="1000000000" step="1" value="1000" inputmode="numeric"></div>
+    <div class="table-scroll"><table><thead><tr><th>Порядок k</th><th>Потенциальные сочетания</th><th>Удвоение N, точно</th><th>При больших N</th></tr></thead><tbody id="order-rows"></tbody></table></div>
+    <p class="formula">Iₖ = C(N, k);&nbsp; vₖ ∝ kIₖ/N ∝ N<sup>k−1</sup></p>
+    <p id="orders-error" class="error" role="status" hidden></p>
+  </section>
+
+  <div class="two-panels">
+    <section class="panel" id="heterogeneity" aria-labelledby="heterogeneity-title">
+      <h2 id="heterogeneity-title">Неоднородность позиций</h2>
+      <p class="muted">Частоты или доли взаимоисключающих категорий. Сумма нормируется автоматически.</p>
+      <div class="field"><label for="positions">Распределение (через точку с запятой)</label><input id="positions" type="text" value="25; 25; 25; 25" spellcheck="false"></div>
+      <div class="field"><label for="gamma">Относительный потенциал разнородных взаимодействий, γ</label><input id="gamma" type="number" min="0" step="0.1" value="2"></div>
+      <div id="distribution" class="distribution" role="img" aria-label="Распределение долей"></div>
+      <div class="result-grid live" aria-live="polite"><div class="result"><span>Неоднородность H</span><strong id="H-result">0,750</strong></div><div class="result"><span>Множитель скорости</span><strong id="H-multiplier">1,75×</strong></div></div>
+      <p class="formula">H = 1 − Σpᵢ²; &nbsp; v ∝ qN[1 + (γ − 1)H]</p>
+      <p id="H-error" class="error" role="status" hidden></p>
+    </section>
+    <section class="panel" id="spectra" aria-labelledby="spectra-title">
+      <h2 id="spectra-title">Изменение спектра мировоззрения</h2>
+      <p class="muted">Сравните два распределения по одному и тому же набору категорий в одинаковом порядке.</p>
+      <div class="field"><label for="spectrum-a">Распределение W₁</label><input id="spectrum-a" type="text" value="50; 30; 20" spellcheck="false"></div>
+      <div class="field"><label for="spectrum-b">Распределение W₂</label><input id="spectrum-b" type="text" value="20; 30; 50" spellcheck="false"></div>
+      <div class="result-grid live" aria-live="polite"><div class="result"><span>Дивергенция Йенсена — Шеннона</span><strong id="jsd-result">—</strong></div><div class="result"><span>Расстояние √JSD</span><strong id="js-distance">—</strong></div></div>
+      <p class="formula">0 ≤ JSD(W₁,W₂) ≤ 1 (логарифм по основанию 2)</p>
+      <p id="spectra-error" class="error" role="status" hidden></p>
+    </section>
+  </div>
+
+  <section class="panel" id="clock" aria-labelledby="clock-title">
+    <h2 id="clock-title">Интегрирование собственного исторического времени</h2>
+    <p class="muted">Временной ряд: год; численность N; интенсивность J (взаимодействий в год). Начальные значения являются условным примером, а не историческими данными.</p>
+    <div class="clock-grid">
+      <div class="field"><label for="series">Наблюдения (одна строка на дату)</label><textarea id="series" rows="6" spellcheck="false" wrap="off">0; 1000; 499500
+100; 2000; 1999000
+200; 3000; 4498500</textarea></div>
+      <div class="controls"><div class="field"><label for="clock-scale">Нормировочная константа K*</label><input id="clock-scale" type="number" min="0.000001" step="any" value="1000000"></div>
+        <div class="result-grid live" aria-live="polite"><div class="result"><span>Прирост собственного времени ΔΘ</span><strong id="clock-result">—</strong></div><div class="result"><span>Накопленные человеко-годы</span><strong id="person-years">—</strong></div></div>
+        <p class="formula">Θ = (1/K*) ∫ 2J(t)/N(t) dt</p><p id="clock-error" class="error" role="status" hidden></p>
+      </div>
+    </div>
+    <div class="table-scroll"><table><thead><tr><th>Интервал</th><th>Приращение Θ</th><th>Накопленная Θ</th></tr></thead><tbody id="clock-rows"></tbody></table></div>
+  </section>
+  <footer>Исследовательская гипотеза. Расчёты демонстрируют её математические следствия, но не подтверждают её историческую достоверность.</footer>
+</main>
+<noscript><p>Для интерактивных расчётов необходимо включить JavaScript.</p></noscript>
+</body>
+</html>

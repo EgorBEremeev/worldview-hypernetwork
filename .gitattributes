@@ -1,0 +1,10 @@
+* text=auto
+*.md text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.zip binary
+# Do not normalize the byte-level evidence / source baseline.
+docs/program/worldview-hypernetwork-* -text
+products/web-demo/** -text
+ard/seminar/pairs/** -text
