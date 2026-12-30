@@ -85,6 +85,8 @@ replication_cycle:
   review: work/tasks/review-T09.md
   review_verdict: reproduced_in_scope
   verified_implementation: 55bbf83
+  primary_source: data/manifests/SRC-001-hyde33-utrecht.json
+  primary_source_run: experiments/runs/E02-HYDE33-utrecht
   original_fit: source_sample_and_criterion_unresolved
 annotation_cycle:
   target: T06
