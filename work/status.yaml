@@ -69,6 +69,11 @@ harmonization_cycle:
   handoff: work/tasks/handoff-T05-checkpoint.md
   source_input: work/tasks/handoff-T04.md
   readiness_audit: tools/audit_t05_readiness.py
+dataset_discovery:
+  status: catalog_candidates_documented_index_search_pending
+  task: work/tasks/TASK-DATENO.md
+  report: docs/methodology/dateno-research-datasets.md
+  condition: functional_public_dateno_browser_or_authorized_api
 next_candidates:
   - ref: T05
     status: in_progress
