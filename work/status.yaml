@@ -96,6 +96,16 @@ annotation_cycle:
   report: docs/methodology/t06-etcsri-preflight.md
   decision: docs/decisions/DEC-0011-t06-source-overlap.md
   next_gate: qualified_independent_annotations_and_controlled_witness_lineage
+synthetic_clock_cycle:
+  experiment: E08
+  evidence_level: B
+  status: ready_for_author_review
+  task: work/tasks/TASK-E08-B.md
+  protocol: hypotheses/protocols/E08-v1.0.0.yaml
+  report: docs/methodology/e08-synthetic-results.md
+  review: work/tasks/review-E08-B.md
+  verified_implementation: c9d4dc1
+  historical_stage: requires_independent_W_lineage_and_dating
 dataset_discovery:
   status: ready_for_author_review
   task: work/tasks/TASK-DATENO.md
