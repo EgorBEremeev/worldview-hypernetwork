@@ -1,0 +1,42 @@
+{
+  "release_id": "HYDE 3.3 / DataHub package 3.3.0 / 2026-03-16",
+  "release_url": "https://datahub.io/climate-and-environment/hyde-history-database-of-the-global-environment",
+  "source_doi": "10.24416/UU01-94FNH0",
+  "retrieved_at_utc": "2026-12-30",
+  "coverage": "Оценка населения мира Total, 27 исходных регионов, 126 временных меток от −10000 до 2023. Положительные метки до 1900 включают 100–1700 с шагом 100 лет и 1710–1900 с шагом 10 лет.",
+  "license": "CC BY 4.0, согласно карточке DataHub",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Klein Goldewijk, Beusen, Doelman, Stehfest, PBL / Utrecht University, HYDE 3.3. Табличный пакет DataHub 3.3.0.",
+  "population_unit": "persons",
+  "method": "Извлечение Total из popc_r.txt с проверкой суммы 27 регионов и сверкой целиком с опубликованным population.csv после округления. В анализ передано исходное значение Total до округления. tools/prepare_e02_hyde.py.",
+  "analysis_use": "protocol",
+  "lineage_limit": "Выпуск DataHub указывает HYDE 3.3 и DOI 10.24416/UU01-94FNH0. Равенство отдельному архиву, указанному в OWID 2024-01-02, не установлено. Общие исходные исторические реконструкции с работой Капицы по годам неизвестны. Для World Total в пакете не заявлены границы неопределённости.",
+  "series_sha256": "090704eb7bd999c9b92376ed7f0da8cd3ec0b9dac09e88554951470ef4e74dce",
+  "files": [
+    {
+      "path": "data/raw/T09-hyde-datahub/popc_r.txt",
+      "url": "https://datahub.io/climate-and-environment/hyde-history-database-of-the-global-environment/_r/-/popc_r.txt",
+      "sha256": "155d949e48c80ccc4365ba805c8cc66420ad091cbef1c8832b08bc95f1a96303"
+    },
+    {
+      "path": "data/raw/T09-hyde-datahub/process.py",
+      "url": "https://datahub.io/climate-and-environment/hyde-history-database-of-the-global-environment/_r/-/process.py",
+      "sha256": "0499fa7e5e5b2cd5413268f65eb6fd86e97ef0313f7b80acafc89e2fe4f2a84c"
+    },
+    {
+      "path": "data/raw/T09-hyde-datahub/README.md",
+      "url": "https://datahub.io/climate-and-environment/hyde-history-database-of-the-global-environment/_r/-/README.md",
+      "sha256": "40a766c54849deb72bef09a54b1135ffc78f2a6139917c054b694c63f518cf0a"
+    },
+    {
+      "path": "data/raw/T09-hyde-datahub/datapackage.json",
+      "url": "https://datahub.io/climate-and-environment/hyde-history-database-of-the-global-environment/_r/-/datapackage.json",
+      "sha256": "13973fc22a2a324731b81cfeca2ac316d8814c7befe4833f2e17febfa35612df"
+    },
+    {
+      "path": "data/raw/T09-hyde-datahub/data/population.csv",
+      "url": "https://datahub.io/climate-and-environment/hyde-history-database-of-the-global-environment/_r/-/data/population.csv",
+      "sha256": "f0452562486a1e7e9fdc741f7e518f9442cb60949502fb513d20b0864471cdb7"
+    }
+  ]
+}
