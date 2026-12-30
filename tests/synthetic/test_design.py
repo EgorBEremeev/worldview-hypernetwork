@@ -24,7 +24,7 @@ def protocol(experiment_id):
     return load(f"hypotheses/protocols/{experiment_id}-v1.0.0.yaml")
 
 
-@pytest.mark.parametrize("experiment", ("E03", "E04", "E05"))
+@pytest.mark.parametrize("experiment", ("E03", "E04", "E05", "E08"))
 def test_design_traceability_and_independent_seed_ranges(experiment):
     settings = config(experiment)
     design = protocol(experiment)

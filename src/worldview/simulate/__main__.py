@@ -12,12 +12,12 @@ import yaml
 
 from worldview.schemas import load_document, validate_manifest, validate_protocol
 
-from . import e03, e04, e05
+from . import e03, e04, e05, e08
 from .common import fold_seeds
 
 
 REGISTRY = Path("docs/program/worldview-hypernetwork-hypotheses-v1.0.yaml")
-RUNNERS = {"E03": e03.run, "E04": e04.run, "E05": e05.run}
+RUNNERS = {"E03": e03.run, "E04": e04.run, "E05": e05.run, "E08": e08.run}
 
 
 def _within(path, parent, label):
@@ -38,7 +38,8 @@ def _settings(config):
     experiment = config["experiment_id"]
     mode = config["mode"]
     if experiment not in RUNNERS or mode not in {"full", "smoke"}:
-        raise ValueError("Конфигурация должна выбрать E03, E04 или E05 и режим full либо smoke")
+        allowed = ", ".join(RUNNERS)
+        raise ValueError(f"Конфигурация должна выбрать один из экспериментов {allowed} и режим full либо smoke")
     parameters = config["parameters"]
     uncertainty = config["uncertainty"]
     split = config["split"]
