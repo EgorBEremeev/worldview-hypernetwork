@@ -1,0 +1,31 @@
+schema_version: '1.0'
+experiment_id: E08
+protocol: hypotheses/protocols/E08-v1.0.0.yaml
+mode: full
+parameters:
+  windows_per_panel: 24
+  kstar: 1.0
+  population_reference: 200
+  signal: 0.9
+  noise_sd: 0.12
+  scenarios:
+    calendar: M0
+    demographic: M1
+    pair_per_person: M2
+    pair_total: M2
+    heterogeneity: M3
+    hyperedge: M4
+    memory: M5
+    crisis: M6
+    collinear: M2
+    source_bias: M0
+split:
+  train: {first_seed: 811000, count: 30}
+  holdout: {first_seed: 812000, count: 30}
+uncertainty:
+  bootstrap_seed: 813000
+  replicates: 3000
+  level: 0.95
+thresholds:
+  rmse_margin: 0.025
+  design_rank_tolerance: 1.0e-10
