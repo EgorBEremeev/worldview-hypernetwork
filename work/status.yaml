@@ -64,9 +64,12 @@ pilot_data_cycle:
   next_front: T05
 harmonization_cycle:
   target: T05
-  status: review
+  status: ready_for_author_review
   task: work/tasks/TASK-T05.md
-  handoff: work/tasks/handoff-T05-checkpoint.md
+  handoff: work/tasks/handoff-T05.md
+  review: work/tasks/review-T05.md
+  review_verdict: accepted
+  verified_implementation: b3d8258
   source_input: work/tasks/handoff-T04.md
   readiness_audit: tools/audit_t05_readiness.py
   contract: docs/methodology/t05-harmonization-contract.md
@@ -85,7 +88,7 @@ dataset_discovery:
   condition: functional_public_dateno_browser_or_authorized_api
 next_candidates:
   - ref: T05
-    status: in_progress
+    status: ready_for_author_review
     condition: use_verified_pilot_inputs_and_preserve_chronological_and_spatial_uncertainty
   - ref: ARD
     status: deferred
