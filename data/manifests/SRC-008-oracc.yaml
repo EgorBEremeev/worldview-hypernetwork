@@ -1,0 +1,72 @@
+schema_version: '1.0'
+source_id: SRC-008
+dataset_name: 'Open Richly Annotated Cuneiform Corpus, ePSD2 admin/ur3 catalogue'
+adapter: oracc
+release_id: epsd2-admin-ur3-catalogue-snapshot-20261230T054625Z-a41ab139b443
+release_basis: >-
+  Локальный идентификатор снимка по времени получения UTC и хешу каталога.
+  Внутренний UTC-timestamp каталога 2022-12-07T11:48:26, контейнер на сервере имеет
+  Last-Modified 2024-03-13T09:36:36Z. Номер издательского релиза каталога не указан.
+landing_page: https://oracc.museum.upenn.edu/epsd2/json/
+source_unit: Запись объекта members по нативному ключу ORACC.
+geographic_scope: >-
+  Происхождение записей по исходному provenience; среди меток есть Ur, Nippur,
+  Umma, Girsu, Lagash, региональные варианты и значения неопределённости.
+temporal_scope: >-
+  Подкорпус Ur III; хронологическая метка каждой записи берётся из period.
+  Присутствуют строки с другими эпохами и строки без period.
+observation_channel:
+  - Документированность административного каталога и кандидаты для проверки свидетельств об отношениях.
+coverage_documentation: https://oracc.museum.upenn.edu/epsd2/news/
+access: public
+license_verified: true
+license_label: CC0 1.0 Universal
+license_uri: https://creativecommons.org/publicdomain/zero/1.0/
+rights_evidence:
+  - https://oracc.museum.upenn.edu/json/epsd2-admin-ur3.zip
+  - https://oracc.museum.upenn.edu/epsd2/json/
+  - https://oracc.museum.upenn.edu/compass/downloads/2_3_Data_Acquisition_ORACC.html
+  - https://oracc.museum.upenn.edu/doc/help/visitingoracc/reusingoracc/index.html
+redistribution: local_only
+attribution: >-
+  Pennsylvania Sumerian Dictionary Project, ePSD2, каталог admin/ur3,
+  Open Richly Annotated Cuneiform Corpus. Каталог сохраняет ссылки на CDLI
+  и идентификаторы BDTNS в отдельных нативных полях.
+depends_on:
+  - SRC-007
+  - BDTNS
+status: acquired
+catalogue_metadata:
+  type: catalogue
+  project: epsd2/admin/ur3
+  source: http://oracc.org/epsd2/admin/ur3
+  utc_timestamp: '2022-12-07T11:48:26'
+  license_statement: This data is released under the CC0 license
+  rights_scope: >-
+    Прямая маркировка распространяется на машиночитаемый каталожный член.
+    Страница проекта маркирована CC BY-SA 3.0. Внешние изображения и издания
+    не получались, их режим повторного использования данным манифестом не устанавливается.
+dependency_evidence:
+  - https://oracc.museum.upenn.edu/epsd2/news/
+  - https://oracc.museum.upenn.edu/epsd2/credits/
+  - https://bdtns.cesga.es/index.php?p=about
+files:
+  - path: data/raw/SRC-008/catalogue.json
+    uri: https://oracc.museum.upenn.edu/json/epsd2-admin-ur3.zip
+    sha256: a41ab139b4430ac1c482feaa1edcd6d0769d2f61559b420911e4e34bc6cc5646
+    file_size_bytes: 63827527
+    retrieved_at_utc: '2026-12-30T05:46:25Z'
+    archive:
+      member_path: epsd2/admin/ur3/catalogue.json
+      container_size_bytes: 561755376
+      last_modified_utc: '2024-03-13T09:36:36Z'
+      http_etag: '"217bb4f0-6138782d03ef0"'
+      member_size_compressed_bytes: 4311305
+      member_crc32: '4a853765'
+      member_zip_timestamp: '2022-12-07T09:08:16'
+      http_range_payload_bytes: 13052571
+      acquisition: >-
+        ZIP64 прочитан стандартным zipfile через файловый интерфейс HTTP Range.
+        Для каждого диапазона проверены 206, Content-Range, ETag, длина ответа
+        и совпадение конечного URI; If-Range отправлен с объявленным ETag.
+        Извлечён только точный член, проверены CRC32 и несжатый размер.

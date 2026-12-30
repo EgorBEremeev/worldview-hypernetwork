@@ -48,6 +48,14 @@ synthetic_cycle:
     T02: review
     T03: review
     WP4: accepted
+pilot_data_cycle:
+  target: T04
+  status: review
+  base_commit: 710ce1eda3c05025139462bf8e1cb61d23591545
+  task: work/tasks/TASK-T04.md
+  contract: docs/methodology/t04-pilot-ingest-contract.md
+  decision: docs/decisions/DEC-0008-t04-pilot-sources.md
+  sources: [SRC-006, SRC-008]
 next_candidates:
   - ref: ARD
     status: deferred

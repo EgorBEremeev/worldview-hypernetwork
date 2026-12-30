@@ -1,0 +1,98 @@
+schema_version: '1.0'
+source_id: SRC-006
+dataset_name: Pleiades gazetteer of ancient places
+adapter: pleiades
+release_id: live-snapshot-2026-12-30T05-43Z
+release_basis: >-
+  Снимок пяти канонических JSON, полученных 2026-12-30 с 05:43:15 по 05:43:19 UTC.
+  Издательский номер релиза в этих ответах отсутствует. Редакцию снимка фиксируют
+  URI, индивидуальное время получения, SHA-256 и последнее нативное history.modified.
+  HTTP ETag, Date и Age передают свойства кэша и ответа.
+landing_page: https://pleiades.stoa.org/downloads
+source_unit: individual_canonical_place_json
+geographic_scope: 'Южная Месопотамия, пять выбранных мест: Ур, Гирсу, Лагаш, Умма, Ниппур.'
+temporal_scope: >-
+  Полигон программы охватывает 2600–2000 гг. до н. э. Индивидуальные ресурсы
+  содержат собственные периоды аттестации названий и геометрий и современные записи.
+  Снимок включает все нативные даты этих пяти ресурсов.
+observation_channel:
+  - geographic_reference
+  - toponymic_reference
+coverage_documentation: >-
+  Документация структуры и охвата: https://pleiades.stoa.org/help/pleiades-data-model.
+  Выборка целевая. В одном Place могут быть несколько Location и Name со своими
+  геометриями, датами, ссылками и уровнями уверенности; это не выборка исторических
+  событий или перепись поселений. Источники конкретных нативных полей сохранены.
+access: public
+license_verified: true
+license_label: CC BY 3.0
+license_uri: https://creativecommons.org/licenses/by/3.0/
+rights_evidence:
+  - https://pleiades.stoa.org/downloads
+  - https://pleiades.stoa.org/participate
+  - https://pleiades.stoa.org/help/using-pleiades-data
+attribution: >-
+  Pleiades, © The Contributors, CC BY 3.0. Для каждого Place приводятся
+  исходный URI и исходные кредиты авторов и участников в полях creators и contributors.
+redistribution: local_only
+depends_on:
+  - DARMC
+  - OpenStreetMap
+  - CIGS (Cuneiform Inscriptions Geographical Site Index)
+status: acquired
+files:
+  - path: data/raw/SRC-006/912985.json
+    uri: https://pleiades.stoa.org/places/912985/json
+    source_record_id: '912985'
+    source_title: Ur(i)
+    sha256: ba6b55ca42b270f93397621221c1bbb6afe9fc04532ead7f9aa2e1d27b6bf8c5
+    file_size_bytes: 107956
+    retrieved_at_utc: '2026-12-30T05:43:15.322Z'
+    latest_native_history_modified: '2026-02-12T16:24:29Z'
+    http_etag: '"|Anonymous|8436915|Notre Dame|"'
+    http_date: 'Tue, 29 Dec 2026 09:39:51 GMT'
+    http_age_seconds: 72203
+  - path: data/raw/SRC-006/912855.json
+    uri: https://pleiades.stoa.org/places/912855/json
+    source_record_id: '912855'
+    source_title: '[Girsu]/Tello(h)'
+    sha256: f90c98287aec9563247010ed7887a96a6c489677c114e0de7e0d2f4d915769e7
+    file_size_bytes: 54399
+    retrieved_at_utc: '2026-12-30T05:43:16.445Z'
+    latest_native_history_modified: '2026-02-13T17:48:11Z'
+    http_etag: '"|Anonymous|8436954|Notre Dame|"'
+    http_date: 'Wed, 30 Dec 2026 00:12:01 GMT'
+    http_age_seconds: 19874
+  - path: data/raw/SRC-006/959120263.json
+    uri: https://pleiades.stoa.org/places/959120263/json
+    source_record_id: '959120263'
+    source_title: Lagash
+    sha256: ac0cc5d65ea9cf23840f9c683c72b83af0ce8a38d6c129e29003f35720612c0c
+    file_size_bytes: 37745
+    retrieved_at_utc: '2026-12-30T05:43:17.231Z'
+    latest_native_history_modified: '2024-08-28T21:50:50Z'
+    http_etag: '"|Anonymous|8436954|Notre Dame|"'
+    http_date: 'Tue, 29 Dec 2026 22:08:38 GMT'
+    http_age_seconds: 27278
+  - path: data/raw/SRC-006/44626252.json
+    uri: https://pleiades.stoa.org/places/44626252/json
+    source_record_id: '44626252'
+    source_title: Umma
+    sha256: 8f6643c05142c0baf4d5c07e75e2120d3aa8505d27b1dde8c766479f2b91f0f0
+    file_size_bytes: 58125
+    retrieved_at_utc: '2026-12-30T05:43:18.168Z'
+    latest_native_history_modified: '2026-12-10T22:33:13Z'
+    http_etag: '"|Anonymous|8436954|Notre Dame|"'
+    http_date: 'Tue, 29 Dec 2026 22:08:51 GMT'
+    http_age_seconds: 27265
+  - path: data/raw/SRC-006/912910.json
+    uri: https://pleiades.stoa.org/places/912910/json
+    source_record_id: '912910'
+    source_title: Nippur/Nufar/‘Hippareni’
+    sha256: ea82be7f4e575184ffba56d2a07360f18a347515e0299c7897c2be0b77022987
+    file_size_bytes: 131594
+    retrieved_at_utc: '2026-12-30T05:43:19.276Z'
+    latest_native_history_modified: '2026-02-12T16:30:06Z'
+    http_etag: '"|Anonymous|8436915|Notre Dame|"'
+    http_date: 'Tue, 29 Dec 2026 09:39:58 GMT'
+    http_age_seconds: 72199
