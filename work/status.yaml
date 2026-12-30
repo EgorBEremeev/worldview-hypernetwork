@@ -24,7 +24,7 @@ scientific_progress:
   theory: existing_proposal_preserved
   demo: original_reference_included
   scientific_python_core: integrated_and_independently_reviewed
-  empirical_data_integration: not_started
+  empirical_data_integration: t04_pilot_inputs_staged
   empirical_validation: not_started
   publications: planned_not_submitted
   products: demo_only
@@ -50,13 +50,22 @@ synthetic_cycle:
     WP4: accepted
 pilot_data_cycle:
   target: T04
-  status: review
+  status: ready_for_author_review
   base_commit: 710ce1eda3c05025139462bf8e1cb61d23591545
   task: work/tasks/TASK-T04.md
   contract: docs/methodology/t04-pilot-ingest-contract.md
   decision: docs/decisions/DEC-0008-t04-pilot-sources.md
   sources: [SRC-006, SRC-008]
+  verified_implementation: c72c67bb1c2a3842196f10c18fc0852ff3479e08
+  report: docs/methodology/t04-pilot-ingest-results.md
+  review: work/tasks/review-T04.md
+  review_verdict: accepted
+  handoff: work/tasks/handoff-T04.md
+  next_front: T05
 next_candidates:
+  - ref: T05
+    status: proposed
+    condition: use_verified_pilot_inputs_and_preserve_chronological_and_spatial_uncertainty
   - ref: ARD
     status: deferred
     condition: explicit_author_instruction_on_category_summary
