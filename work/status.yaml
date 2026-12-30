@@ -72,6 +72,12 @@ harmonization_cycle:
   contract: docs/methodology/t05-harmonization-contract.md
   decision: docs/decisions/DEC-0009-t05-pilot-harmonization.md
   report: docs/methodology/t05-pilot-harmonization-results.md
+replication_cycle:
+  target: T09
+  experiment: E02
+  status: in_progress
+  task: work/tasks/TASK-T09.md
+  handoff: work/tasks/handoff-program-continuation.md
 dataset_discovery:
   status: catalog_candidates_documented_index_search_pending
   task: work/tasks/TASK-DATENO.md
@@ -85,6 +91,6 @@ next_candidates:
     status: deferred
     condition: explicit_author_instruction_on_category_summary
   - ref: E02
-    status: proposed
+    status: in_progress
     condition: retrieve_original_Kapitsa_parameters_and_data
 note: Программа и её календарь не переписаны; данный файл отражает только состояние репозитория, не меняет приоритеты исследования.
