@@ -20,7 +20,7 @@ WITNESS_PROBES = {
 PROJECT_URL = "https://oracc.museum.upenn.edu/etcsri"
 
 
-def _artifact_ids(value):
+def artifact_ids(value):
     return set(ARTIFACT_ID.findall(value)) if isinstance(value, str) else set()
 
 
@@ -29,7 +29,7 @@ def _sha(path):
         return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
-def _oracc_identifiers(path):
+def oracc_identifiers(path):
     records, artifacts = set(), {}
     with path.open(encoding="utf-8") as stream:
         for line in stream:
@@ -41,7 +41,7 @@ def _oracc_identifiers(path):
                 raise ValueError(f"SRC-008: повтор идентификатора {identifier}")
             records.add(identifier)
             native = row["native"]
-            record_artifacts = _artifact_ids(identifier) | _artifact_ids(native.get("id_text"))
+            record_artifacts = artifact_ids(identifier) | artifact_ids(native.get("id_text"))
             for artifact in record_artifacts:
                 artifacts.setdefault(artifact, set()).add(native.get("genre") or "unknown")
     return records, artifacts
@@ -56,7 +56,7 @@ def _lines(nodes):
                 yield from _lines(node[key])
 
 
-def _witness_ids(value):
+def witness_ids(value):
     return {
         reference[5:] for reference in value.get("has-witness", [])
         if reference.startswith("cdli:") and ARTIFACT_ID.fullmatch(reference[5:])
@@ -90,7 +90,7 @@ def _dump(path, value):
 
 
 def audit(archive_path, oracc_path, out):
-    oracc_records, oracc_genres = _oracc_identifiers(oracc_path)
+    oracc_records, oracc_genres = oracc_identifiers(oracc_path)
     digest = _sha(archive_path)
     with ZipFile(archive_path) as archive:
         metadata = json.loads(archive.read("etcsri/metadata.json"))
@@ -103,10 +103,10 @@ def audit(archive_path, oracc_path, out):
         }
         ur3 = {key: member for key, member in catalogue.items() if member.get("period") == "Ur III"}
         catalogue_links = {
-            key: _artifact_ids(member.get("cdli_id_numbers")) for key, member in ur3.items()
+            key: artifact_ids(member.get("cdli_id_numbers")) for key, member in ur3.items()
         }
         witness_links = {
-            key: _witness_ids(metadata["witnesses"].get(key, {})) for key in ur3
+            key: witness_ids(metadata["witnesses"].get(key, {})) for key in ur3
         }
         link_views = {
             "catalogue_cdli_id_numbers": _link_audit(catalogue_links, oracc_genres),
