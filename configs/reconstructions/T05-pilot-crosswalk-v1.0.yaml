@@ -1,0 +1,70 @@
+schema_version: '1.0'
+crosswalk_version: '1.0.0'
+source_field: provenience
+unknown_labels:
+  - unknown
+  - uncertain
+  - uncertain (mod. uncertain)
+unmapped_labels:
+  - Umma region
+  - Nippur Region
+mappings:
+  Ur:
+    - place_id: '912985'
+      place_uri: https://pleiades.stoa.org/places/912985
+      basis: Точная метка Ur каталога и нативный Name Ur в этом Place.
+      sources:
+        - https://pleiades.stoa.org/places/912985
+        - https://pleiades.stoa.org/places/912985/ur
+        - https://oracc.museum.upenn.edu/epsd2/admin/ur3/P102656
+  Nippur:
+    - place_id: '912910'
+      place_uri: https://pleiades.stoa.org/places/912910
+      basis: Точная метка Nippur каталога и нативный Name Nippur в этом Place.
+      sources:
+        - https://pleiades.stoa.org/places/912910
+        - https://pleiades.stoa.org/places/912910/nippur
+        - https://oracc.museum.upenn.edu/epsd2/admin/ur3/P100141
+  Umma:
+    - place_id: '44626252'
+      place_uri: https://pleiades.stoa.org/places/44626252
+      basis: Точная метка Umma каталога и нативный Name Umma в этом Place.
+      sources:
+        - https://pleiades.stoa.org/places/44626252
+        - https://pleiades.stoa.org/places/44626252/umma
+        - https://oracc.museum.upenn.edu/epsd2/admin/ur3/P100001
+  Umma (mod. Tell Jokha):
+    - place_id: '44626252'
+      place_uri: https://pleiades.stoa.org/places/44626252
+      basis: Составная метка каталога соотносится с отдельными Name Umma и нативным именем, включающим Tell Jokha.
+      sources:
+        - https://pleiades.stoa.org/places/44626252
+        - https://pleiades.stoa.org/places/44626252/umma
+        - https://pleiades.stoa.org/places/44626252/tall-guha-1
+        - https://oracc.museum.upenn.edu/epsd2/admin/ur3/P100991
+        - https://cdli.earth/proveniences/154
+  Girsu:
+    - place_id: '912855'
+      place_uri: https://pleiades.stoa.org/places/912855
+      basis: Точная метка Girsu каталога и нативный Name Girsu в этом Place.
+      sources:
+        - https://pleiades.stoa.org/places/912855
+        - https://pleiades.stoa.org/places/912855/girsu
+        - https://oracc.museum.upenn.edu/epsd2/admin/ur3/P100144
+  Girsu (mod. Tello):
+    - place_id: '912855'
+      place_uri: https://pleiades.stoa.org/places/912855
+      basis: Составная метка каталога соотносится с Name Girsu и Place Girsu/Tello, связанным с Location Girsu (Tell Telloh).
+      sources:
+        - https://pleiades.stoa.org/places/912855
+        - https://pleiades.stoa.org/places/912855/girsu
+        - https://pleiades.stoa.org/places/912855/osm-location
+        - https://oracc.museum.upenn.edu/epsd2/admin/ur3/P114364
+  Lagash:
+    - place_id: '959120263'
+      place_uri: https://pleiades.stoa.org/places/959120263
+      basis: Точная метка Lagash каталога и нативный Name Lagash/Lagaš в отдельном Place для Lagash.
+      sources:
+        - https://pleiades.stoa.org/places/959120263
+        - https://pleiades.stoa.org/places/959120263/name.2017-05-08.0096542310
+        - https://oracc.museum.upenn.edu/epsd2/admin/ur3/P110472

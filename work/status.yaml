@@ -64,11 +64,14 @@ pilot_data_cycle:
   next_front: T05
 harmonization_cycle:
   target: T05
-  status: in_progress
+  status: review
   task: work/tasks/TASK-T05.md
   handoff: work/tasks/handoff-T05-checkpoint.md
   source_input: work/tasks/handoff-T04.md
   readiness_audit: tools/audit_t05_readiness.py
+  contract: docs/methodology/t05-harmonization-contract.md
+  decision: docs/decisions/DEC-0009-t05-pilot-harmonization.md
+  report: docs/methodology/t05-pilot-harmonization-results.md
 dataset_discovery:
   status: catalog_candidates_documented_index_search_pending
   task: work/tasks/TASK-DATENO.md
