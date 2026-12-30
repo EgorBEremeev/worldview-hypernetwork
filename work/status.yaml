@@ -82,10 +82,13 @@ replication_cycle:
   task: work/tasks/TASK-T09.md
   handoff: work/tasks/handoff-program-continuation.md
 dataset_discovery:
-  status: catalog_candidates_documented_index_search_pending
+  status: ready_for_author_review
   task: work/tasks/TASK-DATENO.md
   report: docs/methodology/dateno-research-datasets.md
-  condition: functional_public_dateno_browser_or_authorized_api
+  tool: tools/dateno_search.py
+  credential_template: .env.example
+  api_tier: free_200_day_500_month
+  condition: author_review_and_publisher_license_check_before_download
 next_candidates:
   - ref: T05
     status: ready_for_author_review

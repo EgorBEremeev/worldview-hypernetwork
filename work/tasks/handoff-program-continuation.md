@@ -12,7 +12,9 @@
 
 ## Dateno
 
-[Матрица источников](../../docs/methodology/dateno-research-datasets.md) сохранена в `0d5b9fa`. Реестр каталогов доступен. Доступ к поисковым карточкам требует рабочего браузера или авторизованного API. Зафиксированы HTTP 403 у API без ключа и пустая HTML-оболочка веб-поиска при запросе без браузера. Поиск карточек возобновляется при появлении доступного канала. До этого можно проверять версии и происхождение наборов напрямую у издателей.
+Аккаунт `agent.egor.b.eremeev@gmail.com` зарегистрирован на `my.dateno.io` (почта подтверждена), активирован тариф **Free** (`$0 / forever`, квоты `200/day`, `500/month`), основной API-ключ сохранён только в локальном игнорируемом Git `.env` (шаблон — [`.env.example`](../../.env.example)). Авторизованный read-only клиент [`tools/dateno_search.py`](../../tools/dateno_search.py) проверен вживую (параметр `apikey`; `Authorization: Bearer` на `/search/0.2/query` возвращает 401) и покрыт тестами [`tests/test_dateno_search.py`](../../tests/test_dateno_search.py).
+
+В [матрице источников](../../docs/methodology/dateno-research-datasets.md) зафиксированы результаты всех запланированных узких запросов и контролей каталогов (HTTP 200; остаток квоты после серии — `175/200`). Подтверждены карточки HYDE (`cdi99991447`), агрегаторские копии Pleiades, PeriodO и раннего Seshat (`2011–2016`), а также новые кандидаты для проверки у издателей (`Near Eastern radiocarbon CONTEXT database`, `Archaeological Assessments of Land Use in Mesopotamia and Arabia at 6000 BP`, `DATAMESOP`, `Ur III Empire 2112-2004 BCE`). Отрицательные результаты зафиксированы явно: фильтр `source.uid=cdi00000351` (Zenodo) даёт 2225 записей по `dataset`, но **0** по `Cuneiform` и `Seshat`; `source.uid=cdi00001690` (Harvard Dataverse) вернул **0** даже по `data`; `ArchaeoGLOBE` — **0**. Задача [`TASK-DATENO.md`](TASK-DATENO.md) переведена в статус `review`. Сырые наборы не скачивались.
 
 ## Проверка входа для независимого E02
 
