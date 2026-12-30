@@ -1,4 +1,4 @@
-"""Проверить и извлечь мировой ряд из пакета DataHub HYDE 3.3.0."""
+"""Проверить и извлечь мировой ряд из выпуска HYDE 3.3."""
 
 import argparse
 import csv
@@ -7,11 +7,11 @@ import io
 import json
 from decimal import Decimal
 from pathlib import Path
+from zipfile import ZipFile
 
 
-def world_series(directory):
-    regions_file = directory / "popc_r.txt"
-    rows = [line.split() for line in regions_file.read_text(encoding="utf-8").splitlines() if line.strip()]
+def world_series(raw):
+    rows = [line.split() for line in raw.decode("utf-8").splitlines() if line.strip()]
     if not rows or rows[0][0] != "region":
         raise ValueError("popc_r.txt: заголовок региона отсутствует")
     years = [int(value) for value in rows[0][1:]]
@@ -36,6 +36,21 @@ def world_series(directory):
         if total <= 0 or difference > Decimal("0.001"):
             raise ValueError(f"popc_r.txt: сумма регионов и Total расходятся в {year} году")
 
+    return years, totals, max_difference
+
+
+def read_utrecht_archive(path):
+    with ZipFile(path) as archive:
+        if archive.namelist().count("popc_r.txt") != 1:
+            raise ValueError("в первичном архиве должен быть единственный popc_r.txt")
+        member_with_crc_error = archive.testzip()
+        if member_with_crc_error is not None:
+            raise ValueError(f"не совпадает CRC члена ZIP: {member_with_crc_error}")
+        return world_series(archive.read("popc_r.txt"))
+
+
+def read_datahub_directory(directory):
+    years, totals, max_difference = world_series((directory / "popc_r.txt").read_bytes())
     with (directory / "data/population.csv").open(encoding="utf-8", newline="") as stream:
         provided = [(int(row["year"]), int(row["population"])) for row in csv.DictReader(stream)]
     if provided != [(year, round(total)) for year, total in zip(years, totals)]:
@@ -45,10 +60,15 @@ def world_series(directory):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input", required=True, type=Path)
+    sources = parser.add_mutually_exclusive_group(required=True)
+    sources.add_argument("--input", type=Path, help="каталог пакета DataHub")
+    sources.add_argument("--archive", type=Path, help="первичный архив Utrecht University")
     parser.add_argument("--out", required=True, type=Path)
     args = parser.parse_args()
-    years, totals, max_difference = world_series(args.input)
+    if args.archive is not None:
+        years, totals, max_difference = read_utrecht_archive(args.archive)
+    else:
+        years, totals, max_difference = read_datahub_directory(args.input)
     stream = io.StringIO(newline="")
     writer = csv.writer(stream, lineterminator="\n")
     writer.writerow(("year", "population_people"))

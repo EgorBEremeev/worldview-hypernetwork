@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-001",
+  "dataset_name": "History Database of the Global Environment",
+  "release_id": "HYDE 3.3, hyde33_c7_base_mrt2023, 2023-11-30",
+  "release_url": "https://doi.org/10.24416/UU01-AEZZIT",
+  "retrieved_at_utc": "2026-12-30",
+  "acquisition": "Архив скачан пользователем по указанному URI Utrecht University и передан по локальному пути 30 декабря 2026 года.",
+  "coverage": "Мировой охват, 203 страновые группы и 27 регионов в проверенных таблицах населения. 126 временных меток от −10000 до 2023. В архиве 36 текстовых таблиц населения и землепользования.",
+  "license": "CC BY 4.0, согласно указателю версии издателя в манифесте снимка OWID",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Klein Goldewijk, Beusen, Doelman, Stehfest, Utrecht University / PBL Netherlands Environmental Assessment Agency, HYDE 3.3.",
+  "population_unit": "persons",
+  "method": "Извлечение popc_r.txt без распаковки архива на диск, проверка ZIP CRC и суммы 27 регионов. Исходная строка Total без округления. tools/prepare_e02_hyde.py --archive.",
+  "analysis_use": "protocol",
+  "lineage_limit": "popc_r.txt совпадает побайтно с таблицей, полученной через DataHub 3.3.0. Это подтверждает происхождение входа E02 в данном выпуске, а не независимость двух рядов. Построчное происхождение ранних оценок и их неопределённость не установлены.",
+  "source_snapshot_reference": {
+    "url": "https://github.com/owid/etl/blob/master/snapshots/hyde/2024-01-02/all_indicators.zip.dvc",
+    "snapshot_date": "2024-01-02",
+    "file_size_bytes": 3241856,
+    "md5": "0bdb73545b49292dbe424acf0207f038"
+  },
+  "archive_verification": {
+    "member_count": 36,
+    "crc_all_members": "pass"
+  },
+  "population_members": [
+    {
+      "member": "popc_r.txt",
+      "use": "E02",
+      "size_bytes": 65226,
+      "sha256": "155d949e48c80ccc4365ba805c8cc66420ad091cbef1c8832b08bc95f1a96303"
+    },
+    {
+      "member": "popc_c.txt",
+      "use": "Контроль числа временных меток и мирового итога",
+      "size_bytes": 451060,
+      "sha256": "dc0e7d35020724e6674b1967738cf533ee7a9bd07d3e70df070afddfceafd011"
+    }
+  ],
+  "series_sha256": "090704eb7bd999c9b92376ed7f0da8cd3ec0b9dac09e88554951470ef4e74dce",
+  "files": [
+    {
+      "path": "data/raw/all_indicators.zip",
+      "url": "https://geo.public.data.uu.nl/vault-hyde/HYDE%203.3%5B1701183392%5D/original/hyde33_c7_base_mrt2023/txt/all_indicators.zip",
+      "size_bytes": 3241856,
+      "sha256": "1e198e2b2329f015108f5833447423da24c657f74e3d50fb86a32dac09d5c033"
+    }
+  ]
+}
