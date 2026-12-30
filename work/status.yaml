@@ -62,9 +62,16 @@ pilot_data_cycle:
   review_verdict: accepted
   handoff: work/tasks/handoff-T04.md
   next_front: T05
+harmonization_cycle:
+  target: T05
+  status: in_progress
+  task: work/tasks/TASK-T05.md
+  handoff: work/tasks/handoff-T05-checkpoint.md
+  source_input: work/tasks/handoff-T04.md
+  readiness_audit: tools/audit_t05_readiness.py
 next_candidates:
   - ref: T05
-    status: proposed
+    status: in_progress
     condition: use_verified_pilot_inputs_and_preserve_chronological_and_spatial_uncertainty
   - ref: ARD
     status: deferred
