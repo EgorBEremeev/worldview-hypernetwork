@@ -121,6 +121,11 @@ synthetic_clock_cycle:
   change_points_review: work/tasks/review-E08-B-change-points.md
   change_points_status: reproduced
   historical_stage: requires_independent_W_lineage_and_dating
+memory_cycle:
+  experiment: E07
+  status: source_preflight_complete
+  task: work/tasks/TASK-E07-PREFLIGHT.md
+  next: preregister_synthetic_B_under_fixed_contacts
 dataset_discovery:
   status: ready_for_author_review
   task: work/tasks/TASK-DATENO.md
