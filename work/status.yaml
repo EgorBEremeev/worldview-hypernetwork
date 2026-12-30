@@ -78,9 +78,19 @@ harmonization_cycle:
 replication_cycle:
   target: T09
   experiment: E02
-  status: in_progress
+  status: results_ready_for_author_review
   task: work/tasks/TASK-T09.md
-  handoff: work/tasks/handoff-program-continuation.md
+  handoff: work/tasks/handoff-T09-hyde.md
+  report: docs/methodology/e02-demographic-results.md
+  review: work/tasks/review-T09.md
+  review_verdict: reproduced_in_scope
+  verified_implementation: 55bbf83
+  original_fit: source_sample_and_criterion_unresolved
+annotation_cycle:
+  target: T06
+  status: in_progress
+  task: work/tasks/TASK-T06.md
+  draft_codebook: docs/codebooks/t06-w-pilot-v0.1.0.md
 dataset_discovery:
   status: ready_for_author_review
   task: work/tasks/TASK-DATENO.md
@@ -97,6 +107,9 @@ next_candidates:
     status: deferred
     condition: explicit_author_instruction_on_category_summary
   - ref: E02
+    status: results_ready_for_author_review
+    condition: identify_original_fit_sample_and_check_second_reconstruction
+  - ref: T06
     status: in_progress
-    condition: retrieve_original_Kapitsa_parameters_and_data
+    condition: verify_text_release_and_prepare_blind_qualified_annotation
 note: Программа и её календарь не переписаны; данный файл отражает только состояние репозитория, не меняет приоритеты исследования.
