@@ -130,7 +130,7 @@ def _stage(root, directory, source_id):
     if mapping != expected:
         raise ValueError("T04 QC inputs не совпадают с манифестом")
     return {"directory": directory, "paths": paths, "hashes": before, "manifest_path": manifest_path,
-            "manifest_hash": manifest_hash, "manifest": manifest, "qc": qc, "inputs": mapping}
+            "manifest_hash": manifest_hash, "manifest": manifest, "qc": qc, "inputs": {item["path"]: item for item in manifest["files"]}}
 
 
 def _check_row(row, stage, label, issue=False):
@@ -141,14 +141,29 @@ def _check_row(row, stage, label, issue=False):
     qc = stage["qc"]
     if (row["source_id"], row["release_id"]) != (qc["source_id"], qc["release_id"]):
         raise ValueError(f"{label}: источник или релиз не совпадает с QC")
-    if row["input_path"] not in stage["inputs"] or row["input_sha256"] != stage["inputs"][row["input_path"]][0]:
+    manifest_file = stage["inputs"].get(row["input_path"])
+    if manifest_file is None or row["input_sha256"] != manifest_file["sha256"]:
         raise ValueError(f"{label}: происхождение не совпадает с T04 inputs")
     if issue:
         _text(row.get("reason"), f"{label}.reason")
     else:
-        _text(row.get("source_record_id"), f"{label}.source_record_id")
-        if not isinstance(row.get("native"), dict):
+        record_id = _text(row.get("source_record_id"), f"{label}.source_record_id")
+        expected_id = manifest_file.get("source_record_id")
+        if expected_id is not None and record_id != expected_id:
+            raise ValueError(f"{label}: source_record_id не совпадает с исходным файлом в манифесте")
+        native = row.get("native")
+        if not isinstance(native, dict):
             raise ValueError(f"{label}.native: требуется объект")
+        locator = "$"
+        if row["source_id"] == "SRC-008":
+            if not re.fullmatch(r"[PQ][0-9]{6}", record_id):
+                raise ValueError(f"{label}: неверный идентификатор ORACC")
+            id_field = "id_text" if record_id.startswith("P") else "id_composite"
+            if native.get(id_field) not in (None, record_id):
+                raise ValueError(f"{label}: native.{id_field} не совпадает с source_record_id")
+            locator = f"/members/{record_id}"
+        if row["record_locator"] != locator:
+            raise ValueError(f"{label}: record_locator не совпадает с ожидаемым {locator}")
 
 
 def _write(stream, obj):

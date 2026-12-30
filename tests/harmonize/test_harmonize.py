@@ -139,6 +139,56 @@ def test_bad_provenance(project):
         run(project)
 
 
+def test_swapped_place_inputs_rejected(project):
+    root, _, pleiades, _ = project
+    qc_path = pleiades / "qc.json"
+    qc = json.loads(qc_path.read_bytes())
+    manifest_path = root / qc["manifest_path"]
+    manifest = yaml.safe_load(manifest_path.read_bytes())
+    first_file = manifest["files"][0]
+    first_file["source_record_id"] = "123"
+    second_file = {**first_file, "path": "data/raw/SRC-006/other.json",
+                   "sha256": "b" * 64, "source_record_id": "456"}
+    manifest["files"].append(second_file)
+    manifest_path.write_text(yaml.safe_dump(manifest), encoding="utf-8")
+    qc["manifest_sha256"] = sha(manifest_path)
+    qc["inputs"].append({key: second_file[key] for key in ("path", "sha256", "file_size_bytes")})
+    qc["counts"]["inputs"] = 2
+    qc_path.write_bytes(encoded(qc))
+
+    records_path = pleiades / "records.jsonl"
+    first = json.loads(records_path.read_bytes())
+    second = {**first, "source_record_id": "456", "native": {"id": "456"}}
+    for key in ("path", "sha256"):
+        second[f"input_{key}"] = second_file[key]
+    records_path.write_bytes(encoded(first) + encoded(second))
+    rebuild_qc(pleiades, 2)
+    assert run(project, name="original")["counts"]["SRC-006"] == 2
+
+    for key in ("input_path", "input_sha256"):
+        first[key], second[key] = second[key], first[key]
+    records_path.write_bytes(encoded(first) + encoded(second))
+    rebuild_qc(pleiades)
+    with pytest.raises(ValueError, match="source_record_id не совпадает с исходным файлом"):
+        run(project)
+    assert not (root / "data/normalized/run/qc.json").exists()
+
+
+@pytest.mark.parametrize(("changes", "message"), [
+    ({"record_locator": "/members/P999999"}, "record_locator"),
+    ({"native": {"id_text": "P999999"}}, "native.id_text"),
+])
+def test_oracc_record_identity_must_match_provenance(project, changes, message):
+    root, oracc, _, _ = project
+    path = oracc / "records.jsonl"
+    row = json.loads(path.read_bytes())
+    path.write_bytes(encoded({**row, **changes}))
+    rebuild_qc(oracc)
+    with pytest.raises(ValueError, match=message):
+        run(project)
+    assert not (root / "data/normalized/run/qc.json").exists()
+
+
 def test_missing_or_changed_qc(project):
     _, oracc, _, _ = project
     qc = oracc / "qc.json"
