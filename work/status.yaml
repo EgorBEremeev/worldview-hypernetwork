@@ -193,6 +193,17 @@ e11_regional_mechanisms_cycle:
   report: docs/methodology/e11-regional-mechanisms-results.md
   review: work/tasks/review-E11-regional-mechanisms.md
   limitation: two_null_cochange_equivalence_tests_inconclusive
+e11_attrition_cycle:
+  experiment: E11
+  evidence_level: B
+  status: reproduced_ready_for_author_review
+  task: work/tasks/TASK-E11-ATTRITION.md
+  protocol: hypotheses/protocols/E11-attrition-v0.4.0.yaml
+  decision: docs/decisions/DEC-0019-e11-attrition.md
+  verified_implementation: 3fcd404
+  report: docs/methodology/e11-attrition-results.md
+  review: work/tasks/review-E11-attrition.md
+  next: population_turnover_endogenous_roles_and_contact_budget
 intermediate_maximum_cycle:
   experiment: E12
   evidence_level: B
