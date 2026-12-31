@@ -274,6 +274,7 @@ spatial_readiness_cycle:
   religion_source_report: docs/methodology/e09-sccsr-readiness.md
   religion_source_manifest: data/manifests/E09-sccsr.json
   religion_source_limitation: no_fully_contained_answer_interval_and_no_verified_witness_link
+  merneptah_witness_audit: work/tasks/TASK-E09-MERNEPTAH-WITNESSES.md
 next_candidates:
   - ref: T05
     status: ready_for_author_review
