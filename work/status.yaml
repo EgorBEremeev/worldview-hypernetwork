@@ -232,6 +232,9 @@ spatial_readiness_cycle:
   footprints_report: docs/methodology/e09-south-levant-footprints.md
   footprint_manifest: data/manifests/E09-south-levant-survey-footprints.json
   sources_task: work/tasks/TASK-E09-SURVEY-DEPENDENCE.md
+  sources_report: docs/methodology/e09-south-levant-survey-dependence.md
+  sources_verified_implementation: cfc2488
+  sources_limitation: all_pooled_cells_connected_by_known_lineage
   condition: geographic_support_preflight_only
 next_candidates:
   - ref: T05
