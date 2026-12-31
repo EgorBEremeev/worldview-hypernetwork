@@ -172,10 +172,12 @@ agent_observation_cycle:
 e11_mechanism_trace_cycle:
   experiment: E11
   evidence_level: B
-  status: protocol_frozen_implementation_in_progress
+  status: mechanism_trace_reproduced_ready_for_author_review
   task: work/tasks/TASK-E11-MECHANISM-TRACE.md
   protocol: hypotheses/protocols/E11-mechanism-trace-v0.2.0.yaml
   decision: docs/decisions/DEC-0017-e11-mechanism-trace.md
+  verified_implementation: 23597f8
+  report: docs/methodology/e11-mechanism-trace-results.md
 intermediate_maximum_cycle:
   experiment: E12
   evidence_level: B
