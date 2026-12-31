@@ -208,6 +208,18 @@ e11_attrition_cycle:
   review: work/tasks/review-E11-attrition.md
   next: population_turnover_endogenous_roles_and_contact_budget
   turnover_exact_control: work/tasks/TASK-E11-TURNOVER-READINESS.md
+e11_turnover_cycle:
+  experiment: E11
+  evidence_level: B
+  status: reproduced_ready_for_author_review
+  task: work/tasks/TASK-E11-TURNOVER.md
+  protocol: hypotheses/protocols/E11-turnover-v0.5.0.yaml
+  decision: docs/decisions/DEC-0020-e11-turnover.md
+  verified_implementation: 15e3d45
+  report: docs/methodology/e11-turnover-results.md
+  review: work/tasks/review-E11-turnover.md
+  exact_visibility_control: work/tasks/TASK-E11-ID-LINK-READINESS.md
+  next: independently_calibrated_id_linkage_and_endogenous_agent_dynamics
 intermediate_maximum_cycle:
   experiment: E12
   evidence_level: B
