@@ -48,6 +48,14 @@ synthetic_cycle:
     T02: review
     T03: review
     WP4: accepted
+e05_observation_order_audit:
+  experiment: E05
+  evidence_level: A
+  status: exact_control_reproduced
+  task: work/tasks/TASK-E05-OBSERVATION-ORDER.md
+  report: docs/methodology/e05-observation-order.md
+  auditor: tools/audit_e05_observation_order.py
+  next: observation_controls_for_varying_hidden_types
 pilot_data_cycle:
   target: T04
   status: ready_for_author_review
