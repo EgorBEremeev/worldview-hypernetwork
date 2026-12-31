@@ -12,12 +12,12 @@ import yaml
 
 from worldview.schemas import load_document, validate_manifest, validate_protocol
 
-from . import e03, e04, e05, e06, e07, e08, e10, e11
+from . import e03, e04, e05, e06, e07, e08, e10, e11, e12
 from .common import fold_seeds
 
 
 REGISTRY = Path("docs/program/worldview-hypernetwork-hypotheses-v1.0.yaml")
-RUNNERS = {"E03": e03.run, "E04": e04.run, "E05": e05.run, "E06": e06.run, "E07": e07.run, "E08": e08.run, "E10": e10.run, "E11": e11.run}
+RUNNERS = {"E03": e03.run, "E04": e04.run, "E05": e05.run, "E06": e06.run, "E07": e07.run, "E08": e08.run, "E10": e10.run, "E11": e11.run, "E12": e12.run}
 
 
 def _within(path, parent, label):
