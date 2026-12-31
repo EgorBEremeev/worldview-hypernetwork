@@ -1,11 +1,12 @@
 """E08/B: synthetic recovery of the family of clocks generating changes in W."""
 
 from itertools import pairwise
-from math import fsum, hypot, isfinite, sqrt
+from math import fsum, isfinite, sqrt
 from random import Random
 from statistics import fmean
 
 from .common import bootstrap_indices, effect_status, fold_seeds, mean_effect
+from .common import fit_ols as _fit_ols
 
 
 _SIGNAL_COLUMN = {
@@ -103,56 +104,6 @@ def _panel(parameters, scenario, seed):
             raise ValueError("E08: nonfinite synthetic outcome")
         response.append(outcome)
     return rows, response
-
-
-def _dot(left, right):
-    return fsum(a * b for a, b in zip(left, right))
-
-
-def _fit_ols(rows, response, columns, rank_tolerance):
-    """Use scaled, twice-orthogonalized columns and retain nested design order."""
-    orthogonal = []
-    upper_columns = []
-    retained = []
-    dropped = []
-    scales = []
-    for name in columns:
-        values = [row[name] for row in rows]
-        scale = hypot(*values)
-        if scale == 0:
-            dropped.append(name)
-            continue
-        residual = [value / scale for value in values]
-        projections = [0.0] * len(orthogonal)
-        for _ in range(2):
-            for index, direction in enumerate(orthogonal):
-                projection = _dot(residual, direction)
-                projections[index] += projection
-                residual = [value - projection * basis for value, basis in zip(residual, direction)]
-        residual_norm = hypot(*residual)
-        if residual_norm <= rank_tolerance:
-            dropped.append(name)
-            continue
-        retained.append(name)
-        scales.append(scale)
-        upper_columns.append([*projections, residual_norm])
-        orthogonal.append([value / residual_norm for value in residual])
-
-    projected_response = [_dot(response, direction) for direction in orthogonal]
-    scaled_coefficients = [0.0] * len(retained)
-    for row_index in reversed(range(len(retained))):
-        later = fsum(
-            upper_columns[column_index][row_index] * scaled_coefficients[column_index]
-            for column_index in range(row_index + 1, len(retained))
-        )
-        scaled_coefficients[row_index] = (
-            projected_response[row_index] - later
-        ) / upper_columns[row_index][row_index]
-    coefficients = {
-        name: coefficient / scale
-        for name, coefficient, scale in zip(retained, scaled_coefficients, scales)
-    }
-    return coefficients, dropped
 
 
 def _panel_rmse(model, rows, outcomes):
