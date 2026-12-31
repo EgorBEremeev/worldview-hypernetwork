@@ -90,6 +90,9 @@ replication_cycle:
   original_fit: source_sample_and_criterion_unresolved
   second_source_readiness: docs/methodology/e02-second-reconstruction-readiness.md
   published_edition_check: docs/methodology/e02-kapitza-edition-audit.md
+  later_forecast_task: work/tasks/TASK-E02-WPP2024-FORECAST.md
+  later_forecast_report: docs/methodology/e02-wpp2024-forecast-results.md
+  later_forecast_run: experiments/runs/E02-WPP2024-forecast
 annotation_cycle:
   target: T06
   status: source_and_tooling_verified
