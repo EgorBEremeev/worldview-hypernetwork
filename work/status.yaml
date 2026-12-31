@@ -2,7 +2,7 @@ schema_version: '1.0'
 project: worldview-hypernetwork
 repository: worldview-hypernetwork
 release: v0.1.0-bootstrap
-as_of: '2026-12-30'
+as_of: '2026-12-31'
 research_program:
   version: '1.0'
   status: preserved_unmodified
@@ -88,6 +88,7 @@ replication_cycle:
   primary_source: data/manifests/SRC-001-hyde33-utrecht.json
   primary_source_run: experiments/runs/E02-HYDE33-utrecht
   original_fit: source_sample_and_criterion_unresolved
+  second_source_readiness: docs/methodology/e02-second-reconstruction-readiness.md
 annotation_cycle:
   target: T06
   status: source_and_tooling_verified
@@ -123,9 +124,22 @@ synthetic_clock_cycle:
   historical_stage: requires_independent_W_lineage_and_dating
 memory_cycle:
   experiment: E07
-  status: source_preflight_complete
-  task: work/tasks/TASK-E07-PREFLIGHT.md
-  next: preregister_synthetic_B_under_fixed_contacts
+  evidence_level: B
+  status: ready_for_author_review
+  task: work/tasks/TASK-E07-B.md
+  source_preflight: work/tasks/TASK-E07-PREFLIGHT.md
+  protocol: hypotheses/protocols/E07-v1.0.0.yaml
+  report: docs/methodology/e07-synthetic-results.md
+  review: work/tasks/review-E07-B.md
+  verified_implementation: 349a201
+  historical_stage: requires_dated_access_transmission_and_independent_W
+radiation_cycle:
+  experiment: E06
+  evidence_level: B
+  status: protocol_frozen_implementation_in_progress
+  task: work/tasks/TASK-E06-PILOT.md
+  protocol: hypotheses/protocols/E06-v1.0.0.yaml
+  decision: docs/decisions/DEC-0013-e06-synthetic-branches.md
 dataset_discovery:
   status: ready_for_author_review
   task: work/tasks/TASK-DATENO.md
