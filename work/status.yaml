@@ -148,10 +148,21 @@ radiation_cycle:
 crisis_cycle:
   experiment: E10
   evidence_level: B
-  status: protocol_frozen_implementation_in_progress
+  status: reproduced_with_limitations_ready_for_author_review
   task: work/tasks/TASK-E10-B.md
   protocol: hypotheses/protocols/E10-v1.0.0.yaml
   decision: docs/decisions/DEC-0014-e10-synthetic-disruption.md
+  verified_implementation: a74e586
+  report: docs/methodology/e10-synthetic-results.md
+  review: work/tasks/review-E10-B.md
+  limitation: two_memory_and_loss_contrasts_inconclusive
+agent_observation_cycle:
+  experiment: E11
+  evidence_level: B
+  status: observation_protocol_frozen_implementation_in_progress
+  task: work/tasks/TASK-E11-OBSERVATION.md
+  protocol: hypotheses/protocols/E11-observation-v0.1.0.yaml
+  decision: docs/decisions/DEC-0015-e11-two-source-observation.md
 dataset_discovery:
   status: ready_for_author_review
   task: work/tasks/TASK-DATENO.md
