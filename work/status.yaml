@@ -182,6 +182,17 @@ e11_mechanism_trace_cycle:
   decision: docs/decisions/DEC-0017-e11-mechanism-trace.md
   verified_implementation: 23597f8
   report: docs/methodology/e11-mechanism-trace-results.md
+e11_regional_mechanisms_cycle:
+  experiment: E11
+  evidence_level: B
+  status: reproduced_with_limitations_ready_for_author_review
+  task: work/tasks/TASK-E11-REGIONAL-MECHANISMS.md
+  protocol: hypotheses/protocols/E11-regional-mechanisms-v0.3.0.yaml
+  decision: docs/decisions/DEC-0018-e11-regional-mechanisms.md
+  verified_implementation: da27a1b
+  report: docs/methodology/e11-regional-mechanisms-results.md
+  review: work/tasks/review-E11-regional-mechanisms.md
+  limitation: two_null_cochange_equivalence_tests_inconclusive
 intermediate_maximum_cycle:
   experiment: E12
   evidence_level: B
