@@ -7,6 +7,7 @@ from statistics import fmean
 
 from .common import adjusted_level, bootstrap_indices, effect_status, fold_seeds, mean_effect
 from .poisson import Observation, fit_poisson, predict_poisson
+from .poisson import poisson_sample as _poisson_sample
 
 
 _BRANCHES = range(5)
@@ -63,16 +64,6 @@ def _network_effect(parameters, mechanism, branch, past):
         half = parameters["saturation_half"]
         return parameters["saturation_positive"] * _sat(previous, half) + parameters["saturation_negative"] * _sat(following, half)
     return 0.0
-
-
-def _poisson_sample(rate, rng):
-    # Количество единичных пуассоновских приходов до модельного времени rate.
-    time = rng.expovariate(1.0)
-    count = 0
-    while time <= rate:
-        count += 1
-        time += rng.expovariate(1.0)
-    return count
 
 
 def _panel(parameters, scenario, seed):

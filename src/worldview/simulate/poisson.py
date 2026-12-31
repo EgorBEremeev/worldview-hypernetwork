@@ -125,3 +125,13 @@ def fit_poisson(rows, *, ridge, gradient_tolerance, max_iterations):
             raise ValueError("E06: не найден допустимый шаг регрессии Пуассона")
 
     raise ValueError(f"E06: регрессия Пуассона не сошлась за {max_iterations} итераций (градиент на строку {maximum:.6g})")
+
+
+def poisson_sample(rate, rng):
+    # Количество единичных пуассоновских приходов до модельного времени rate.
+    time = rng.expovariate(1.0)
+    count = 0
+    while time <= rate:
+        count += 1
+        time += rng.expovariate(1.0)
+    return count
