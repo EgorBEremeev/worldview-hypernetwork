@@ -270,6 +270,10 @@ spatial_readiness_cycle:
   sources_verified_implementation: cfc2488
   sources_limitation: all_pooled_cells_connected_by_known_lineage
   condition: geographic_support_preflight_only
+  religion_source_task: work/tasks/TASK-E09-SCCSR-READINESS.md
+  religion_source_report: docs/methodology/e09-sccsr-readiness.md
+  religion_source_manifest: data/manifests/E09-sccsr.json
+  religion_source_limitation: no_fully_contained_answer_interval_and_no_verified_witness_link
 next_candidates:
   - ref: T05
     status: ready_for_author_review

@@ -1,0 +1,33 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-E09-SCCSR",
+  "dataset_name": "Standard Cross-Cultural Sample of Religion, curated DRH exports",
+  "attribution": "Victor Møller Poulsen, Rachel Spicer, Edward Slingerland, Michael Muthukrishna, M. Willis Monroe. Standard Cross-Cultural Sample of Religion, Database of Religious History.",
+  "release_url": "https://github.com/religionhistory/SCCSR/tags",
+  "retrieved_at_utc": "2026-12-31",
+  "license": "CC BY 4.0, лицензии зафиксированы в обоих тегах авторского репозитория",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "website_terms_url": "https://religiondatabase.org/landing/terms-of-use",
+  "unit": "Ответ эксперта на вопрос, с датами, регионом, записью и заметкой. Разные ответы могут относиться к одному вопросу и записи.",
+  "use_limit": "Предварительный источниковедческий отбор. Региональные метки и интервалы записи не дают датировки отдельного исторического свидетельства. Геометрия и тексты не выводятся в агрегат.",
+  "files": [
+    {
+      "tag": "v1",
+      "commit": "ad95f44797e9f28df2885c091d0d5284555acfdc",
+      "path": "data/raw/SCCSR-v1/drh_tables.zip",
+      "url": "https://raw.githubusercontent.com/religionhistory/SCCSR/ad95f44797e9f28df2885c091d0d5284555acfdc/data_clean/drh_tables.zip",
+      "license_file": "https://raw.githubusercontent.com/religionhistory/SCCSR/ad95f44797e9f28df2885c091d0d5284555acfdc/LICENSE",
+      "size_bytes": 23331012,
+      "sha256": "0634a7bf3b6470eb127ea5933cd85327a19c872fe95e16df67f5ad43606c7d14"
+    },
+    {
+      "tag": "v3",
+      "commit": "80698a0edc93bca592b4c3d690bb92b21bdfbe7a",
+      "path": "data/raw/SCCSR-v3/drh_tables.zip",
+      "url": "https://raw.githubusercontent.com/religionhistory/SCCSR/80698a0edc93bca592b4c3d690bb92b21bdfbe7a/data_clean/drh_tables.zip",
+      "license_file": "https://raw.githubusercontent.com/religionhistory/SCCSR/80698a0edc93bca592b4c3d690bb92b21bdfbe7a/LICENSE",
+      "size_bytes": 25671932,
+      "sha256": "fff29d5195d32dfdaf5476757bcf5f28dab87438b38d960a7d3a2cbd4b5c637b"
+    }
+  ]
+}
