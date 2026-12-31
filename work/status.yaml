@@ -158,6 +158,7 @@ crisis_cycle:
   review: work/tasks/review-E10-B.md
   limitation: two_memory_and_loss_contrasts_inconclusive
   settlement_readiness_audit: work/tasks/TASK-E10-SITES.md
+  settlement_readiness_report: docs/methodology/e10-south-levant-readiness.md
 agent_observation_cycle:
   experiment: E11
   evidence_level: B
@@ -168,6 +169,13 @@ agent_observation_cycle:
   verified_implementation: 640d7f6
   report: docs/methodology/e11-observation-results.md
   next: agent_dynamics_and_observation_errors
+e11_mechanism_trace_cycle:
+  experiment: E11
+  evidence_level: B
+  status: protocol_frozen_implementation_in_progress
+  task: work/tasks/TASK-E11-MECHANISM-TRACE.md
+  protocol: hypotheses/protocols/E11-mechanism-trace-v0.2.0.yaml
+  decision: docs/decisions/DEC-0017-e11-mechanism-trace.md
 intermediate_maximum_cycle:
   experiment: E12
   evidence_level: B
