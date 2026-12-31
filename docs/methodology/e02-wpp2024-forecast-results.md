@@ -18,7 +18,7 @@
 
 Оба локальных повтора на Python 3.12.6 дали JSON с SHA-256 `bfa4146ab098e67aa5e118362f1ddc4aae4eaad45ff0d0e30c7785297a86c3de`. Независимый агент пересчитал ошибки собственной формулой через arctan и π/2, сверил обе календарные привязки и линейные контроли. Дополнительно он сверил два продукта ООН за все 74 года. Поля PopTotal и TPopulation1July расходятся на величину порядка 0,001 человека или меньше; за 2023 год значения совпадают. Второй вход имеет SHA-256 `286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc`, 16 557 272 байта. Оба файла относятся к одной реконструкции ООН. [Вторая выгрузка](https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz).
 
-United Nations, Department of Economic and Social Affairs, Population Division (2024). *World Population Prospects 2024, Online Edition*, CC BY 3.0 IGO. Исходные байты, дата снимка и контрольная сумма приведены в карточке. После скачивания указанной там версии в локальный `data/raw/wpp2024/`:
+United Nations, Department of Economic and Social Affairs, Population Division (2024). *World Population Prospects 2024, Online Edition*, CC BY 3.0 IGO. Исходные байты описаны в [манифесте WPP 2024](../../data/manifests/E02-wpp2024.json). После скачивания указанной там версии в локальный `data/raw/wpp2024/`:
 
 ```powershell
 .\.venv\Scripts\python.exe -X utf8 tools/audit_e02_wpp2024_forecast.py --source data/raw/wpp2024/WPP2024_TotalPopulationBySex.csv.gz --out experiments/runs/E02-WPP2024-forecast/result.json

@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-E02-WPP-2024",
+  "dataset_name": "World Population Prospects 2024, Online Edition",
+  "release_id": "2024 Revision, 11 July 2024",
+  "release_url": "https://population.un.org/wpp/",
+  "catalog_url": "https://population.un.org/wpp/assets/downloads.json",
+  "retrieved_at_utc": "2026-12-31",
+  "attribution": "United Nations, Department of Economic and Social Affairs, Population Division (2024). World Population Prospects 2024, Online Edition.",
+  "license": "CC BY 3.0 IGO",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/igo/",
+  "unit": "Одна годовая оценка населения обоих полов, в тысячах человек на 1 июля, опубликованная для агрегата World (LocID 900).",
+  "coverage": "Оценки на 1 июля за 1950–2023. Из выбранных выгрузок исключаются все точки с 2024 года. CSV использует VarID 2 / Medium и для оценок, и для проекций.",
+  "methodology_url": "https://population.un.org/wpp/assets/Files/WPP2024_Methodology.pdf#page=10",
+  "lineage_limit": "Две выгрузки одного выпуска ООН. Они позволяют сверить поля, даты и извлечение данных. Оценки пересматриваются; переписи и другие источники имеют различное покрытие.",
+  "files": [
+    {
+      "path": "data/raw/wpp2024/WPP2024_TotalPopulationBySex.csv.gz",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_TotalPopulationBySex.csv.gz",
+      "http_last_modified": "Fri, 13 Dec 2024 19:11:28 GMT",
+      "size_bytes": 16980593,
+      "sha256": "66b84489fd7875b62de9b40d960b803b8c8439367c98deab89c2f770970925b9",
+      "population_field": "PopTotal",
+      "use": "Основное сравнение"
+    },
+    {
+      "path": "data/raw/wpp2024/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "url": "https://population.un.org/wpp/assets/Excel%20Files/1_Indicator%20(Standard)/CSV_FILES/WPP2024_Demographic_Indicators_Medium.csv.gz",
+      "http_last_modified": "Fri, 13 Dec 2024 19:11:17 GMT",
+      "size_bytes": 16557272,
+      "sha256": "286ac36bb1415e2e1ade03acfef0a29f0e4c087e2f78e38c48f50c5df89082bc",
+      "population_field": "TPopulation1July",
+      "use": "Независимый пересчёт по второму представлению того же ряда"
+    }
+  ]
+}
