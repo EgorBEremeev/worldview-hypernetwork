@@ -204,6 +204,7 @@ e11_attrition_cycle:
   report: docs/methodology/e11-attrition-results.md
   review: work/tasks/review-E11-attrition.md
   next: population_turnover_endogenous_roles_and_contact_budget
+  turnover_exact_control: work/tasks/TASK-E11-TURNOVER-READINESS.md
 intermediate_maximum_cycle:
   experiment: E12
   evidence_level: B
