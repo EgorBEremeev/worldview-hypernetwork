@@ -5,7 +5,7 @@ from math import isfinite
 from random import Random
 from statistics import fmean
 
-from . import e11_mechanism_trace
+from . import e11_mechanism_trace, e11_regional_mechanisms
 from .common import adjusted_level, bootstrap_indices, effect_status, fold_seeds, mean_effect
 from .poisson import poisson_sample
 
@@ -251,9 +251,12 @@ def _validate(config, train_seeds, holdout_seeds):
 def run(config, _registry):
     parameters = config["parameters"]
     if "design" in parameters:
-        if parameters["design"] != "mechanism_trace":
-            raise ValueError("E11: неизвестный дизайн эксперимента")
-        return e11_mechanism_trace.run(config)
+        design = parameters["design"]
+        if design == "mechanism_trace":
+            return e11_mechanism_trace.run(config)
+        if design == "regional_mechanisms":
+            return e11_regional_mechanisms.run(config)
+        raise ValueError("E11: неизвестный дизайн эксперимента")
     train_seeds = list(fold_seeds(config["split"], "train"))
     holdout_seeds = list(fold_seeds(config["split"], "holdout"))
     _validate(config, train_seeds, holdout_seeds)
