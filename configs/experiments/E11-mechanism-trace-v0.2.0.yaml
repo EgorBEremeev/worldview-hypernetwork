@@ -1,0 +1,23 @@
+schema_version: '1.0'
+experiment_id: E11
+protocol: hypotheses/protocols/E11-mechanism-trace-v0.2.0.yaml
+mode: full
+parameters:
+  design: mechanism_trace
+  learners: 12
+  steps: 24
+  change_innovation: 0.125
+  change_diffusion: 0.25
+  witness_probability: 0.7
+  trace_errors: [0.0, 0.25, 0.5]
+  mechanisms: [innovation, diffusion]
+split:
+  train: {first_seed: 1121000, count: 48}
+  holdout: {first_seed: 1122000, count: 96}
+uncertainty:
+  bootstrap_seed: 1123000
+  replicates: 3000
+  familywise_level: 0.95
+  primary_contrasts: 6
+thresholds:
+  brier_margin: 0.001
