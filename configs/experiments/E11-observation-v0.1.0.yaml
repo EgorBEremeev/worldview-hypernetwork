@@ -1,0 +1,24 @@
+schema_version: '1.0'
+experiment_id: E11
+protocol: hypotheses/protocols/E11-observation-v0.1.0.yaml
+mode: full
+parameters:
+  windows_per_phase: 8
+  usual_detection: 0.5
+  usual_stratum_intensity: 50.0
+  coverage_change_A: 0.2
+  heterogeneous_detection: [0.2, 0.8]
+  true_loss_intensity: 30.0
+  scenarios: [stable, coverage_change, heterogeneous_sources, true_loss]
+split:
+  train: {first_seed: 1111000, count: 48}
+  holdout: {first_seed: 1112000, count: 128}
+uncertainty:
+  bootstrap_seed: 1113000
+  replicates: 3000
+  familywise_level: 0.95
+  primary_contrasts: 5
+thresholds:
+  mae_margin: 0.01
+  true_loss_signed_threshold: 0.06
+  bias_margin: 0.02
