@@ -110,6 +110,7 @@ source_family_cycle:
   report: docs/methodology/t07-source-family-audit.md
   condition: qualify_candidate_families_by_dating_lineage_and_W
   regnal_anchor_audit: work/tasks/TASK-T07-REGNAL-ANCHORS.md
+  regnal_anchor_report: docs/methodology/t07-regnal-anchor-results.md
 synthetic_clock_cycle:
   experiment: E08
   evidence_level: B
@@ -156,13 +157,26 @@ crisis_cycle:
   report: docs/methodology/e10-synthetic-results.md
   review: work/tasks/review-E10-B.md
   limitation: two_memory_and_loss_contrasts_inconclusive
+  settlement_readiness_audit: work/tasks/TASK-E10-SITES.md
 agent_observation_cycle:
   experiment: E11
   evidence_level: B
-  status: observation_protocol_frozen_implementation_in_progress
+  status: observation_component_reproduced_ready_for_author_review
   task: work/tasks/TASK-E11-OBSERVATION.md
   protocol: hypotheses/protocols/E11-observation-v0.1.0.yaml
   decision: docs/decisions/DEC-0015-e11-two-source-observation.md
+  verified_implementation: 640d7f6
+  report: docs/methodology/e11-observation-results.md
+  next: agent_dynamics_and_observation_errors
+intermediate_maximum_cycle:
+  experiment: E12
+  evidence_level: B
+  status: ready_for_author_review
+  task: work/tasks/TASK-E12-B.md
+  protocol: hypotheses/protocols/E12-v1.0.0.yaml
+  decision: docs/decisions/DEC-0016-e12-interior-maximum.md
+  verified_implementation: 4e1dfad
+  report: docs/methodology/e12-synthetic-results.md
 dataset_discovery:
   status: ready_for_author_review
   task: work/tasks/TASK-DATENO.md
