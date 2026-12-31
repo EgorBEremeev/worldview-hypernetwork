@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0",
+  "source_id": "SRC-E09-SLV-SURVEY-2025",
+  "canonical_source": "SRC-005",
+  "dataset_name": "From Villages to Empires: Archaeological Settlements of the South Levant from the Chalcolithic to the Byzantine Period",
+  "release_id": "2025 publication; fixed Git snapshot a3537c67cc736fb929291c50a4928a0cd7136dd9",
+  "release_url": "https://doi.org/10.5281/zenodo.15111732",
+  "article_url": "https://doi.org/10.5334/joad.158",
+  "retrieved_at_utc": "2026-12-31",
+  "attribution": "Andrea Titolo and Alessio Palmisano, University of Turin",
+  "license": "CC BY 4.0, stated by the publisher and source repository",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "unit": "Издательский слой полигонов обследований в UTM 36N и слой точек фаз поселений.",
+  "coverage": "Опубликованная география обследований южного Леванта. Полигоны сами по себе не задают полноту, одинаковую вероятность обнаружения или фактический обход в каждой фазе.",
+  "files": [
+    {
+      "path": "data/raw/E10-SOUTH-LEVANT-2025/dataset.gpkg",
+      "url": "https://raw.githubusercontent.com/UnitoAssyrianGovernance/villages-to-empire-dataset/a3537c67cc736fb929291c50a4928a0cd7136dd9/dataset/dataset.gpkg",
+      "size_bytes": 5414912,
+      "sha256": "a0c5ad29b97bf7f961123f7040428fed06835038374e6564383522d646e0e64d",
+      "git_blob_sha1": "37a58a22629c808ea3bbcec5ea0e08fb8b58c7fc"
+    }
+  ]
+}
