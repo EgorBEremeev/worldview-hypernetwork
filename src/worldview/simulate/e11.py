@@ -5,7 +5,7 @@ from math import isfinite
 from random import Random
 from statistics import fmean
 
-from . import e11_attrition, e11_mechanism_trace, e11_regional_mechanisms, e11_turnover
+from . import e11_attrition, e11_linkage, e11_mechanism_trace, e11_regional_mechanisms, e11_turnover
 from .common import adjusted_level, bootstrap_indices, effect_status, fold_seeds, mean_effect
 from .poisson import poisson_sample
 
@@ -260,6 +260,8 @@ def run(config, _registry):
             return e11_attrition.run(config)
         if design == "turnover":
             return e11_turnover.run(config)
+        if design == "linkage":
+            return e11_linkage.run(config)
         raise ValueError("E11: неизвестный дизайн эксперимента")
     train_seeds = list(fold_seeds(config["split"], "train"))
     holdout_seeds = list(fold_seeds(config["split"], "holdout"))
