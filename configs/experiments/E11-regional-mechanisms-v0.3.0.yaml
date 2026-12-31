@@ -1,0 +1,30 @@
+schema_version: '1.0'
+experiment_id: E11
+protocol: hypotheses/protocols/E11-regional-mechanisms-v0.3.0.yaml
+mode: full
+parameters:
+  design: regional_mechanisms
+  regions: 4
+  agents_per_region: 8
+  steps: 32
+  change_innovation: 0.125
+  change_with_driver: 0.25
+  witness_probability: 0.7
+  mechanisms: [independent_innovation, role_reinterpretation, diffusion_only, common_shock, hidden_region_process]
+  trace_profiles:
+    aligned: {flip: 0.0, previous_join: 0.0}
+    noisy: {flip: 0.25, previous_join: 0.0}
+    misdated: {flip: 0.0, previous_join: 0.5}
+    blind: {flip: 0.5, previous_join: 0.0}
+  selective_witness: {agree: 0.9, disagree: 0.5}
+split:
+  train: {first_seed: 1131000, count: 80}
+  holdout: {first_seed: 1132000, count: 192}
+uncertainty:
+  bootstrap_seed: 1133000
+  replicates: 3000
+  familywise_level: 0.95
+  primary_contrasts: 67
+thresholds:
+  brier_margin: 0.001
+  cochange_margin: 0.005
