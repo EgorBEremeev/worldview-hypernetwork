@@ -57,3 +57,5 @@ $python = 'C:\gitScience\worldview-hypernetwork\.venv\Scripts\python.exe'
 Get-FileHash experiments/runs/E09-south-levant-grid-audit-a.json, experiments/runs/E09-south-levant-grid-audit-b.json -Algorithm SHA256
 & $python -X utf8 -m pytest -q -p no:cacheprovider -W error --tb=short tests/test_audit_e09_settlement_grid.py
 ```
+
+Независимый запуск на `77ddd16` в `.worktrees/e09-spatial-review` дал тот же SHA-256. Рецензент отдельно пересчитал ячейки 50 км со сдвигом X (8, 7 и 12), классы LocQual во всём CSV и проверил касания диска с ребром и углом. [Дополнительная проверка слоя обследований](e09-south-levant-footprints.md).

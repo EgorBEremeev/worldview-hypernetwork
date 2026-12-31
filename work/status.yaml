@@ -212,9 +212,14 @@ dataset_discovery:
   condition: author_review_and_publisher_license_check_before_download
 spatial_readiness_cycle:
   experiment: E09
-  status: in_progress
+  status: spatial_preflight_reproduced_ready_for_author_review
   task: work/tasks/TASK-E09-SPATIAL-READINESS.md
+  report: docs/methodology/e09-south-levant-grid-readiness.md
+  verified_implementation: 77ddd16
   input_manifest: data/manifests/E10-south-levant-2025.json
+  footprints_report: docs/methodology/e09-south-levant-footprints.md
+  footprint_manifest: data/manifests/E09-south-levant-survey-footprints.json
+  sources_task: work/tasks/TASK-E09-SURVEY-DEPENDENCE.md
   condition: geographic_support_preflight_only
 next_candidates:
   - ref: T05
