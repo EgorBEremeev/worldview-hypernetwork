@@ -89,6 +89,7 @@ replication_cycle:
   primary_source_run: experiments/runs/E02-HYDE33-utrecht
   original_fit: source_sample_and_criterion_unresolved
   second_source_readiness: docs/methodology/e02-second-reconstruction-readiness.md
+  published_edition_check: docs/methodology/e02-kapitza-edition-audit.md
 annotation_cycle:
   target: T06
   status: source_and_tooling_verified
@@ -195,6 +196,12 @@ dataset_discovery:
   credential_template: .env.example
   api_tier: free_200_day_500_month
   condition: author_review_and_publisher_license_check_before_download
+spatial_readiness_cycle:
+  experiment: E09
+  status: in_progress
+  task: work/tasks/TASK-E09-SPATIAL-READINESS.md
+  input_manifest: data/manifests/E10-south-levant-2025.json
+  condition: geographic_support_preflight_only
 next_candidates:
   - ref: T05
     status: ready_for_author_review
