@@ -228,6 +228,17 @@ e11_turnover_cycle:
   review: work/tasks/review-E11-turnover.md
   exact_visibility_control: work/tasks/TASK-E11-ID-LINK-READINESS.md
   next: independently_calibrated_id_linkage_and_endogenous_agent_dynamics
+e11_linkage_cycle:
+  experiment: E11
+  evidence_level: B
+  status: reproduced_ready_for_author_review
+  task: work/tasks/TASK-E11-LINKAGE-ERRORS.md
+  protocol: hypotheses/protocols/E11-linkage-v0.6.0.yaml
+  decision: docs/decisions/DEC-0021-e11-linkage-errors.md
+  verified_implementation: 02514b9
+  report: docs/methodology/e11-linkage-results.md
+  review: work/tasks/review-E11-linkage.md
+  next: cross_slot_candidate_selection_and_calibration_uncertainty
 intermediate_maximum_cycle:
   experiment: E12
   evidence_level: B
