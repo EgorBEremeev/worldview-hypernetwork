@@ -1,0 +1,36 @@
+schema_version: '1.0'
+experiment_id: E10
+protocol: hypotheses/protocols/E10-v1.0.0.yaml
+mode: full
+parameters:
+  windows_per_panel: 36
+  witness_trials: 512
+  shock_start: [8, 14]
+  shock_duration: [6, 9]
+  followup_windows: 3
+  memory_fast: 0.35
+  memory_slow: 0.88
+  disruption_persistence: 0.5
+  usual_detection: 0.85
+  source_loss_detection: 0.28
+  scenarios:
+    common_shock: {structure: none, memory: preserved, source_loss: false}
+    source_loss: {structure: none, memory: preserved, source_loss: true}
+    link_loss_constant_N: {structure: links, memory: fast, source_loss: false}
+    link_loss_long_memory: {structure: links, memory: slow, source_loss: false}
+    N_loss_memory_preserved: {structure: population, memory: preserved, source_loss: false}
+    N_loss_memory_lost: {structure: population, memory: fast, source_loss: false}
+    institutional_change: {structure: institution, memory: preserved, source_loss: false}
+split:
+  train: {first_seed: 1011000, count: 72}
+  holdout: {first_seed: 1012000, count: 96}
+uncertainty:
+  bootstrap_seed: 1013000
+  replicates: 3000
+  familywise_level: 0.95
+  primary_contrasts: 7
+thresholds:
+  change_mse_margin: 0.00002
+  joint_total_variation_margin: 0.02
+  joint_entropy_margin: 0.02
+  design_rank_tolerance: 1.0e-10
