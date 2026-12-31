@@ -1,0 +1,23 @@
+schema_version: '1.0'
+experiment_id: E11
+protocol: hypotheses/protocols/E11-attrition-v0.4.0.yaml
+mode: full
+parameters:
+  design: attrition
+  initial_agents: 32
+  steps: 16
+  hazard: 0.0625
+  coverage: {archive: 0.7, roster: 0.65, second_form: 0.6, other_genre: 0.55}
+  mechanisms: [stable, population_only, form_loss, archive_loss, genre_shift]
+  date_bin_width: 4
+  late_start: 11
+split:
+  train: {first_seed: 1141000, count: 80}
+  holdout: {first_seed: 1142000, count: 192}
+uncertainty:
+  bootstrap_seed: 1143000
+  replicates: 3000
+  familywise_level: 0.95
+  primary_contrasts: 40
+thresholds:
+  excess_margin: 0.025
