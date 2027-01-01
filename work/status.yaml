@@ -315,6 +315,10 @@ spatial_readiness_cycle:
   ceramic_provenance_task: work/tasks/TASK-E09-CERAMIC-PROVENANCE.md
   ceramic_provenance_report: docs/methodology/e09-ceramic-provenance.md
   ceramic_provenance_status: beth_shean_phase_evidence_without_survey_denominator
+  bonn_naa_task: work/tasks/TASK-E09-BONN-NAA.md
+  bonn_naa_report: docs/methodology/e09-bonn-naa-lineage.md
+  bonn_naa_manifest: data/manifests/E09-bonn-naa.json
+  bonn_naa_status: independently_reproduced_measurement_overlap_and_partial_print_crosswalk
   spatial_cores_task: work/tasks/TASK-E09-SPATIAL-CORES.md
   spatial_cores_report: docs/methodology/e09-spatial-cores.md
   spatial_cores_review: work/tasks/review-E09-spatial-cores.md

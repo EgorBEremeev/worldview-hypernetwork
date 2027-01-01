@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "research_target": "E09 / H08 / T07",
+  "snapshot_date": "2027-01-01",
+  "repository": "Bonn Archaeometry Database, HISKP, University of Bonn",
+  "access": "Публичная выгрузка. Издатель просит ссылаться на базу и исходные статьи. Отдельная лицензия распространения выгрузок не установлена. Байты остаются в локальном raw.",
+  "catalogue_url": "https://mommsen.hiskp.uni-bonn.de/datas.html",
+  "publication_index": "https://mommsen.hiskp.uni-bonn.de/xpubl.html",
+  "releases": {
+    "137": {
+      "index_url": "https://mommsen.hiskp.uni-bonn.de/data/dataindex/137ind.html",
+      "reference": "D’Agata, Goren, Mommsen, Schwedt, Yasur-Landau, 2005, Aegaeum 25, с. 371–379."
+    },
+    "185": {
+      "index_url": "https://mommsen.hiskp.uni-bonn.de/data/dataindex/185ind.html",
+      "reference": "Mommsen, D’Agata, Yasur-Landau, 2009, Excavations at Tel Beth-Shean, т. III, гл. 7C, с. 510–518."
+    }
+  },
+  "files": [
+    {
+      "path": "data/raw/E09-BONN-NAA/137-assaf28.csv",
+      "source_url": "https://mommsen.hiskp.uni-bonn.de/data/137-assaf28.csv",
+      "size_bytes": 16300,
+      "sha256": "58861fb4ead8d127a94d35a89a872bb3e0f74c7b5b75238bc044cc1cf87542c2",
+      "release_id": "137"
+    },
+    {
+      "path": "data/raw/E09-BONN-NAA/137-assaf28.txt",
+      "source_url": "https://mommsen.hiskp.uni-bonn.de/data/137-assaf28.txt",
+      "size_bytes": 21209,
+      "sha256": "87453421ef243c406677dc6b3d0ebbeea829f0bc0ccca94040654cdf5fc76fed",
+      "release_id": "137"
+    },
+    {
+      "path": "data/raw/E09-BONN-NAA/185-bshe28.csv",
+      "source_url": "https://mommsen.hiskp.uni-bonn.de/data/185-bshe28.csv",
+      "size_bytes": 16300,
+      "sha256": "214c240a1feaab6d46e0c8ac1a61177a7c141bc4e57056505bba4968ed28ba34",
+      "release_id": "185"
+    },
+    {
+      "path": "data/raw/E09-BONN-NAA/185-bshe28.txt",
+      "source_url": "https://mommsen.hiskp.uni-bonn.de/data/185-bshe28.txt",
+      "size_bytes": 21209,
+      "sha256": "4c216cd219f2b7e66e0af3a306f7e29e77c909a2abfd959aa437a2f000ca5b52",
+      "release_id": "185"
+    }
+  ]
+}
