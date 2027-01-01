@@ -55,7 +55,12 @@ e05_observation_order_audit:
   task: work/tasks/TASK-E05-OBSERVATION-ORDER.md
   report: docs/methodology/e05-observation-order.md
   auditor: tools/audit_e05_observation_order.py
-  next: observation_controls_for_varying_hidden_types
+  transfer_task: work/tasks/TASK-E05-ARCHIVE-TRANSFER.md
+  transfer_protocol: hypotheses/protocols/E05-archive-transfer-v0.1.0.md
+  transfer_report: docs/methodology/e05-archive-transfer.md
+  transfer_review: work/tasks/review-E05-archive-transfer.md
+  transfer_status: reproduced_aggregate_forecast_sensitive_to_temporal_archive_profile
+  next: dating_error_and_archive_transfer_controls
 pilot_data_cycle:
   target: T04
   status: ready_for_author_review
