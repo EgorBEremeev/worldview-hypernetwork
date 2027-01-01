@@ -303,6 +303,13 @@ spatial_readiness_cycle:
   aphek_relations_task: work/tasks/TASK-E09-APHEK-RELATIONS.md
   aphek_relations_report: docs/methodology/e09-aphek-relations.md
   aphek_relations_status: specific_reported_operation_unconfirmed_no_coverage_denominator
+  ceramic_provenance_task: work/tasks/TASK-E09-CERAMIC-PROVENANCE.md
+  ceramic_provenance_report: docs/methodology/e09-ceramic-provenance.md
+  ceramic_provenance_status: beth_shean_phase_evidence_without_survey_denominator
+  spatial_cores_task: work/tasks/TASK-E09-SPATIAL-CORES.md
+  spatial_cores_report: docs/methodology/e09-spatial-cores.md
+  spatial_cores_review: work/tasks/review-E09-spatial-cores.md
+  spatial_cores_status: no_label_disjoint_pooled_cores_even_after_buffering
 next_candidates:
   - ref: T05
     status: ready_for_author_review
