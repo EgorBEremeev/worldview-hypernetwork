@@ -243,7 +243,16 @@ e11_linkage_cycle:
   verified_implementation: 02514b9
   report: docs/methodology/e11-linkage-results.md
   review: work/tasks/review-E11-linkage.md
-  next: cross_slot_candidate_selection_and_calibration_uncertainty
+  next: internal_identification_and_dependence_of_candidate_errors
+e11_candidate_calibration_audit:
+  experiment: E11
+  evidence_level: A
+  status: exact_controls_and_selected_calibration_cells_reproduced
+  task: work/tasks/TASK-E11-CANDIDATE-CALIBRATION.md
+  protocol: hypotheses/protocols/E11-candidate-calibration-v0.1.0.md
+  report: docs/methodology/e11-candidate-calibration.md
+  review: work/tasks/review-E11-candidate-calibration.md
+  limitation: one_uncertain_calibration_parameter_and_known_population_frequency
 intermediate_maximum_cycle:
   experiment: E12
   evidence_level: B
