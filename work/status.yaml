@@ -262,6 +262,15 @@ e11_candidate_calibration_audit:
   report: docs/methodology/e11-candidate-calibration.md
   review: work/tasks/review-E11-candidate-calibration.md
   limitation: one_uncertain_calibration_parameter_and_known_population_frequency
+e11_alternate_support_audit:
+  experiment: E11
+  evidence_level: A
+  status: alternative_support_and_archive_blind_interval_reproduced
+  task: work/tasks/TASK-E11-ALTERNATE-SUPPORT.md
+  protocol: hypotheses/protocols/E11-alternate-support-v0.1.0.md
+  report: docs/methodology/e11-alternate-support.md
+  review: work/tasks/review-E11-alternate-support.md
+  limitation: exogenous_support_and_synthetic_activity
 intermediate_maximum_cycle:
   experiment: E12
   evidence_level: B
