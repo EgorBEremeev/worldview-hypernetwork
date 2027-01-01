@@ -291,6 +291,9 @@ spatial_readiness_cycle:
   merneptah_witness_audit: work/tasks/TASK-E09-MERNEPTAH-WITNESSES.md
   merneptah_genre_report: docs/methodology/e09-merneptah-genre-control.md
   merneptah_genre_status: genre_control_prepared_local_W_and_J_unavailable
+  aphek_relations_task: work/tasks/TASK-E09-APHEK-RELATIONS.md
+  aphek_relations_report: docs/methodology/e09-aphek-relations.md
+  aphek_relations_status: specific_reported_operation_unconfirmed_no_coverage_denominator
 next_candidates:
   - ref: T05
     status: ready_for_author_review
