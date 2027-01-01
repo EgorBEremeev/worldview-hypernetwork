@@ -2,7 +2,7 @@ schema_version: '1.0'
 project: worldview-hypernetwork
 repository: worldview-hypernetwork
 release: v0.1.0-bootstrap
-as_of: '2026-12-31'
+as_of: '2027-01-01'
 research_program:
   version: '1.0'
   status: preserved_unmodified
@@ -275,6 +275,8 @@ spatial_readiness_cycle:
   religion_source_manifest: data/manifests/E09-sccsr.json
   religion_source_limitation: no_fully_contained_answer_interval_and_no_verified_witness_link
   merneptah_witness_audit: work/tasks/TASK-E09-MERNEPTAH-WITNESSES.md
+  merneptah_genre_report: docs/methodology/e09-merneptah-genre-control.md
+  merneptah_genre_status: genre_control_prepared_local_W_and_J_unavailable
 next_candidates:
   - ref: T05
     status: ready_for_author_review
