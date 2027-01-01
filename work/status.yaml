@@ -48,6 +48,15 @@ synthetic_cycle:
     T02: review
     T03: review
     WP4: accepted
+e04_productivity_audit:
+  experiment: E04
+  evidence_level: A
+  status: exact_productivity_and_repetition_controls_reproduced
+  task: work/tasks/TASK-E04-COMBINATORIAL-PRODUCTIVITY.md
+  protocol: hypotheses/protocols/E04-productivity-v0.1.0.md
+  report: docs/methodology/e04-combinatorial-productivity.md
+  review: work/tasks/review-E04-productivity.md
+  next: dynamic_formation_and_reproduction_mechanisms_and_external_access_measure
 e05_observation_order_audit:
   experiment: E05
   evidence_level: A
