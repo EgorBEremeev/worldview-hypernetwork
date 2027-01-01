@@ -319,6 +319,9 @@ spatial_readiness_cycle:
   bonn_naa_report: docs/methodology/e09-bonn-naa-lineage.md
   bonn_naa_manifest: data/manifests/E09-bonn-naa.json
   bonn_naa_status: independently_reproduced_measurement_overlap_and_partial_print_crosswalk
+  bonn_northern_manifest: data/manifests/E09-bonn-naa-northern.json
+  bonn_northern_report: docs/methodology/e09-bonn-naa-northern.md
+  bonn_northern_status: identical_payload_across_182_249_needs_target_phase_crosswalk
   spatial_cores_task: work/tasks/TASK-E09-SPATIAL-CORES.md
   spatial_cores_report: docs/methodology/e09-spatial-cores.md
   spatial_cores_review: work/tasks/review-E09-spatial-cores.md

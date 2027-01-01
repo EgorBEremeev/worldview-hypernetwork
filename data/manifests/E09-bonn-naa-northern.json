@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "research_target": "E09 / H08 / T07",
+  "snapshot_date": "2027-01-01",
+  "repository": "Bonn Archaeometry Database, HISKP, University of Bonn",
+  "index_urls": [
+    "https://mommsen.hiskp.uni-bonn.de/data/dataindex/182ind.html",
+    "https://mommsen.hiskp.uni-bonn.de/data/dataindex/249ind.html"
+  ],
+  "prior_snapshot": "data/manifests/E09-bonn-naa.json",
+  "access": "Публичные выгрузки для локальной сверки при указании базы и исходных статей. Отдельная лицензия распространения выгрузок не установлена.",
+  "publication_urls": [
+    "https://doi.org/10.1016/j.jas.2009.10.005",
+    "https://doi.org/10.1553/AEUNDL30S569"
+  ],
+  "files": [
+    {
+      "path": "data/raw/E09-BONN-NAA/182-isnaa.csv",
+      "source_url": "https://mommsen.hiskp.uni-bonn.de/data/182-isnaa.csv",
+      "size_bytes": 103821,
+      "sha256": "50d535f7974d50faeb2815936c29f6da2c314f3fe5d0d52c497ff88d73899779"
+    },
+    {
+      "path": "data/raw/E09-BONN-NAA/182-isnaa.txt",
+      "source_url": "https://mommsen.hiskp.uni-bonn.de/data/182-isnaa.txt",
+      "size_bytes": 140107,
+      "sha256": "7f33cffcd1ea6d5842b7c400b99f7608b3b7f4c0de69444f7d32ce0e9e394134"
+    }
+  ]
+}
