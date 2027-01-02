@@ -114,6 +114,14 @@ def validate_registry(document):
         _fail("evidence_levels", "ожидаются уровни A–E")
     for key, value in levels.items():
         _text(value, f"evidence_levels.{key}")
+    direction = doc.get("direction")
+    if direction is not None:
+        if not re.fullmatch(r"[a-z][a-z0-9-]+", _text(direction, "direction")):
+            _fail("direction", "неверный идентификатор направления")
+        registry_path = _text(doc.get("registry_path"), "registry_path")
+        _path(registry_path, "registry_path")
+        if not registry_path.startswith("docs/program/") or not registry_path.endswith(".yaml"):
+            _fail("registry_path", "ожидается YAML-реестр в docs/program")
     hypotheses, experiments = doc.get("hypotheses"), doc.get("experiments")
     for items, name, pattern in ((hypotheses, "hypotheses", r"H\d{2}"), (experiments, "experiments", r"E\d{2}")):
         if not isinstance(items, list) or not items:
@@ -131,7 +139,10 @@ def validate_registry(document):
                 _fail(f"{ident}.status", "неизвестный статус")
         _unique(ids, name)
         expected = {f"{pattern[0]}{i:02}" for i in range(1, 12 if name == "hypotheses" else 13)}
-        if set(ids) != expected:
+        # Historical registry retains its exact original contract. Active versioned
+        # registries are checked against the declared sets and global uniqueness
+        # by tools/verify_program.py.
+        if direction is None and set(ids) != expected:
             _fail(name, "состав идентификаторов не соответствует каноническому реестру 1.0")
     eids = {e["id"] for e in experiments}
     for h in hypotheses:
@@ -184,6 +195,10 @@ def validate_protocol(document, registry):
     _finite(document, "protocol")
     doc = _dict(document, "protocol")
     _version(doc)
+    if registry.get("direction") is not None:
+        for field, key in (("program_direction", "direction"), ("program_version", "program_version"), ("registry_path", "registry_path")):
+            if doc.get(field) != registry[key]:
+                _fail(field, "не соответствует выбранной версии реестра")
     for field in ("experiment_id", "protocol_version", "status", "evidence_level", "primary_outcome", "predictor", "split", "uncertainty", "interpretation_limits"):
         _text(doc.get(field), field)
     if not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+", doc["protocol_version"]):
@@ -242,7 +257,11 @@ def validate_manifest(document, protocol):
             _path(path, field)
             _hash(digest, f"{field}.{path}")
     inputs, outputs = doc["inputs"], doc["outputs"]
-    if not any(p.startswith("configs/experiments/") for p in inputs) or not any(p.startswith("hypotheses/protocols/") for p in inputs) or "docs/program/worldview-hypernetwork-hypotheses-v1.0.yaml" not in inputs:
+    registry_path = protocol.get("registry_path", "docs/program/worldview-hypernetwork-hypotheses-v1.0.yaml")
+    _path(registry_path, "registry_path")
+    if not registry_path.startswith("docs/program/") or not registry_path.endswith(".yaml"):
+        _fail("registry_path", "ожидается YAML-реестр в docs/program")
+    if not any(p.startswith("configs/experiments/") for p in inputs) or not any(p.startswith("hypotheses/protocols/") for p in inputs) or registry_path not in inputs:
         _fail("inputs", "нужны конфигурация, протокол и канонический реестр")
     if not {"results.json", "run.log"} <= outputs.keys():
         _fail("outputs", "нужны results.json и run.log")

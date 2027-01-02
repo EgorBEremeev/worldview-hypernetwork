@@ -1,6 +1,8 @@
 # TASK-<id> — <результат>
 
 - Status: proposed
+- Direction / program_version: <individual-interactions | multilevel-interactions | shared; version(s)>
+- ARD refs: <ARD-xxx / DEC>
 - Type: theory | data | code | experiment | review | publication | product | ARD
 - Owner / reviewer: <назначается>
 - Source: <ARD pair / программа § / DEC-...>

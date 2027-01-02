@@ -1,0 +1,947 @@
+schema_version: '1.0'
+as_of: '2027-01-02'
+status: working
+source_policy: Первичные конспекты неизменяемы; производные требования интерпретируются как контракт работы, не
+  эмпирическая истина. Позднейшее явное решение автора D27 разрешает конфликт с предложением о фазах в S2, реплика
+  07.
+sources:
+  S1:
+    path: ard/seminar/2026-12-28 - Kick-off seminar.md
+    kind: author_preserved_seminar
+    sha256: 4ec9a8697fba4a2c0cec7368b98d5739624689b14f59669d0251d9b392079c31
+    bytes: 139807
+  S2:
+    path: ard/seminar/2027-01-01 - Seminar II.md
+    kind: author_preserved_seminar
+    sha256: ea189f094674333876df27229b707c48b402e34e667ab02a8388ec065e848e9f
+    bytes: 83615
+  D27:
+    path: docs/decisions/DEC-0027-parallel-research-directions.md
+    kind: author_decision_record
+    note: 'Уточнение после конспекта II: направления, не фазы; запись на основе явного поручения автора.'
+requirements:
+- id: ARD-001
+  title: 'Философский объект: мировоззрение и общественное сознание'
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: definition
+  status: active
+  sources:
+  - source: S1
+    replica: '01'
+    lines:
+    - 7
+    - 23
+  - source: S1
+    replica: '11'
+    lines:
+    - 286
+    - 323
+  - source: S1
+    replica: '13'
+    lines:
+    - 334
+    - 529
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  hypotheses:
+  - H03
+  - H04
+  - H07
+  - H15
+  experiments:
+  - E04
+  - E05
+  - E08
+  - E16
+  requirement: Мировоззрение — относительно целостная система представлений, оценок и принципов отношения человека
+    к миру и собственного места в нём; общественное сознание шире. Не тождественны культ, институт, практика и
+    соответствующий философский тип.
+  acceptance: В каждом исследовании указаны объект W, допустимые свидетельства и разграничение объективного отношения
+    и его осмысления; см. glossary.md.
+- id: ARD-002
+  title: Единый исторически развёрнутый субстрат
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: invariant
+  status: active
+  sources:
+  - source: S1
+    replica: 08
+    lines:
+    - 151
+    - 155
+  - source: S1
+    replica: '10'
+    lines:
+    - 282
+    - 285
+  - source: S1
+    replica: '11'
+    lines:
+    - 286
+    - 323
+  - source: S1
+    replica: '14'
+    lines:
+    - 530
+    - 538
+  hypotheses:
+  - H03
+  - H04
+  - H05
+  - H12
+  experiments:
+  - E04
+  - E05
+  - E06
+  - E13
+  requirement: Моделировать общественное сознание на целостной исторической гиперсети отношений человек–мир, а
+    не смену состояния самой искусственной сети. Срез и генератор — операции анализа или испытания, не объект
+    задачи.
+  acceptance: Теория задаёт H★, реконструкцию, отдельную переменную W; протокол отделяет синтетику от исторического
+    субстрата.
+- id: ARD-003
+  title: Расщепление обоих полюсов и совместного спектра
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S1
+    replica: '12'
+    lines:
+    - 324
+    - 333
+  - source: S1
+    replica: '13'
+    lines:
+    - 334
+    - 529
+  - source: S2
+    replica: '06'
+    lines:
+    - 667
+    - 676
+  hypotheses:
+  - H03
+  - H04
+  - H12
+  - H15
+  experiments:
+  - E04
+  - E05
+  - E13
+  - E16
+  requirement: Различать субъектные позиции, формы мира, типы отношений и совместные конфигурации, а не только
+    число участников. Формы организации могут добавлять новые координаты.
+  acceptance: Сопоставить одинаковые N и маргиналы с разными допустимыми совместными конфигурациями; отдельно
+    измерять W.
+- id: ARD-004
+  title: Моды, экземпляры и квант отношения
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: definition
+  status: active
+  sources:
+  - source: S1
+    replica: '13'
+    lines:
+    - 334
+    - 529
+  - source: S1
+    replica: '20'
+    lines:
+    - 918
+    - 927
+  - source: S1
+    replica: '21'
+    lines:
+    - 928
+    - 1149
+  hypotheses:
+  - H03
+  - H04
+  - H08
+  - H12
+  experiments:
+  - E01
+  - E04
+  - E05
+  - E09
+  - E13
+  requirement: Квант — операциональная единица реализованного отношения данного масштаба; мода — класс конфигураций,
+    экземпляр — реализация. Минимальный масштаб и границы не постулируются физической константой.
+  acceptance: Кодбук, единицы, правила повторов и смены масштаба заданы до расчёта; считать уникальные моды отдельно
+    от повторов.
+- id: ARD-005
+  title: Историческая и географическая конкретность
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: constraint
+  status: active
+  sources:
+  - source: S1
+    replica: '03'
+    lines:
+    - 44
+    - 49
+  - source: S1
+    replica: '07'
+    lines:
+    - 141
+    - 148
+  - source: S1
+    replica: '14'
+    lines:
+    - 530
+    - 538
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  hypotheses:
+  - H07
+  - H08
+  - H10
+  - H15
+  experiments:
+  - E08
+  - E09
+  - E10
+  - E16
+  requirement: Не строить единую лестницу эпох; проверять время, место, факторы бытия и исторические формы отношений,
+    не переносить современное государство/нацию на древние общества.
+  acceptance: В пилоте зафиксированы окно, место, источниковая родословная, интерпретация и конкурирующее объяснение.
+- id: ARD-006
+  title: Присвоение и взаимодействия обществ
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S1
+    replica: '03'
+    lines:
+    - 44
+    - 49
+  - source: S1
+    replica: '04'
+    lines:
+    - 50
+    - 105
+  - source: S1
+    replica: '05'
+    lines:
+    - 106
+    - 109
+  - source: S1
+    replica: '06'
+    lines:
+    - 110
+    - 140
+  - source: S1
+    replica: '07'
+    lines:
+    - 141
+    - 148
+  hypotheses:
+  - H02
+  - H03
+  - H15
+  experiments:
+  - E03
+  - E04
+  - E16
+  requirement: Рассматривать наряду с собственным трудом присвоение результатов чужого труда, специализацию, плотность
+    и градогенез; различать этнокультурную, территориальную и политическую идентичности.
+  acceptance: Типы отношений и позиция участника кодируются независимо; разные общества и направления отношения
+    не смешиваются; гипотезы проверяются на конкретном материале.
+- id: ARD-007
+  title: Сопряжённые радиации вместо прогрессии
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S1
+    replica: '14'
+    lines:
+    - 530
+    - 538
+  - source: S1
+    replica: '15'
+    lines:
+    - 539
+    - 671
+  - source: S1
+    replica: '16'
+    lines:
+    - 672
+    - 677
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  hypotheses:
+  - H05
+  - H11
+  - H15
+  experiments:
+  - E06
+  - E12
+  - E16
+  requirement: Проверять комбинаторный рост и взаимное усиление ветвей при совместимости, допуская конкуренцию,
+    насыщение и распад. Синхронность сама по себе не доказывает положительную обратную связь.
+  acceptance: Нулевая модель общего фактора, наблюдаемости, однонаправленного влияния и независимых ветвей; удержанные
+    данные/точные контроли.
+- id: ARD-008
+  title: 'Капица: запас населения и накопленный объём'
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: constraint
+  status: active
+  sources:
+  - source: S1
+    replica: '16'
+    lines:
+    - 672
+    - 677
+  - source: S1
+    replica: '18'
+    lines:
+    - 821
+    - 826
+  - source: S1
+    replica: '19'
+    lines:
+    - 827
+    - 917
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  hypotheses:
+  - H01
+  - H07
+  - H14
+  experiments:
+  - E01
+  - E02
+  - E08
+  - E15
+  requirement: N(t) — одновременно живущие; интеграл N dt — человеко-годы; деление на L даёт условную оценку жизней.
+    ~10 млрд — оценка в рамках параметров, а не универсальный квант.
+  acceptance: Репликация по изданию, формулам, единицам и выборке, независимая оценка параметров, проверка региональной
+    переносимости.
+- id: ARD-009
+  title: Эволюционный потенциал как аспект собственного времени
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S1
+    replica: '20'
+    lines:
+    - 918
+    - 927
+  - source: S1
+    replica: '21'
+    lines:
+    - 928
+    - 1149
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  hypotheses:
+  - H01
+  - H07
+  - H08
+  - H14
+  - H16
+  experiments:
+  - E02
+  - E08
+  - E09
+  - E15
+  - E17
+  requirement: 'Не отводить структуре только качественную роль: темп исторических перестроек и структура — аспекты
+    единого процесса. Предиктор часов должен быть независим от W.'
+  acceptance: Сравнить календарь, N, структурный поток и его предписанную нормировку вне обучения; отсутствие
+    выигрыша — результат.
+- id: ARD-010
+  title: Фрактальность и локальная переносимость
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S1
+    replica: '20'
+    lines:
+    - 918
+    - 927
+  - source: S1
+    replica: '21'
+    lines:
+    - 928
+    - 1149
+  hypotheses:
+  - H08
+  - H09
+  - H16
+  experiments:
+  - E09
+  - E17
+  requirement: Проверять слабую масштабную общность и сильное степенное масштабирование до осмысленной единицы,
+    а не выводить фрактальность из глобального N².
+  acceptance: Согласованные агрегирования, независимые опоры, альтернативный характерный масштаб и удержанный
+    регион; не считать зависимые сетки независимыми.
+- id: ARD-011
+  title: 'Гумилёв: эндогенный механизм без пассионарного постулата'
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: constraint
+  status: active
+  sources:
+  - source: S1
+    replica: '22'
+    lines:
+    - 1150
+    - 1153
+  - source: S1
+    replica: '23'
+    lines:
+    - 1154
+    - 1183
+  - source: S1
+    replica: '24'
+    lines:
+    - 1184
+    - 1187
+  - source: S1
+    replica: '25'
+    lines:
+    - 1188
+    - 1218
+  - source: S2
+    replica: '06'
+    lines:
+    - 667
+    - 676
+  hypotheses:
+  - H05
+  - H12
+  - H13
+  - H14
+  - H15
+  experiments:
+  - E06
+  - E13
+  - E14
+  - E15
+  - E16
+  requirement: Исследовать структурную неоднородность, формирование и распад коллективов без введения природного/космического
+    толчка, генетической пассионарности или эквивалентного необозначенного скаляра.
+  acceptance: Формы и связи независимо наблюдаемы; гипотеза допускает нулевой эффект и внешние факторы; первоисточники
+    терминов проверяются отдельно.
+- id: ARD-012
+  title: Частота, потенциальный охват и продуктивность
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  - source: S2
+    replica: '03'
+    lines:
+    - 439
+    - 548
+  - source: S2
+    replica: '06'
+    lines:
+    - 667
+    - 676
+  hypotheses:
+  - H01
+  - H02
+  - H03
+  - H12
+  - H14
+  experiments:
+  - E03
+  - E04
+  - E13
+  - E15
+  requirement: Развести потенциальные пары, реально реализованный поток, продуктивность контакта и повтор. При
+    конечном бюджете парных участий J ≤ Nb/2; J_eff=Σ f_e w_e, w независим от W.
+  acceptance: Контроли одинаковых N и J, разных репертуаров, дубликатов, бюджета; проверить степень 1+β+δ только
+    при измеренных scaling-предпосылках.
+- id: ARD-013
+  title: Высшие порядки и архивная наблюдаемость
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  hypotheses:
+  - H04
+  - H07
+  - H08
+  - H16
+  experiments:
+  - E05
+  - E08
+  - E09
+  - E17
+  requirement: Отличать гиперребро от парной проекции; совместное выпадение свидетельств может нести информацию
+    о структуре, но общая архивная селекция может создать ложный эффект.
+  acceptance: Равные парные маргиналы, совместное и независимое выпадение, перенос между архивами и ошибки порядка
+    дат; фиксировать зависимость источников.
+- id: ARD-014
+  title: Совместимость и дифференциация не монотонны
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S1
+    replica: '15'
+    lines:
+    - 539
+    - 671
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  hypotheses:
+  - H03
+  - H05
+  - H11
+  - H15
+  experiments:
+  - E04
+  - E06
+  - E12
+  - E16
+  requirement: Измерять различие ролей, доступность контактов и совместимость отдельно; максимум на промежуточной
+    интеграции не установлен универсально.
+  acceptance: Сравнить монотонную/немонотонную модель, общий стимул, стандарт и покрытие; анализировать фактическое
+    повторение, не только потенциал.
+- id: ARD-015
+  title: Смена носителей и изменение индивидуального сознания
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  - source: S2
+    replica: '03'
+    lines:
+    - 439
+    - 548
+  hypotheses:
+  - H05
+  - H10
+  - H13
+  - H15
+  experiments:
+  - E11
+  - E14
+  - E16
+  requirement: Различать генерацию, диффузию, индивидуальное переосмысление, миграцию/смену носителей и утрату.
+    Одинаковая W может быть получена разными процессами.
+  acceptance: При постоянном N проверить точное разложение ΔW по сохранившимся и заменившимся людям; независимые
+    следы идентичности, калиброванные ошибки связки и условие неидентифицируемости.
+- id: ARD-016
+  title: Утрата и реорганизация
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  hypotheses:
+  - H10
+  - H13
+  - H16
+  experiments:
+  - E10
+  - E11
+  - E14
+  - E17
+  requirement: Историческая интенсивность не равна чистому росту разнообразия. Раздельно измерять появление, утрату
+    и реорганизацию; избегать двойного учёта.
+  acceptance: Сценарии кризиса при одинаковом N и архивное выпадение с неизменным W; оценивать вектор потоков
+    и только затем обоснованный скаляр.
+- id: ARD-017
+  title: Направленность W и исторические свидетельства
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: constraint
+  status: active
+  sources:
+  - source: S1
+    replica: '03'
+    lines:
+    - 44
+    - 49
+  - source: S1
+    replica: '04'
+    lines:
+    - 50
+    - 105
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  hypotheses:
+  - H04
+  - H07
+  - H08
+  - H15
+  experiments:
+  - E05
+  - E08
+  - E09
+  - E16
+  requirement: W(A→B) не равно W(B→A) и самосознанию. Совместность текста, печати, ресурса и института — гиперсвязь,
+    не несколько независимых подтверждений.
+  acceptance: Поля говорящий, референт, адресат, жанр, носитель, место/время; стела Мернептаха не заменяет местный
+    W; источники разделяются по семье.
+- id: ARD-018
+  title: Порождение и воспроизводство мировоззренческих форм
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  - source: S2
+    replica: '03'
+    lines:
+    - 439
+    - 548
+  - source: S2
+    replica: '06'
+    lines:
+    - 667
+    - 676
+  hypotheses:
+  - H05
+  - H06
+  - H10
+  - H13
+  - H15
+  experiments:
+  - E06
+  - E07
+  - E11
+  - E14
+  - E16
+  requirement: Потенциал порождения и потенциал воспроизводства измеряются раздельно; форма может пережить исходную
+    опору через альтернативные отношения.
+  acceptance: Тест с одинаковым начальным W, разной поддержкой и видимостью; фиксировать первое появление, перезапуск,
+    сохранение, передачу и исчезновение.
+- id: ARD-019
+  title: Коллективы как реальные субъекты и участники гиперрёбер
+  directions:
+  - multilevel-interactions
+  kind: invariant
+  status: active
+  sources:
+  - source: S2
+    replica: '02'
+    lines:
+    - 431
+    - 438
+  - source: S2
+    replica: '03'
+    lines:
+    - 439
+    - 548
+  - source: S2
+    replica: '06'
+    lines:
+    - 667
+    - 676
+  hypotheses:
+  - H12
+  - H13
+  - H15
+  experiments:
+  - E13
+  - E14
+  - E16
+  requirement: 'Рёбра и гиперрёбра соединяют индивидов, коллективы, институты и объекты, в том числе смешанные
+    уровни. Коллектив не сводится к списку членов: правила, представительство и устойчивость эмпирически различимы.'
+  acceptance: Минимальная схема entity/membership/representation/incidence; сравнить одну пару лиц в личном и
+    представительном статусе, не удваивая событие.
+- id: ARD-020
+  title: Рекурсивная организация и пересечение принадлежностей
+  directions:
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S2
+    replica: '02'
+    lines:
+    - 431
+    - 438
+  - source: S2
+    replica: '03'
+    lines:
+    - 439
+    - 548
+  - source: S2
+    replica: '06'
+    lines:
+    - 667
+    - 676
+  hypotheses:
+  - H12
+  - H13
+  - H16
+  experiments:
+  - E13
+  - E14
+  - E17
+  requirement: Горизонтальная, вертикальная и межуровневая дифференциация; коллективы суть структуры отношений
+    одного уровня и элементы другого. Членства пересекаются; иерархия не обязана быть деревом.
+  acceptance: Контроль непересекающихся и перекрывающихся множеств, смены членов и сохранения институционального
+    отношения; агрегирование по общим инцидентностям.
+- id: ARD-021
+  title: Редуцированные модели межуровневой демографии
+  directions:
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S2
+    replica: '06'
+    lines:
+    - 667
+    - 676
+  - source: S2
+    replica: '07'
+    lines:
+    - 677
+    - 844
+  hypotheses:
+  - H12
+  - H14
+  - H16
+  experiments:
+  - E13
+  - E15
+  - E17
+  requirement: 'Начать с простых аналитических/агрегированных моделей: N, размеры и связи коллективов, эффективный
+    охват; не требовать полной индивидуальной симуляции. Квадратичная ёмкость не равна квадрату фактического потока.'
+  acceptance: Для разбиения C=Σ a_ij n_i n_j; полная сопряжённость даёт (N²−Σ n_i²)/2. Для перекрытия объединение
+    наборов, для данных сравнение с E02 при независимых параметрах.
+- id: ARD-022
+  title: Консорции, конвиксии и преобразования коллективов
+  directions:
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S1
+    replica: '22'
+    lines:
+    - 1150
+    - 1153
+  - source: S1
+    replica: '23'
+    lines:
+    - 1154
+    - 1183
+  - source: S1
+    replica: '24'
+    lines:
+    - 1184
+    - 1187
+  - source: S2
+    replica: '06'
+    lines:
+    - 667
+    - 676
+  hypotheses:
+  - H13
+  - H15
+  - H16
+  experiments:
+  - E14
+  - E16
+  - E17
+  requirement: Разработать проверяемую трактовку ситуативного и воспроизводящегося коллективного отношения, с
+    опорой на Гумилёва, без обязательной иерархии/этнической лестницы.
+  acceptance: Проверить оригинальные определения и издания; признаки длительности, членства, совместной деятельности,
+    быта, родственных/семейных связей, передачи и внешней агентности; отличать типы без заранее заданного перехода.
+- id: ARD-023
+  title: Коллективная память и институциональный эффект на W
+  directions:
+  - multilevel-interactions
+  kind: hypothesis
+  status: active
+  sources:
+  - source: S2
+    replica: '02'
+    lines:
+    - 431
+    - 438
+  - source: S2
+    replica: '03'
+    lines:
+    - 439
+    - 548
+  - source: S2
+    replica: '06'
+    lines:
+    - 667
+    - 676
+  hypotheses:
+  - H13
+  - H15
+  experiments:
+  - E14
+  - E16
+  requirement: Исследовать возможность сохранения внешних обязательств и смысловых форм после смены носителей,
+    а также новые роли и доступы, создаваемые организацией.
+  acceptance: Сравнить одинаковую индивидуальную активность и N с разной организацией и преемственностью; отдельно
+    измерить W и историю коллективных носителей.
+- id: ARD-024
+  title: Эмпирический приоритет индивидуального направления
+  directions:
+  - individual-interactions
+  kind: workflow
+  status: active
+  sources:
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  - source: S2
+    replica: '06'
+    lines:
+    - 667
+    - 676
+  - source: D27
+  hypotheses:
+  - H02
+  - H03
+  - H04
+  - H07
+  - H08
+  - H10
+  experiments:
+  - E04
+  - E05
+  - E08
+  - E09
+  - E10
+  - E11
+  requirement: Не замещать дальнейшую историческую проверку бесконечным усложнением синтетики. Узкие измеримые
+    исторические задачи и методологические публикации идут параллельно.
+  acceptance: Пилот по реальным источникам с раздельными каналами, независимым кодированием и признанием ограничений;
+    воспроизводимые публикационные артефакты.
+- id: ARD-025
+  title: Независимые направления, версии, сквозная трассировка
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: workflow
+  status: active
+  sources:
+  - source: D27
+  hypotheses: []
+  experiments: []
+  requirement: Два активных направления, не последовательные фазы. Первый baseline неизменен, новая консолидированная
+    версия I и отдельная версия II; общие источники и инструментарий.
+  acceptance: Манифест фиксирует три комплекта файлов, SHA-256, происхождение и действующую версию; status содержит
+    отдельные фронты, задачи и зависимости; исходные семинары неизменны.
+- id: ARD-026
+  title: Научная и информационная коммуникация
+  directions:
+  - individual-interactions
+  - multilevel-interactions
+  kind: workflow
+  status: active
+  sources:
+  - source: S1
+    replica: '26'
+    lines:
+    - 1221
+    - 1258
+  - source: S2
+    replica: '01'
+    lines:
+    - 3
+    - 430
+  - source: D27
+  hypotheses:
+  - H04
+  - H07
+  - H14
+  experiments:
+  - E05
+  - E08
+  - E15
+  requirement: Оформлять проверенные частные результаты в самостоятельные публикации, а теорию и информационные
+    продукты — с точными уровнями доказательности, исходными источниками и границами.
+  acceptance: Артефакты, пакет воспроизведения, лицензии, авторство, независимая рецензия и решение автора перед
+    подачей. Не называть предложенную гипотезу подтверждённой.

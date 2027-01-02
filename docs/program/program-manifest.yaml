@@ -1,0 +1,148 @@
+schema_version: '1.0'
+as_of: '2027-01-02'
+decision: docs/decisions/DEC-0027-parallel-research-directions.md
+source_commit: 9789e48e061a3d8bf8df1bf03cbf9dfeaf7c3567
+policy:
+  independent_directions: true
+  versioned_artifacts_immutable: true
+  historical_runs_use_pinned_registry: true
+  global_active_id_uniqueness: true
+baseline:
+  path: docs/program/baseline-manifest.json
+  size_bytes: 863
+  sha256: 08576175ded46d94852d1cfe76454085cbdc6290a6f9c61b7f3da703f717e39d
+shared:
+  ard: ard/requirements.yaml
+  glossary: ard/glossary.md
+  source_catalog: sources/catalog.yaml
+  data_manifests: data/manifests/README.md
+  work_status: work/status.yaml
+  bootstrap: work/SESSION_BOOTSTRAP.md
+directions:
+  individual-interactions:
+    title: Individual Interactions
+    active_version: '2.0'
+    versions:
+      '1.0':
+        state: historical_baseline
+        origin: '2026-12-28'
+        artifacts:
+          theory:
+            path: docs/program/worldview-hypernetwork-research-program-v1.0.md
+            size_bytes: 153144
+            sha256: 42107ddb361bd2410448a91ff28899db90712c1377c3ae5f817af0d8fbab1e2a
+          technical:
+            path: docs/program/worldview-hypernetwork-data-experiments-v1.0.md
+            size_bytes: 107683
+            sha256: 7b81fe7ee4d2c2f47f14c0e58b0b23e39b20ad6398e407738ea7a2ec39be6452
+          registry:
+            path: docs/program/worldview-hypernetwork-hypotheses-v1.0.yaml
+            size_bytes: 23156
+            sha256: 51b4e5a266ed1259cd0508bef81a03d3aac65c020953352061c92a3da4787b23
+        hypotheses:
+        - H01
+        - H02
+        - H03
+        - H04
+        - H05
+        - H06
+        - H07
+        - H08
+        - H09
+        - H10
+        - H11
+        experiments:
+        - E01
+        - E02
+        - E03
+        - E04
+        - E05
+        - E06
+        - E07
+        - E08
+        - E09
+        - E10
+        - E11
+        - E12
+      '2.0':
+        state: active
+        supersedes: '1.0'
+        origin: S1, S2, DEC-0027 and 2027-01-01 research session
+        artifacts:
+          theory:
+            path: docs/program/worldview-hypernetwork-research-program-v2.0.md
+            size_bytes: 163530
+            sha256: 77fe1a55cee8f9edca490620b9d7683ba4ebb45cfff27027c7ba85b65b42b1ec
+          technical:
+            path: docs/program/worldview-hypernetwork-data-experiments-v2.0.md
+            size_bytes: 117032
+            sha256: a904a9532e2a02c96a27de1f1aef6a779ebf1f9031df6906f9d562ffde5f0186
+          registry:
+            path: docs/program/worldview-hypernetwork-hypotheses-v2.0.yaml
+            size_bytes: 30835
+            sha256: b711cc2b0e5cf4f8af8a844a83c85e8ae15de806cfcf2fd97f1b249f7ffa375f
+        hypotheses:
+        - H01
+        - H02
+        - H03
+        - H04
+        - H05
+        - H06
+        - H07
+        - H08
+        - H09
+        - H10
+        - H11
+        experiments:
+        - E01
+        - E02
+        - E03
+        - E04
+        - E05
+        - E06
+        - E07
+        - E08
+        - E09
+        - E10
+        - E11
+        - E12
+  multilevel-interactions:
+    title: Multilevel Interactions
+    active_version: '1.0'
+    versions:
+      '1.0':
+        state: active
+        derived_from:
+        - individual-interactions@1.0
+        - S1
+        - S2
+        - DEC-0027
+        origin: 2027-01-02 author decision
+        artifacts:
+          theory:
+            path: docs/program/worldview-hypernetwork-multilevel-research-program-v1.0.md
+            size_bytes: 30465
+            sha256: e0c607e0cb39dd87ade1f06ebea02c41aa6d91506542a2978a9af394da5f8abd
+          technical:
+            path: docs/program/worldview-hypernetwork-multilevel-data-experiments-v1.0.md
+            size_bytes: 25222
+            sha256: 061360b29f917f06f6ab4b87cc72e03e1e1e30d45f55db87c3c49f809b34f39b
+          registry:
+            path: docs/program/worldview-hypernetwork-multilevel-hypotheses-v1.0.yaml
+            size_bytes: 15898
+            sha256: 1e0b39173e6e9458aeaa5c039d3ec530aacc45d572825de75c366c7460224c7f
+        hypotheses:
+        - H12
+        - H13
+        - H14
+        - H15
+        - H16
+        experiments:
+        - E13
+        - E14
+        - E15
+        - E16
+        - E17
+links:
+  rule: Ссылки на H/E другого направления в registry.cross_direction_* являются связями сопоставления и общих
+    контрастов, не дубликатами и не зависимостью закрытия направления. ARD имеет обе области применения.

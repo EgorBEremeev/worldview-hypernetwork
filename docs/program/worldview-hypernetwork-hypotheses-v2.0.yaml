@@ -1,0 +1,664 @@
+schema_version: '1.0'
+program_version: '2.0'
+language: ru
+date: '2027-01-02'
+status: proposed
+title: 'Направление I: эволюция мировоззрения и индивидуальные взаимодействия'
+documents:
+  theory: worldview-hypernetwork-research-program-v2.0.md
+  technical: worldview-hypernetwork-data-experiments-v2.0.md
+  reference_demo: ../../products/web-demo/
+premise:
+  substrate: Единственная историческая гиперсеть объективных отношений человек — мир, развёрнутая во времени и
+    пространстве.
+  reconstruction: Ансамбль допустимых реконструкций субстрата, а не наблюдение всей истории.
+  dependent_variable: Независимо кодируемое поле общественного сознания и мировоззрения W.
+  synthetic_role: Проверка математических следствий, механизмов и идентифицируемости, не замена исторической реконструкции.
+  restrictions:
+  - Не выводить фактическую связность из числа всех потенциальных сочетаний.
+  - Не использовать объясняемое изменение W при определении предиктора исторического времени.
+  - Не считать неизвестное отсутствие нулевым значением.
+  - Не использовать современную национальную или государственную типологию как готовую категорию древности.
+  - Не выдавать синтетический эксперимент за эмпирическое историческое доказательство.
+evidence_levels:
+  A: Аналитический эталон и тест реализации
+  B: Контролируемое синтетическое исследование
+  C: Репликация опубликованной модели
+  D: Новое эмпирическое исследование
+  E: Внешняя репликация или переносимость
+common_design:
+  fixed_clock_reference:
+    symbol: K_star
+    units: эффективные участия на человека в календарный год
+    numeric_value: null
+    rule: Устанавливать до основного теста как одну эталонную единицу, не подгонять отдельно по обществам.
+  independent_channels:
+    predictor: Объективные отношения, демография, связность, структура и доступная память.
+    outcome: Независимые контекстуализированные мировоззренческие свидетельства.
+    shared_origin: Маркировать общую родословную источников и контролировать утечки.
+  splits:
+  - source_family_holdout
+  - geographic_holdout
+  - forward_time_holdout
+  uncertainty:
+  - dating
+  - population
+  - identity_resolution
+  - evidence_interpretation
+  - selection_and_preservation
+  - reconstruction_assumptions
+  freeze_before_confirmation:
+  - codebook_version
+  - eligible_observations
+  - primary_outcome
+  - primary_metric
+  - effect_size_of_interest
+  - exclusions
+  - model_parameters_and_priors
+  - split_manifest
+  - null_model
+  - uncertainty_propagation
+  result_labels:
+  - compatible_with_hypothesis
+  - evidence_against_hypothesis
+  - inconclusive
+  - non_identifiable
+  - not_tested
+hypotheses:
+- id: H01
+  title: Демографические часы как частный случай сетевых
+  kind: mathematical_and_replication
+  statement: При постоянной интенсивности потенциальной пары и однородном смешивании v = q*(N-1)/K_star; при большом
+    N часы пропорциональны человеко-годам.
+  null_or_competitor: Календарное время, альтернативные демографические режимы.
+  observable: J, N, q, интеграл N по времени, параметры оригинальной модели Капицы.
+  experiments:
+  - E01
+  - E02
+  - E03
+  qualification: Точная формула при оговорённых условиях не является подтверждением эмпирических предпосылок.
+    Накопленные человеко-годы не равны числу уникальных людей.
+  negative_or_limiting_result: Не воспроизводится эмпирический гиперболический режим либо условие постоянства
+    q; ограничить область применения.
+  status: proposed
+  ard_refs:
+  - ARD-008
+  - ARD-009
+  - ARD-012
+  revision_v2: N² относится к ёмкости при однородной доступности; при бюджете b двусторонних участий J≤Nb/2. Вес
+    продуктивности w измерять независимо от W; β+δ=1 — условие квадратичного эффективного потока, не установленный
+    факт.
+- id: H02
+  title: Эффект интеграции при фиксированном N
+  kind: confirmatory_candidate
+  statement: Реальная межгрупповая связность добавляет предсказательную информацию о перестройке отношений и W
+    при одинаковом демографическом масштабе.
+  null_or_competitor: Численность или календарь объясняют исход не хуже сетевых часов.
+  observable: Независимые частоты контактов, граничные участия, будущий d_W и частота новообразований.
+  experiments:
+  - E03
+  - E08
+  qualification: Для двух равных групп эталон v1/v0 = 1+eta*n/(n-1), не эмпирический закон без проверок модели
+    контактов.
+  negative_or_limiting_result: Связность не даёт практически значимого дополнительного выигрыша при достаточной
+    точности или обнаруживается неидентифицируемость эффекта.
+  status: proposed
+  ard_refs:
+  - ARD-006
+  - ARD-012
+  - ARD-024
+  revision_v2: При одинаковом N различать доступ/потенциал, реализованные контакты, уникальные сочетания и повторы;
+    E04 демонстрирует их различие в точном контроле.
+- id: H03
+  title: Неоднородность и комбинаторное расщепление
+  kind: confirmatory_candidate
+  statement: При фиксированных масштабе и числе контактов ролевой состав и характер смешивания влияют на вероятность
+    возникновения устойчивых новых форм.
+  null_or_competitor: Вероятность новообразования одинакова для контактов разных ролевых сигнатур; эффект определяется
+    только количеством.
+  observable: Частота нового типа на возможность контакта, матрица контактов ролей, устойчивость мод.
+  experiments:
+  - E04
+  - E08
+  qualification: Индекс h применяется к взаимоисключающим сигнатурам; при неизбирательном смешивании gamma больше
+    1 является тестируемым допущением.
+  negative_or_limiting_result: Нет добавочного эффекта или эффект объясняется повторением существующих форм и
+    различиями источников.
+  status: proposed
+  ard_refs:
+  - ARD-001
+  - ARD-002
+  - ARD-003
+  - ARD-004
+  - ARD-006
+  - ARD-012
+  - ARD-014
+  - ARD-024
+  revision_v2: Число впервые появившихся форм ограничено числом попыток; сравнивать возможность, реализацию, повтор,
+    устойчивое воспроизводство и независимый W.
+- id: H04
+  title: Высшие порядки дают информацию сверх парной проекции
+  kind: confirmatory_candidate
+  statement: Некоторые новообразования зависят от совместимости многосторонних конфигураций, которую нельзя восстановить
+    из одних парных маргиналов.
+  null_or_competitor: Парная модель при сопоставимой информации предсказывает исход не хуже.
+  observable: Совместные условия, типизированные гиперрёбра, новые устойчивые формы, прогноз на удержанных выборках.
+  experiments:
+  - E05
+  - E11
+  qualification: Простое увеличение количества потенциальных гиперрёбер не служит доказательством реального эффекта.
+  negative_or_limiting_result: Парный прогноз столь же хорош либо высшие порядки не наблюдаемы в данном историческом
+    материале.
+  status: proposed
+  ard_refs:
+  - ARD-001
+  - ARD-002
+  - ARD-003
+  - ARD-004
+  - ARD-013
+  - ARD-017
+  - ARD-024
+  - ARD-026
+  revision_v2: Равные парные маргиналы могут скрывать совместность; совместная архивная сохранность несёт ковариацию,
+    но общий архивный режим создаёт ложные связи. Контроль E05-переноса чувствителен к порядку дат.
+- id: H05
+  title: Совместные эволюционные радиации
+  kind: confirmatory_candidate
+  statement: Межветвевое взаимное усиление повышает вероятность совместного возникновения устойчивых мод сверх
+    общего внешнего стимула, N и наблюдаемости.
+  null_or_competitor: Независимые ветви или общий внешний фактор, изменение покрытия.
+  observable: Интенсивности возникновения и утраты, лаговые межветвевые зависимости, свидетельства структурного
+    влияния.
+  experiments:
+  - E06
+  - E11
+  qualification: Спектральный радиус больше 1 применим только в заданном локальном линейном неотрицательном ветвящемся
+    приближении.
+  negative_or_limiting_result: Межветвевое усиление не воспроизводится или синхронность полностью объясняется
+    общими факторами.
+  status: proposed
+  ard_refs:
+  - ARD-002
+  - ARD-007
+  - ARD-011
+  - ARD-014
+  - ARD-015
+  - ARD-018
+  revision_v2: Отличать положительное межветвевое влияние от общего стимула, наблюдаемости, диффузии и общего
+    изменения состава; E06 не идентифицирует все механизмы.
+- id: H06
+  title: Эффект доступной исторической памяти
+  kind: confirmatory_candidate
+  statement: Доступные прошлые формы и знания изменяют вероятность дальнейших сочетаний и W независимо от текущих
+    контактов.
+  null_or_competitor: Модель текущих контактов или простые демографические часы столь же информативны.
+  observable: Свидетельства передачи, копирования, повторного использования и доступа с датировками.
+  experiments:
+  - E07
+  - E08
+  - E11
+  qualification: Археологическая сохранность не равна доступности для исторических участников.
+  negative_or_limiting_result: Нет добавочного прогностического эффекта либо доступность памяти неидентифицируема.
+  status: proposed
+  ard_refs:
+  - ARD-018
+  revision_v2: Память/поддержка отдельно от сохранности источника. E11 альтернативная опора задана экзогенно;
+    эндогенное воспроизводство остаётся открытым.
+- id: H07
+  title: Сетевые собственные часы
+  kind: primary_confirmatory_candidate
+  statement: Независимо рассчитанные структурные часы предсказывают темп изменения W лучше календарных и демографических.
+  null_or_competitor: M0 или M1 не хуже сетевых моделей при проверке вне обучения.
+  observable: Изменение состава W, d_W, расчётная экспозиция и показатели вневыборочного прогноза.
+  experiments:
+  - E08
+  - E09
+  qualification: Равные часы не означают равного содержания мировоззрения; общий и подушевой потоки тестировать
+    раздельно.
+  negative_or_limiting_result: Отсутствует выигрыш или необходима отдельная свободная калибровка для каждой области.
+  status: proposed
+  ard_refs:
+  - ARD-001
+  - ARD-005
+  - ARD-008
+  - ARD-009
+  - ARD-013
+  - ARD-017
+  - ARD-024
+  - ARD-026
+  revision_v2: Интенсивности порождения, утраты и смены носителей не равны чистому изменению спектра. Отдельно
+    W(A→B) и W(A→A), и независимая от W нормировка.
+- id: H08
+  title: Масштабная переносимость
+  kind: primary_confirmatory_candidate
+  statement: Семейство зависимостей между эффективными участиями и перестройкой переносится между достаточным
+    числом масштабов без переопределения часов.
+  null_or_competitor: Разные модели для каждого масштаба или модель характерного масштаба.
+  observable: Параметры, предсказательная калибровка при укрупнении и независимых географических проверках.
+  experiments:
+  - E09
+  qualification: Слабая версия масштабной общности не требует точной геометрической фрактальности.
+  negative_or_limiting_result: Переносимость отсутствует при согласованных правилах агрегирования и достаточной
+    измеримости.
+  status: proposed
+  ard_refs:
+  - ARD-004
+  - ARD-005
+  - ARD-009
+  - ARD-010
+  - ARD-013
+  - ARD-017
+  - ARD-024
+  revision_v2: В текущих 16 сетках Южного Леванта нет независимого допустимого разреза с буфером; перенос не проверен.
+- id: H09
+  title: Сильная гипотеза масштабирования
+  kind: exploratory_candidate
+  statement: В определимом диапазоне масштабов некоторые безразмерные показатели демонстрируют общий закон масштабирования.
+  null_or_competitor: Логнормальное, насыщающееся или иной характерный масштаб, артефакт разбиения.
+  observable: Показатели масштабирования и data collapse с оценкой погрешности и диапазона.
+  experiments:
+  - E03
+  - E09
+  qualification: Показатель не задаётся равным двум заранее, локальный рост населения не отождествляется с законом
+    глобальной популяции.
+  negative_or_limiting_result: Альтернативное распределение лучше или эффект неустойчив к выбору масштаба и географии.
+  status: proposed
+  ard_refs:
+  - ARD-010
+  revision_v2: Глобальная гипербола не влечёт локальную фрактальность; проверять характерный масштаб и согласованные
+    агрегаты.
+- id: H10
+  title: Утрата и реорганизация как особый режим
+  kind: confirmatory_candidate
+  statement: Поток формирования новых форм и поток утраты/реорганизации имеют различное отношение к изменению
+    W; сокращение связей не обязательно означает отсутствие изменений сознания.
+  null_or_competitor: Монотонная модель накопления полностью описывает наблюдаемую динамику.
+  observable: Разрыв связей, изменение W, динамика возникновения и исчезновения, независимая оценка сохранности.
+  experiments:
+  - E10
+  - E11
+  qualification: Потерю архива необходимо отделять от реального исчезновения форм.
+  negative_or_limiting_result: Дополнительные параметры потерь не дают прогностической информации либо сравнение
+    невозможно после исчезновения источника.
+  status: proposed
+  ard_refs:
+  - ARD-005
+  - ARD-015
+  - ARD-016
+  - ARD-018
+  - ARD-024
+  revision_v2: Смена носителей, изменение тех же людей, альтернативная поддержка и закрытие архива могут давать
+    один W. Требуются калибровка идентичности и независимые каналы.
+- id: H11
+  title: Максимум потенциала новых сочетаний при промежуточной интеграции
+  kind: exploratory_candidate
+  statement: При конкуренции автономных различий и стандартизации возможен внутренний максимум скорости образования
+    устойчивых форм.
+  null_or_competitor: Монотонная или насыщающаяся зависимость.
+  observable: Число устойчивых новых форм на контакт и на человека, степень интеграции, структурная неоднородность.
+  experiments:
+  - E04
+  - E12
+  qualification: Гипотеза не выводится из N² без дополнительных механизмов.
+  negative_or_limiting_result: Максимум не воспроизводится и не улучшает прогноз.
+  status: proposed
+  ard_refs:
+  - ARD-007
+  - ARD-014
+  revision_v2: Синтетический максимум зависит от совместимости, смешивания и наблюдаемости; конкурируют монотонная
+    модель и ложный максимум покрытия.
+experiments:
+- id: E01
+  title: Точные математические эталоны
+  levels:
+  - A
+  primary_outcome: Соответствие аналитическим результатам и инвариантам.
+  controls:
+  - golden_cases
+  - same_units
+  - relabeling
+  - aggregation
+  - undefined_cases
+  inputs:
+    N: 10
+    q: 1
+    K_star: 1
+    eta: 0.5
+  expected:
+    single_J: 45
+    single_v: 9
+    two_group_J: 140
+    two_group_v: 14
+  status: proposed
+  ard_refs:
+  - ARD-004
+  - ARD-008
+  priority: regression
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E02
+  title: Репликация модели Капицы
+  levels:
+  - C
+  primary_outcome: Воспроизведение параметров и оценок кумулятивных человеко-лет.
+  inputs:
+    source_ids:
+    - SRC-001
+    original_parameters: null
+    fitting_interval: null
+  comparators:
+  - published_hyperbolic
+  - exponential
+  - alternative_range_compatible
+  status: proposed
+  ard_refs:
+  - ARD-008
+  - ARD-009
+  priority: P1
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E03
+  title: Связность, население и насыщение
+  levels:
+  - B
+  - D
+  primary_outcome: Независимо оценённый поток контактов на человека и масштабирование общего J.
+  synthetic_grid:
+    N:
+    - 250
+    - 500
+    - 1000
+    - 2000
+    eta:
+    - 0
+    - 0.25
+    - 0.5
+    - 0.75
+    - 1
+    topologies:
+    - fully_potential
+    - block
+    - spatial
+    - degree_limited
+    initial_repetitions: 30
+  comparators:
+  - linear
+  - quadratic
+  - free_exponent
+  - saturation
+  status: proposed
+  ard_refs:
+  - ARD-006
+  - ARD-012
+  priority: P2
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E04
+  title: Неоднородность и новые формы
+  levels:
+  - B
+  - D
+  primary_outcome: Новые устойчивые формы на реализованный контакт.
+  synthetic_grid:
+    role_signature_counts:
+    - 2
+    - 4
+    - 8
+    role_distribution:
+    - balanced
+    - imbalanced
+    mixing:
+    - assortative
+    - independent
+    - disassortative
+  controls:
+  - equal_N
+  - equal_total_contact_rate
+  - no_cross_role_advantage
+  status: proposed
+  ard_refs:
+  - ARD-001
+  - ARD-002
+  - ARD-003
+  - ARD-004
+  - ARD-006
+  - ARD-012
+  - ARD-014
+  - ARD-024
+  priority: P1
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E05
+  title: Отличимость гиперсетевых структур
+  levels:
+  - B
+  - D
+  primary_outcome: Выигрыш прогноза новообразований сверх парной модели.
+  pairwise_equivalent_fixture:
+    A:
+    - - 1
+      - 2
+      - 3
+    - - 1
+      - 4
+      - 5
+    - - 2
+      - 4
+      - 6
+    - - 3
+      - 5
+      - 6
+    B:
+    - - 1
+      - 2
+      - 4
+    - - 1
+      - 3
+      - 5
+    - - 2
+      - 3
+      - 6
+    - - 4
+      - 5
+      - 6
+  controls:
+  - equal_pair_marginals
+  - pair_only_generator
+  - independent_outcome
+  status: proposed
+  ard_refs:
+  - ARD-001
+  - ARD-002
+  - ARD-003
+  - ARD-004
+  - ARD-013
+  - ARD-017
+  - ARD-024
+  - ARD-026
+  priority: P1
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E06
+  title: Межветвевые радиации
+  levels:
+  - B
+  - D
+  primary_outcome: Добавочная вневыборочная информация от межветвевых связей.
+  scenarios:
+  - independent
+  - common_shock
+  - coverage_change
+  - one_way
+  - reciprocal
+  - saturation
+  initial_radiation_candidate_rule:
+    minimum_branches: 3
+    requires_null_excess: true
+    requires_chronological_overlap_after_uncertainty: true
+    requires_independent_mechanism_evidence_for_causal_claim: true
+  status: proposed
+  ard_refs:
+  - ARD-002
+  - ARD-007
+  - ARD-011
+  - ARD-014
+  - ARD-018
+  priority: P2
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E07
+  title: Доступная память
+  levels:
+  - B
+  - D
+  primary_outcome: Устойчивые новообразования и сохранение форм при разной доступной памяти.
+  comparators:
+  - no_memory
+  - current_contacts
+  - population_time
+  - short_memory
+  - mixed_memory
+  controls:
+  - same_N
+  - same_contacts
+  - preservation_bias
+  status: proposed
+  ard_refs:
+  - ARD-018
+  priority: P2
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E08
+  title: Собственные исторические часы
+  levels:
+  - B
+  - D
+  primary_outcome: Добавочная вневыборочная предсказательная способность для изменения W.
+  comparators:
+  - M0
+  - M1
+  - M2
+  - M3
+  - M4
+  - M5
+  - M6
+  secondary_outcomes:
+  - birth_rate
+  - independent_W_change_points
+  - equal_change_clock_intervals
+  readiness: Independent W sample, independent exposures, fixed reference unit and frozen splits.
+  status: proposed
+  ard_refs:
+  - ARD-001
+  - ARD-005
+  - ARD-008
+  - ARD-009
+  - ARD-013
+  - ARD-017
+  - ARD-024
+  - ARD-026
+  priority: P1
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E09
+  title: Масштабирование и переносимость
+  levels:
+  - D
+  - E
+  primary_outcome: Предсказательный выигрыш и калибровка при переносе без полной перенастройки.
+  candidate_spatial_scales_km:
+  - 25
+  - 50
+  - 100
+  - 200
+  scale_condition: Использовать только масштабы, допустимые погрешностями географии и датировок.
+  controls:
+  - boundary_shifts
+  - overlap_dependence
+  - aggregation_consistency
+  - competing_size_models
+  status: proposed
+  ard_refs:
+  - ARD-004
+  - ARD-005
+  - ARD-009
+  - ARD-010
+  - ARD-013
+  - ARD-017
+  - ARD-024
+  priority: P0
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E10
+  title: Кризисы и историческая инерция
+  levels:
+  - B
+  - D
+  primary_outcome: Улучшение прогноза изменения W при учёте утраты и перестройки.
+  scenarios:
+  - link_loss_constant_N
+  - N_loss_memory_preserved
+  - institutional_change
+  - common_shock
+  candidate_pilot: Восточное Средиземноморье позднего бронзового века
+  controls:
+  - source_loss
+  - external_factors
+  - surviving_centers
+  status: proposed
+  ard_refs:
+  - ARD-005
+  - ARD-016
+  - ARD-024
+  priority: P2
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E11
+  title: Агентная модель и идентификация
+  levels:
+  - B
+  primary_outcome: Восстанавливаемость известных механизмов из неполных наблюдений без встроенного результата.
+  scenarios:
+  - population_only
+  - independent_innovation
+  - role_reinterpretation
+  - diffusion_only
+  - common_shock
+  - loss
+  observation_process:
+  - missingness
+  - genre_selection
+  - taphonomy
+  - date_uncertainty
+  status: proposed
+  ard_refs:
+  - ARD-015
+  - ARD-016
+  - ARD-018
+  - ARD-024
+  priority: P1
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+- id: E12
+  title: Промежуточный максимум
+  levels:
+  - B
+  - D
+  primary_outcome: Новые устойчивые формы на контакт при разных интеграции и неоднородности.
+  comparators:
+  - monotone
+  - saturation
+  - interior_maximum
+  controls:
+  - no_standardization
+  - independent_variation_of_diversity_and_connectivity
+  status: proposed
+  ard_refs:
+  - ARD-007
+  - ARD-014
+  priority: P2
+  registry_policy: Исходный замороженный протокол и run привязаны к v1.0. Новый протокол явно фиксирует выбранный
+    реестр.
+direction: individual-interactions
+supersedes: worldview-hypernetwork-hypotheses-v1.0.yaml
+registry_path: docs/program/worldview-hypernetwork-hypotheses-v2.0.yaml

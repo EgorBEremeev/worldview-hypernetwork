@@ -1,0 +1,371 @@
+schema_version: '1.0'
+language: ru
+evidence_levels:
+  A: Аналитический эталон и тест реализации
+  B: Контролируемое синтетическое исследование
+  C: Репликация опубликованной модели
+  D: Новое эмпирическое исследование
+  E: Внешняя репликация или переносимость
+common_design:
+  fixed_clock_reference:
+    symbol: K_star
+    units: эффективные участия на человека в календарный год
+    numeric_value: null
+    rule: Устанавливать до основного теста как одну эталонную единицу, не подгонять отдельно по обществам.
+  independent_channels:
+    predictor: Объективные отношения, демография, связность, структура и доступная память.
+    outcome: Независимые контекстуализированные мировоззренческие свидетельства.
+    shared_origin: Маркировать общую родословную источников и контролировать утечки.
+  splits:
+  - source_family_holdout
+  - geographic_holdout
+  - forward_time_holdout
+  uncertainty:
+  - dating
+  - population
+  - identity_resolution
+  - evidence_interpretation
+  - selection_and_preservation
+  - reconstruction_assumptions
+  freeze_before_confirmation:
+  - codebook_version
+  - eligible_observations
+  - primary_outcome
+  - primary_metric
+  - effect_size_of_interest
+  - exclusions
+  - model_parameters_and_priors
+  - split_manifest
+  - null_model
+  - uncertainty_propagation
+  result_labels:
+  - compatible_with_hypothesis
+  - evidence_against_hypothesis
+  - inconclusive
+  - non_identifiable
+  - not_tested
+program_version: '1.0'
+direction: multilevel-interactions
+date: '2027-01-02'
+status: proposed
+title: 'Направление II: организационная дифференциация и межуровневые отношения'
+documents:
+  theory: worldview-hypernetwork-multilevel-research-program-v1.0.md
+  technical: worldview-hypernetwork-multilevel-data-experiments-v1.0.md
+  reference_demo: ../../products/web-demo/
+premise:
+  substrate: Единственная историческая гиперсеть объективных отношений человек — мир, развёрнутая во времени и
+    пространстве.
+  dependent_variable: Независимо кодируемое поле общественного сознания и мировоззрения W.
+  reconstruction: Ансамбль допустимых реконструкций субстрата, а не наблюдение всей истории.
+  synthetic_role: Проверка математических следствий, механизмов и идентифицируемости, не замена исторической реконструкции.
+  restrictions:
+  - Не выводить фактическую связность из числа всех потенциальных сочетаний.
+  - Не использовать объясняемое изменение W при определении предиктора исторического времени.
+  - Не считать неизвестное отсутствие нулевым значением.
+  - Не использовать современную национальную или государственную типологию как готовую категорию древности.
+  - Не выдавать синтетический эксперимент за эмпирическое историческое доказательство.
+  - Коллективный узел не тождественен сумме членов; принадлежности пересекаются, агентность требует доказательства.
+  - C - ёмкость, J - события, охват - потенциальная область; не суммировать уровни и дубликаты события.
+  - Не выводить структурный прокси или вес из объясняемого N/W; отсутствие независимого входа оставляет неидентифицируемость.
+  - Не требовать ABM перед аналитической редукцией; не постулировать пассионарность.
+hypotheses:
+- id: H12
+  title: Организационная дифференциация и ёмкость
+  kind: confirmatory_candidate
+  statement: При фиксированном N и индивидуальном потоке различные коллективные связи, полномочия и пересечения
+    меняют недублирующую ёмкость и прогноз реализованных новых сочетаний.
+  null_or_competitor: Модель только индивидуальных взаимодействий/парной проекции не хуже; изменение охвата объясняется
+    повторными отношениями.
+  observable: Наблюдаемые membership/representation, коллективные события, уникальный доступ, новые моды и частоты.
+  experiments:
+  - E13
+  - E16
+  qualification: Аналитическая формула для разбиения не подтверждает реализованный поток; перекрытия дедуплицировать.
+  negative_or_limiting_result: Нет добавочной информации или агентность/доступ не наблюдаемы.
+  status: proposed
+  cross_direction_hypotheses:
+  - H02
+  - H03
+  - H04
+  ard_refs:
+  - ARD-002
+  - ARD-003
+  - ARD-004
+  - ARD-011
+  - ARD-012
+  - ARD-019
+  - ARD-020
+  - ARD-021
+- id: H13
+  title: Возникновение и воспроизводство коллективных субъектов
+  kind: confirmatory_candidate
+  statement: Преемственность, правила организации и внешняя поддержка влияют на устойчивость/преобразование коллективов
+    сверх численности, возраста и архивного режима.
+  null_or_competitor: Размер/возраст/общая среда или одна лишь наблюдаемость объясняют исход не хуже.
+  observable: Датированные коллективы, смена членов, lineage, опора, появление, выживание и распад.
+  experiments:
+  - E14
+  - E16
+  qualification: Консорции и конвиксии — исходные исследовательские понятия, уточняемые по оригинальному изданию;
+    переход не обязательный.
+  negative_or_limiting_result: Нет прогностического выигрыша или исчезновение/невидимость и идентичность неразличимы.
+  status: proposed
+  cross_direction_hypotheses:
+  - H05
+  - H06
+  - H10
+  ard_refs:
+  - ARD-011
+  - ARD-015
+  - ARD-016
+  - ARD-018
+  - ARD-019
+  - ARD-020
+  - ARD-022
+  - ARD-023
+- id: H14
+  title: Организационный вклад в демографическую динамику
+  kind: primary_confirmatory_candidate
+  statement: Независимо измеренные организационные параметры и эффективная продуктивность улучшают прогноз роста
+    N сверх демографической модели при сопоставимой сложности.
+  null_or_competitor: N², регуляризованная демографическая модель, альтернативные экспоненциальные режимы или
+    известные демографические факторы не хуже.
+  observable: N, размеры групп, доступность, реализованный поток/вес, рост/миграция, независимые контрольные окна.
+  experiments:
+  - E13
+  - E15
+  qualification: C не равно J и не означает причинности; если C=sN² и s константа, вклады коллинеарны.
+  negative_or_limiting_result: Отсутствие выигрыша или независимых структурных прокси; параметр не идентифицируется.
+  status: proposed
+  cross_direction_hypotheses:
+  - H01
+  - H02
+  - H07
+  ard_refs:
+  - ARD-008
+  - ARD-009
+  - ARD-011
+  - ARD-012
+  - ARD-021
+  - ARD-026
+- id: H15
+  title: Межуровневое порождение и воспроизводство мировоззрений
+  kind: confirmatory_candidate
+  statement: Коллективная организация и её взаимодействия добавляют независимую прогностическую информацию о генерации
+    и воспроизводстве форм W при равных индивидуальных вкладах.
+  null_or_competitor: Индивидуальные роли/контакты, общий стимул, состав носителей, архивное покрытие объясняют
+    исход не хуже.
+  observable: Направленные W, первые появления, повторное возникновение, сохранение, утрата, опоры и межуровневые
+    события.
+  experiments:
+  - E14
+  - E16
+  qualification: Организационная норма не тождественна сознанию членов; разделять W и признаки организации.
+  negative_or_limiting_result: Нет выигрыша или механизмы неразличимы без независимой семантики/носителей.
+  status: proposed
+  cross_direction_hypotheses:
+  - H03
+  - H04
+  - H05
+  - H06
+  - H10
+  - H11
+  ard_refs:
+  - ARD-001
+  - ARD-003
+  - ARD-005
+  - ARD-006
+  - ARD-007
+  - ARD-011
+  - ARD-014
+  - ARD-015
+  - ARD-017
+  - ARD-018
+  - ARD-019
+  - ARD-022
+  - ARD-023
+- id: H16
+  title: Редукция, собственное время и масштабная переносимость
+  kind: primary_confirmatory_candidate
+  statement: Фиксированная организационная модель и меры допускают перенос между масштабами и регионами без заново
+    подобранной шкалы исторического времени.
+  null_or_competitor: Свободная модель для каждого масштаба, календарь/демография или характерный масштаб предсказывают
+    не хуже.
+  observable: Одна и та же система инцидентностей, сопоставимые агрегаты, независимые регионы/источники, ошибка
+    прогноза N/W.
+  experiments:
+  - E15
+  - E17
+  qualification: Слабая общность не предполагает универсальной фрактальности; часы не настраивать по W; недостаток
+    независимых блоков не отрицательный тест.
+  negative_or_limiting_result: Нет переносимости при достаточной точности или структурный вклад не идентифицируется.
+  status: proposed
+  cross_direction_hypotheses:
+  - H07
+  - H08
+  - H09
+  ard_refs:
+  - ARD-009
+  - ARD-010
+  - ARD-013
+  - ARD-016
+  - ARD-020
+  - ARD-021
+  - ARD-022
+experiments:
+- id: E13
+  title: Аналитические модели межуровневого охвата и бюджета
+  levels:
+  - A
+  - B
+  primary_outcome: Точное сравнение C с объединением допустимых пар на малых графах; уникальный охват и реализованный
+    поток при одинаковых N и J.
+  controls:
+  - partition
+  - overlapping_membership
+  - no_agency
+  - duplicate_event
+  - bounded_participation
+  cross_direction_experiments:
+  - E01
+  - E03
+  - E04
+  priority: P0
+  task: M01
+  status: proposed
+  ard_refs:
+  - ARD-002
+  - ARD-003
+  - ARD-004
+  - ARD-011
+  - ARD-012
+  - ARD-019
+  - ARD-020
+  - ARD-021
+- id: E14
+  title: Формирование, преемственность и воспроизводство коллективов
+  levels:
+  - A
+  - B
+  - D
+  primary_outcome: Различение рождения/распада/смены членов/поддержки; удержанный прогноз сохранения или трансформации
+    коллектива.
+  controls:
+  - size_age
+  - common_shock
+  - archive_mask
+  - turnover_same_collective
+  - alternate_support
+  cross_direction_experiments:
+  - E07
+  - E11
+  priority: P0
+  task: M02
+  status: proposed
+  ard_refs:
+  - ARD-011
+  - ARD-015
+  - ARD-016
+  - ARD-018
+  - ARD-019
+  - ARD-020
+  - ARD-022
+  - ARD-023
+- id: E15
+  title: Организационная поправка к демографической модели
+  levels:
+  - A
+  - B
+  - C
+  - D
+  primary_outcome: Удержанная ошибка прогноза N и темпа против демографических моделей; независимые структурные
+    параметры, коллинеарность.
+  controls:
+  - N_only
+  - fixed_C_over_N2
+  - regional_migration
+  - vintage_holdout
+  - parameter_count
+  cross_direction_experiments:
+  - E02
+  - E03
+  - E08
+  priority: P0
+  task: M03
+  status: proposed
+  ard_refs:
+  - ARD-008
+  - ARD-009
+  - ARD-011
+  - ARD-012
+  - ARD-021
+  - ARD-026
+- id: E16
+  title: Межуровневое расщепление и воспроизводство W
+  levels:
+  - B
+  - D
+  primary_outcome: Инкремент прогнозирования независимых W, устойчивых форм и потоков порождения/сохранения при
+    фиксированных индивидуальных условиях.
+  controls:
+  - equal_individual_budget
+  - pair_marginals
+  - compatible_vs_incompatible
+  - archive_dependence
+  - carrier_turnover
+  cross_direction_experiments:
+  - E04
+  - E05
+  - E06
+  - E07
+  - E10
+  - E11
+  - E12
+  priority: P1
+  task: M05
+  status: proposed
+  ard_refs:
+  - ARD-001
+  - ARD-003
+  - ARD-005
+  - ARD-006
+  - ARD-007
+  - ARD-011
+  - ARD-014
+  - ARD-015
+  - ARD-017
+  - ARD-018
+  - ARD-019
+  - ARD-022
+  - ARD-023
+- id: E17
+  title: Агрегирование, структурные часы и переносимость
+  levels:
+  - A
+  - B
+  - D
+  - E
+  primary_outcome: Точный учёт вклада без дублирования и калибровка/прогноз вне обучения при других масштабах
+    и источниках.
+  controls:
+  - same_incidences
+  - overlap
+  - source_family_holdout
+  - characteristic_scale
+  - calendar_demographic_controls
+  cross_direction_experiments:
+  - E08
+  - E09
+  priority: P1
+  task: M06
+  status: proposed
+  ard_refs:
+  - ARD-009
+  - ARD-010
+  - ARD-013
+  - ARD-016
+  - ARD-020
+  - ARD-021
+  - ARD-022
+registry_path: docs/program/worldview-hypernetwork-multilevel-hypotheses-v1.0.yaml

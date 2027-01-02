@@ -1,332 +1,19 @@
-schema_version: '1.0'
+schema_version: '2.0'
 project: worldview-hypernetwork
 repository: worldview-hypernetwork
+as_of: '2027-01-02'
 release: v0.1.0-bootstrap
-as_of: '2027-01-01'
-research_program:
-  version: '1.0'
-  status: preserved_unmodified
-  root: docs/program/
-  canonical_registry: docs/program/worldview-hypernetwork-hypotheses-v1.0.yaml
-  manifests: docs/program/baseline-manifest.json
-ard:
-  status: seminar_notes_available
-  scope: single_seminar_notes_and_separate_category_summary
-  seminar_notes: 'ard/seminar/2026-12-28 - Kick-off seminar.md'
-  raw_pairs_available: false
-  glossary_available: false
-  next: await_author_instruction_on_category_summary
-publication:
-  intended_visibility: public
-  license: MIT
-  raw_ard_release: review_required
-scientific_progress:
-  theory: existing_proposal_preserved
-  demo: original_reference_included
-  scientific_python_core: integrated_and_independently_reviewed
-  empirical_data_integration: t04_pilot_inputs_staged
-  empirical_validation: not_started
-  publications: planned_not_submitted
-  products: demo_only
-  conclusion: none_established
-synthetic_cycle:
-  target: v0.2-synthetic
-  status: ready_for_author_review
-  task: work/tasks/agent-session-team-v1.0.md
-  contract: docs/methodology/synthetic-v0.2-contract.md
-  coordination: work/tasks/TASK-WP0.md
-  baseline_commit: 9a192b6ae7ec5602a78dade300f97b596cb3b7f8
-  initial_experiment_commit: d0dc2504cee56a65c84514454af57e577b9129bf
-  final_experiment_commit: 04df705a16fd9033d33aabbb013806c1d2b9ab33
-  package_version: '0.2.0'
-  report: docs/methodology/synthetic-v0.2-results.md
-  review: work/tasks/review-v0.2-synthetic.md
-  handoff: work/tasks/handoff-v0.2-synthetic.md
-  next: author_acceptance
-  checkpoints:
-    T01: review
-    T02: review
-    T03: review
-    WP4: accepted
-e04_productivity_audit:
-  experiment: E04
-  evidence_level: A
-  status: exact_productivity_and_repetition_controls_reproduced
-  task: work/tasks/TASK-E04-COMBINATORIAL-PRODUCTIVITY.md
-  protocol: hypotheses/protocols/E04-productivity-v0.1.0.md
-  report: docs/methodology/e04-combinatorial-productivity.md
-  review: work/tasks/review-E04-productivity.md
-  next: dynamic_formation_and_reproduction_mechanisms_and_external_access_measure
-e05_observation_order_audit:
-  experiment: E05
-  evidence_level: A
-  status: exact_control_reproduced
-  task: work/tasks/TASK-E05-OBSERVATION-ORDER.md
-  report: docs/methodology/e05-observation-order.md
-  auditor: tools/audit_e05_observation_order.py
-  transfer_task: work/tasks/TASK-E05-ARCHIVE-TRANSFER.md
-  transfer_protocol: hypotheses/protocols/E05-archive-transfer-v0.1.0.md
-  transfer_report: docs/methodology/e05-archive-transfer.md
-  transfer_review: work/tasks/review-E05-archive-transfer.md
-  transfer_status: reproduced_aggregate_forecast_sensitive_to_temporal_archive_profile
-  next: dating_error_and_archive_transfer_controls
-pilot_data_cycle:
-  target: T04
-  status: ready_for_author_review
-  base_commit: 710ce1eda3c05025139462bf8e1cb61d23591545
-  task: work/tasks/TASK-T04.md
-  contract: docs/methodology/t04-pilot-ingest-contract.md
-  decision: docs/decisions/DEC-0008-t04-pilot-sources.md
-  sources: [SRC-006, SRC-008]
-  verified_implementation: c72c67bb1c2a3842196f10c18fc0852ff3479e08
-  report: docs/methodology/t04-pilot-ingest-results.md
-  review: work/tasks/review-T04.md
-  review_verdict: accepted
-  handoff: work/tasks/handoff-T04.md
-  next_front: T05
-harmonization_cycle:
-  target: T05
-  status: ready_for_author_review
-  task: work/tasks/TASK-T05.md
-  handoff: work/tasks/handoff-T05.md
-  review: work/tasks/review-T05.md
-  review_verdict: accepted
-  verified_implementation: b3d8258
-  source_input: work/tasks/handoff-T04.md
-  readiness_audit: tools/audit_t05_readiness.py
-  contract: docs/methodology/t05-harmonization-contract.md
-  decision: docs/decisions/DEC-0009-t05-pilot-harmonization.md
-  report: docs/methodology/t05-pilot-harmonization-results.md
-replication_cycle:
-  target: T09
-  experiment: E02
-  status: results_ready_for_author_review
-  task: work/tasks/TASK-T09.md
-  handoff: work/tasks/handoff-T09-hyde.md
-  report: docs/methodology/e02-demographic-results.md
-  review: work/tasks/review-T09.md
-  review_verdict: reproduced_in_scope
-  verified_implementation: 55bbf83
-  primary_source: data/manifests/SRC-001-hyde33-utrecht.json
-  primary_source_run: experiments/runs/E02-HYDE33-utrecht
-  original_fit: source_sample_and_criterion_unresolved
-  second_source_readiness: docs/methodology/e02-second-reconstruction-readiness.md
-  published_edition_check: docs/methodology/e02-kapitza-edition-audit.md
-  later_forecast_task: work/tasks/TASK-E02-WPP2024-FORECAST.md
-  later_forecast_report: docs/methodology/e02-wpp2024-forecast-results.md
-  later_forecast_run: experiments/runs/E02-WPP2024-forecast
-annotation_cycle:
-  target: T06
-  status: source_and_tooling_verified
-  task: work/tasks/TASK-T06.md
-  draft_codebook: docs/codebooks/t06-w-pilot-v0.1.0.md
-  report: docs/methodology/t06-etcsri-preflight.md
-  decision: docs/decisions/DEC-0011-t06-source-overlap.md
-  next_gate: qualified_independent_annotations_and_controlled_witness_lineage
-regnal_readiness:
-  target: T05
-  status: lexical_coverage_audited
-  task: work/tasks/TASK-T05-REGNAL.md
-  handoff: work/tasks/handoff-T05-regnal-sources.md
-  condition: verify_oracc_suffixes_and_calendar_version_before_absolute_dates
-source_family_cycle:
-  target: T07
-  status: source_family_pilot_verified
-  task: work/tasks/TASK-T07-FAMILIES.md
-  report: docs/methodology/t07-source-family-audit.md
-  condition: qualify_candidate_families_by_dating_lineage_and_W
-  regnal_anchor_audit: work/tasks/TASK-T07-REGNAL-ANCHORS.md
-  regnal_anchor_report: docs/methodology/t07-regnal-anchor-results.md
-  witness_editions_task: work/tasks/TASK-T07-WITNESS-EDITIONS.md
-  witness_editions_report: docs/methodology/t07-witness-editions.md
-  witness_editions_status: reproduced_sensitive_to_physical_genre_and_unresolved_dates
-synthetic_clock_cycle:
-  experiment: E08
-  evidence_level: B
-  status: ready_for_author_review
-  task: work/tasks/TASK-E08-B.md
-  protocol: hypotheses/protocols/E08-v1.0.0.yaml
-  report: docs/methodology/e08-synthetic-results.md
-  review: work/tasks/review-E08-B.md
-  verified_implementation: c9d4dc1
-  change_points_protocol: hypotheses/protocols/E08-B-change-points-v0.1.0.md
-  change_points_review: work/tasks/review-E08-B-change-points.md
-  change_points_status: reproduced
-  historical_stage: requires_independent_W_lineage_and_dating
-memory_cycle:
-  experiment: E07
-  evidence_level: B
-  status: ready_for_author_review
-  task: work/tasks/TASK-E07-B.md
-  source_preflight: work/tasks/TASK-E07-PREFLIGHT.md
-  protocol: hypotheses/protocols/E07-v1.0.0.yaml
-  report: docs/methodology/e07-synthetic-results.md
-  review: work/tasks/review-E07-B.md
-  verified_implementation: 349a201
-  historical_stage: requires_dated_access_transmission_and_independent_W
-radiation_cycle:
-  experiment: E06
-  evidence_level: B
-  status: reproduced_with_limitation_ready_for_author_review
-  task: work/tasks/TASK-E06-PILOT.md
-  protocol: hypotheses/protocols/E06-v1.0.0.yaml
-  decision: docs/decisions/DEC-0013-e06-synthetic-branches.md
-  verified_implementation: f03a6ee
-  report: docs/methodology/e06-synthetic-results.md
-  review: work/tasks/review-E06-B.md
-  limitation: saturation_not_distinguished_from_log_lag
-crisis_cycle:
-  experiment: E10
-  evidence_level: B
-  status: reproduced_with_limitations_ready_for_author_review
-  task: work/tasks/TASK-E10-B.md
-  protocol: hypotheses/protocols/E10-v1.0.0.yaml
-  decision: docs/decisions/DEC-0014-e10-synthetic-disruption.md
-  verified_implementation: a74e586
-  report: docs/methodology/e10-synthetic-results.md
-  review: work/tasks/review-E10-B.md
-  limitation: two_memory_and_loss_contrasts_inconclusive
-  settlement_readiness_audit: work/tasks/TASK-E10-SITES.md
-  settlement_readiness_report: docs/methodology/e10-south-levant-readiness.md
-agent_observation_cycle:
-  experiment: E11
-  evidence_level: B
-  status: observation_component_reproduced_ready_for_author_review
-  task: work/tasks/TASK-E11-OBSERVATION.md
-  protocol: hypotheses/protocols/E11-observation-v0.1.0.yaml
-  decision: docs/decisions/DEC-0015-e11-two-source-observation.md
-  verified_implementation: 640d7f6
-  report: docs/methodology/e11-observation-results.md
-  next: agent_dynamics_and_observation_errors
-e11_mechanism_trace_cycle:
-  experiment: E11
-  evidence_level: B
-  status: mechanism_trace_reproduced_ready_for_author_review
-  task: work/tasks/TASK-E11-MECHANISM-TRACE.md
-  protocol: hypotheses/protocols/E11-mechanism-trace-v0.2.0.yaml
-  decision: docs/decisions/DEC-0017-e11-mechanism-trace.md
-  verified_implementation: 23597f8
-  report: docs/methodology/e11-mechanism-trace-results.md
-e11_regional_mechanisms_cycle:
-  experiment: E11
-  evidence_level: B
-  status: reproduced_with_limitations_ready_for_author_review
-  task: work/tasks/TASK-E11-REGIONAL-MECHANISMS.md
-  protocol: hypotheses/protocols/E11-regional-mechanisms-v0.3.0.yaml
-  decision: docs/decisions/DEC-0018-e11-regional-mechanisms.md
-  verified_implementation: da27a1b
-  report: docs/methodology/e11-regional-mechanisms-results.md
-  review: work/tasks/review-E11-regional-mechanisms.md
-  limitation: two_null_cochange_equivalence_tests_inconclusive
-e11_attrition_cycle:
-  experiment: E11
-  evidence_level: B
-  status: reproduced_ready_for_author_review
-  task: work/tasks/TASK-E11-ATTRITION.md
-  protocol: hypotheses/protocols/E11-attrition-v0.4.0.yaml
-  decision: docs/decisions/DEC-0019-e11-attrition.md
-  verified_implementation: 3fcd404
-  report: docs/methodology/e11-attrition-results.md
-  review: work/tasks/review-E11-attrition.md
-  next: population_turnover_endogenous_roles_and_contact_budget
-  turnover_exact_control: work/tasks/TASK-E11-TURNOVER-READINESS.md
-e11_turnover_cycle:
-  experiment: E11
-  evidence_level: B
-  status: reproduced_ready_for_author_review
-  task: work/tasks/TASK-E11-TURNOVER.md
-  protocol: hypotheses/protocols/E11-turnover-v0.5.0.yaml
-  decision: docs/decisions/DEC-0020-e11-turnover.md
-  verified_implementation: 15e3d45
-  report: docs/methodology/e11-turnover-results.md
-  review: work/tasks/review-E11-turnover.md
-  exact_visibility_control: work/tasks/TASK-E11-ID-LINK-READINESS.md
-  next: independently_calibrated_id_linkage_and_endogenous_agent_dynamics
-e11_linkage_cycle:
-  experiment: E11
-  evidence_level: B
-  status: reproduced_ready_for_author_review
-  task: work/tasks/TASK-E11-LINKAGE-ERRORS.md
-  protocol: hypotheses/protocols/E11-linkage-v0.6.0.yaml
-  decision: docs/decisions/DEC-0021-e11-linkage-errors.md
-  verified_implementation: 02514b9
-  report: docs/methodology/e11-linkage-results.md
-  review: work/tasks/review-E11-linkage.md
-  next: internal_identification_and_dependence_of_candidate_errors
-e11_candidate_calibration_audit:
-  experiment: E11
-  evidence_level: A
-  status: exact_controls_and_selected_calibration_cells_reproduced
-  task: work/tasks/TASK-E11-CANDIDATE-CALIBRATION.md
-  protocol: hypotheses/protocols/E11-candidate-calibration-v0.1.0.md
-  report: docs/methodology/e11-candidate-calibration.md
-  review: work/tasks/review-E11-candidate-calibration.md
-  limitation: one_uncertain_calibration_parameter_and_known_population_frequency
-e11_alternate_support_audit:
-  experiment: E11
-  evidence_level: A
-  status: alternative_support_and_archive_blind_interval_reproduced
-  task: work/tasks/TASK-E11-ALTERNATE-SUPPORT.md
-  protocol: hypotheses/protocols/E11-alternate-support-v0.1.0.md
-  report: docs/methodology/e11-alternate-support.md
-  review: work/tasks/review-E11-alternate-support.md
-  limitation: exogenous_support_and_synthetic_activity
-intermediate_maximum_cycle:
-  experiment: E12
-  evidence_level: B
-  status: ready_for_author_review
-  task: work/tasks/TASK-E12-B.md
-  protocol: hypotheses/protocols/E12-v1.0.0.yaml
-  decision: docs/decisions/DEC-0016-e12-interior-maximum.md
-  verified_implementation: 4e1dfad
-  report: docs/methodology/e12-synthetic-results.md
-dataset_discovery:
-  status: ready_for_author_review
-  task: work/tasks/TASK-DATENO.md
-  report: docs/methodology/dateno-research-datasets.md
-  tool: tools/dateno_search.py
-  credential_template: .env.example
-  api_tier: free_200_day_500_month
-  condition: author_review_and_publisher_license_check_before_download
-spatial_readiness_cycle:
-  experiment: E09
-  status: spatial_preflight_reproduced_ready_for_author_review
-  task: work/tasks/TASK-E09-SPATIAL-READINESS.md
-  report: docs/methodology/e09-south-levant-grid-readiness.md
-  verified_implementation: 77ddd16
-  input_manifest: data/manifests/E10-south-levant-2025.json
-  footprints_report: docs/methodology/e09-south-levant-footprints.md
-  footprint_manifest: data/manifests/E09-south-levant-survey-footprints.json
-  sources_task: work/tasks/TASK-E09-SURVEY-DEPENDENCE.md
-  sources_report: docs/methodology/e09-south-levant-survey-dependence.md
-  sources_verified_implementation: cfc2488
-  sources_limitation: all_pooled_cells_connected_by_known_lineage
-  condition: geographic_support_preflight_only
-  religion_source_task: work/tasks/TASK-E09-SCCSR-READINESS.md
-  religion_source_report: docs/methodology/e09-sccsr-readiness.md
-  religion_source_manifest: data/manifests/E09-sccsr.json
-  religion_source_limitation: no_fully_contained_answer_interval_and_no_verified_witness_link
-  merneptah_witness_audit: work/tasks/TASK-E09-MERNEPTAH-WITNESSES.md
-  merneptah_genre_report: docs/methodology/e09-merneptah-genre-control.md
-  merneptah_genre_status: genre_control_prepared_local_W_and_J_unavailable
-  aphek_relations_task: work/tasks/TASK-E09-APHEK-RELATIONS.md
-  aphek_relations_report: docs/methodology/e09-aphek-relations.md
-  aphek_relations_status: specific_reported_operation_unconfirmed_no_coverage_denominator
-  ceramic_provenance_task: work/tasks/TASK-E09-CERAMIC-PROVENANCE.md
-  ceramic_provenance_report: docs/methodology/e09-ceramic-provenance.md
-  ceramic_provenance_status: beth_shean_phase_evidence_without_survey_denominator
-  bonn_naa_task: work/tasks/TASK-E09-BONN-NAA.md
-  bonn_naa_report: docs/methodology/e09-bonn-naa-lineage.md
-  bonn_naa_manifest: data/manifests/E09-bonn-naa.json
-  bonn_naa_status: independently_reproduced_measurement_overlap_and_partial_print_crosswalk
-  bonn_northern_manifest: data/manifests/E09-bonn-naa-northern.json
-  bonn_northern_report: docs/methodology/e09-bonn-naa-northern.md
-  bonn_northern_status: identical_payload_across_182_249_needs_target_phase_crosswalk
-  spatial_cores_task: work/tasks/TASK-E09-SPATIAL-CORES.md
-  spatial_cores_report: docs/methodology/e09-spatial-cores.md
-  spatial_cores_review: work/tasks/review-E09-spatial-cores.md
-  spatial_cores_status: no_label_disjoint_pooled_cores_even_after_buffering
-next_candidates:
+program_manifest: docs/program/program-manifest.yaml
+baseline_manifest: docs/program/baseline-manifest.json
+package_version: 0.2.0
+migration:
+  from_schema: '1.0'
+  source_commit: 9789e48e061a3d8bf8df1bf03cbf9dfeaf7c3567
+  decision: docs/decisions/DEC-0027-parallel-research-directions.md
+  previous_session: work/sessions/2027-01-01-team-goal.md
+  note: Ни один старый цикл не закрыт из-за изменения структуры; научные статусы и локальные артефакты сохранены под
+    I. Организационный апгрейд не выполняет эксперименты.
+  historical_previous_queue:
   - ref: T05
     status: ready_for_author_review
     condition: use_verified_pilot_inputs_and_preserve_chronological_and_spatial_uncertainty
@@ -339,4 +26,494 @@ next_candidates:
   - ref: T06
     status: source_and_tooling_verified
     condition: qualified_independent_annotations_and_controlled_witness_lineage
-note: Программа и её календарь не переписаны; данный файл отражает только состояние репозитория, не меняет приоритеты исследования.
+  previous_queue_note: Только миграционная история, не активная очередь; ARD deferred отменено явным решением автора.
+shared:
+  ard:
+    status: working_requirements_and_glossary
+    seminars:
+    - ard/seminar/2026-12-28 - Kick-off seminar.md
+    - ard/seminar/2027-01-01 - Seminar II.md
+    requirements: ard/requirements.yaml
+    glossary: ard/glossary.md
+    raw_pairs_available: false
+    raw_release: review_required
+    note: Дословная историческая переписка не реконструирована. Философская типология рабочего словаря требует дисциплинарной
+      проверки.
+  sources:
+    catalog: sources/catalog.yaml
+    policy: sources/README.md
+    dataset_manifests: data/manifests/README.md
+    bibliography: sources/bibliography/README.md
+    rights_gate: new_third_party_files_require_redistribution_rights
+    note: Сырые ранее полученные данные остаются локальными; указатели не гарантируют доступ байтов в любой среде.
+  infrastructure:
+    scientific_python_core: integrated_and_independently_reviewed
+    demo: original_reference_included
+    data_harmonization: directions.individual-interactions.cycles.harmonization_cycle
+    evidence_levels: A–E, common to both directions
+    published_research: planned_not_submitted
+    products: demo_only
+  publication:
+    intended_visibility: public
+    license: MIT
+    raw_ard_release: review_required
+  cross_direction_contract: docs/program/program-manifest.yaml
+directions:
+  individual-interactions:
+    status: active
+    program_version: '2.0'
+    registry: docs/program/worldview-hypernetwork-hypotheses-v2.0.yaml
+    historical_registry: docs/program/worldview-hypernetwork-hypotheses-v1.0.yaml
+    hypotheses: H01–H11
+    experiments: E01–E12
+    last_scientific_session: work/sessions/2027-01-01-team-goal.md
+    scientific_progress:
+      theory: new_revision_based_on_ARD_and_existing_results
+      synthetic: reproduced_in_documented_scope_with_open_limits
+      demographic_replication: C_partial_reproduction_original_fit_unresolved
+      empirical_data_integration: t04_pilot_inputs_staged
+      empirical_W_validation: not_started
+      historical_preflights: real_sources_reviewed_as_documented_in_cycles
+      publication: planned_not_submitted
+      conclusion: historical_hypotheses_not_established
+      review_note: Общая положительная оценка автора семинара не заменяет приёмку каждого результата; сохранить старые
+        статусы.
+    cycles:
+      synthetic_cycle:
+        target: v0.2-synthetic
+        status: ready_for_author_review
+        task: work/tasks/agent-session-team-v1.0.md
+        contract: docs/methodology/synthetic-v0.2-contract.md
+        coordination: work/tasks/TASK-WP0.md
+        baseline_commit: 9a192b6ae7ec5602a78dade300f97b596cb3b7f8
+        initial_experiment_commit: d0dc2504cee56a65c84514454af57e577b9129bf
+        final_experiment_commit: 04df705a16fd9033d33aabbb013806c1d2b9ab33
+        package_version: 0.2.0
+        report: docs/methodology/synthetic-v0.2-results.md
+        review: work/tasks/review-v0.2-synthetic.md
+        handoff: work/tasks/handoff-v0.2-synthetic.md
+        next: author_acceptance
+        checkpoints:
+          T01: review
+          T02: review
+          T03: review
+          WP4: accepted
+      e04_productivity_audit:
+        experiment: E04
+        evidence_level: A
+        status: exact_productivity_and_repetition_controls_reproduced
+        task: work/tasks/TASK-E04-COMBINATORIAL-PRODUCTIVITY.md
+        protocol: hypotheses/protocols/E04-productivity-v0.1.0.md
+        report: docs/methodology/e04-combinatorial-productivity.md
+        review: work/tasks/review-E04-productivity.md
+        next: dynamic_formation_and_reproduction_mechanisms_and_external_access_measure
+      e05_observation_order_audit:
+        experiment: E05
+        evidence_level: A
+        status: exact_control_reproduced
+        task: work/tasks/TASK-E05-OBSERVATION-ORDER.md
+        report: docs/methodology/e05-observation-order.md
+        auditor: tools/audit_e05_observation_order.py
+        transfer_task: work/tasks/TASK-E05-ARCHIVE-TRANSFER.md
+        transfer_protocol: hypotheses/protocols/E05-archive-transfer-v0.1.0.md
+        transfer_report: docs/methodology/e05-archive-transfer.md
+        transfer_review: work/tasks/review-E05-archive-transfer.md
+        transfer_status: reproduced_aggregate_forecast_sensitive_to_temporal_archive_profile
+        next: dating_error_and_archive_transfer_controls
+      pilot_data_cycle:
+        target: T04
+        status: ready_for_author_review
+        base_commit: 710ce1eda3c05025139462bf8e1cb61d23591545
+        task: work/tasks/TASK-T04.md
+        contract: docs/methodology/t04-pilot-ingest-contract.md
+        decision: docs/decisions/DEC-0008-t04-pilot-sources.md
+        sources:
+        - SRC-006
+        - SRC-008
+        verified_implementation: c72c67bb1c2a3842196f10c18fc0852ff3479e08
+        report: docs/methodology/t04-pilot-ingest-results.md
+        review: work/tasks/review-T04.md
+        review_verdict: accepted
+        handoff: work/tasks/handoff-T04.md
+        next_front: T05
+      harmonization_cycle:
+        target: T05
+        status: ready_for_author_review
+        task: work/tasks/TASK-T05.md
+        handoff: work/tasks/handoff-T05.md
+        review: work/tasks/review-T05.md
+        review_verdict: accepted
+        verified_implementation: b3d8258
+        source_input: work/tasks/handoff-T04.md
+        readiness_audit: tools/audit_t05_readiness.py
+        contract: docs/methodology/t05-harmonization-contract.md
+        decision: docs/decisions/DEC-0009-t05-pilot-harmonization.md
+        report: docs/methodology/t05-pilot-harmonization-results.md
+      replication_cycle:
+        target: T09
+        experiment: E02
+        status: results_ready_for_author_review
+        task: work/tasks/TASK-T09.md
+        handoff: work/tasks/handoff-T09-hyde.md
+        report: docs/methodology/e02-demographic-results.md
+        review: work/tasks/review-T09.md
+        review_verdict: reproduced_in_scope
+        verified_implementation: 55bbf83
+        primary_source: data/manifests/SRC-001-hyde33-utrecht.json
+        primary_source_run: experiments/runs/E02-HYDE33-utrecht
+        original_fit: source_sample_and_criterion_unresolved
+        second_source_readiness: docs/methodology/e02-second-reconstruction-readiness.md
+        published_edition_check: docs/methodology/e02-kapitza-edition-audit.md
+        later_forecast_task: work/tasks/TASK-E02-WPP2024-FORECAST.md
+        later_forecast_report: docs/methodology/e02-wpp2024-forecast-results.md
+        later_forecast_run: experiments/runs/E02-WPP2024-forecast
+      annotation_cycle:
+        target: T06
+        status: source_and_tooling_verified
+        task: work/tasks/TASK-T06.md
+        draft_codebook: docs/codebooks/t06-w-pilot-v0.1.0.md
+        report: docs/methodology/t06-etcsri-preflight.md
+        decision: docs/decisions/DEC-0011-t06-source-overlap.md
+        next_gate: qualified_independent_annotations_and_controlled_witness_lineage
+      regnal_readiness:
+        target: T05
+        status: lexical_coverage_audited
+        task: work/tasks/TASK-T05-REGNAL.md
+        handoff: work/tasks/handoff-T05-regnal-sources.md
+        condition: verify_oracc_suffixes_and_calendar_version_before_absolute_dates
+      source_family_cycle:
+        target: T07
+        status: source_family_pilot_verified
+        task: work/tasks/TASK-T07-FAMILIES.md
+        report: docs/methodology/t07-source-family-audit.md
+        condition: qualify_candidate_families_by_dating_lineage_and_W
+        regnal_anchor_audit: work/tasks/TASK-T07-REGNAL-ANCHORS.md
+        regnal_anchor_report: docs/methodology/t07-regnal-anchor-results.md
+        witness_editions_task: work/tasks/TASK-T07-WITNESS-EDITIONS.md
+        witness_editions_report: docs/methodology/t07-witness-editions.md
+        witness_editions_status: reproduced_sensitive_to_physical_genre_and_unresolved_dates
+      synthetic_clock_cycle:
+        experiment: E08
+        evidence_level: B
+        status: ready_for_author_review
+        task: work/tasks/TASK-E08-B.md
+        protocol: hypotheses/protocols/E08-v1.0.0.yaml
+        report: docs/methodology/e08-synthetic-results.md
+        review: work/tasks/review-E08-B.md
+        verified_implementation: c9d4dc1
+        change_points_protocol: hypotheses/protocols/E08-B-change-points-v0.1.0.md
+        change_points_review: work/tasks/review-E08-B-change-points.md
+        change_points_status: reproduced
+        historical_stage: requires_independent_W_lineage_and_dating
+      memory_cycle:
+        experiment: E07
+        evidence_level: B
+        status: ready_for_author_review
+        task: work/tasks/TASK-E07-B.md
+        source_preflight: work/tasks/TASK-E07-PREFLIGHT.md
+        protocol: hypotheses/protocols/E07-v1.0.0.yaml
+        report: docs/methodology/e07-synthetic-results.md
+        review: work/tasks/review-E07-B.md
+        verified_implementation: 349a201
+        historical_stage: requires_dated_access_transmission_and_independent_W
+      radiation_cycle:
+        experiment: E06
+        evidence_level: B
+        status: reproduced_with_limitation_ready_for_author_review
+        task: work/tasks/TASK-E06-PILOT.md
+        protocol: hypotheses/protocols/E06-v1.0.0.yaml
+        decision: docs/decisions/DEC-0013-e06-synthetic-branches.md
+        verified_implementation: f03a6ee
+        report: docs/methodology/e06-synthetic-results.md
+        review: work/tasks/review-E06-B.md
+        limitation: saturation_not_distinguished_from_log_lag
+      crisis_cycle:
+        experiment: E10
+        evidence_level: B
+        status: reproduced_with_limitations_ready_for_author_review
+        task: work/tasks/TASK-E10-B.md
+        protocol: hypotheses/protocols/E10-v1.0.0.yaml
+        decision: docs/decisions/DEC-0014-e10-synthetic-disruption.md
+        verified_implementation: a74e586
+        report: docs/methodology/e10-synthetic-results.md
+        review: work/tasks/review-E10-B.md
+        limitation: two_memory_and_loss_contrasts_inconclusive
+        settlement_readiness_audit: work/tasks/TASK-E10-SITES.md
+        settlement_readiness_report: docs/methodology/e10-south-levant-readiness.md
+      agent_observation_cycle:
+        experiment: E11
+        evidence_level: B
+        status: observation_component_reproduced_ready_for_author_review
+        task: work/tasks/TASK-E11-OBSERVATION.md
+        protocol: hypotheses/protocols/E11-observation-v0.1.0.yaml
+        decision: docs/decisions/DEC-0015-e11-two-source-observation.md
+        verified_implementation: 640d7f6
+        report: docs/methodology/e11-observation-results.md
+        next: agent_dynamics_and_observation_errors
+      e11_mechanism_trace_cycle:
+        experiment: E11
+        evidence_level: B
+        status: mechanism_trace_reproduced_ready_for_author_review
+        task: work/tasks/TASK-E11-MECHANISM-TRACE.md
+        protocol: hypotheses/protocols/E11-mechanism-trace-v0.2.0.yaml
+        decision: docs/decisions/DEC-0017-e11-mechanism-trace.md
+        verified_implementation: 23597f8
+        report: docs/methodology/e11-mechanism-trace-results.md
+      e11_regional_mechanisms_cycle:
+        experiment: E11
+        evidence_level: B
+        status: reproduced_with_limitations_ready_for_author_review
+        task: work/tasks/TASK-E11-REGIONAL-MECHANISMS.md
+        protocol: hypotheses/protocols/E11-regional-mechanisms-v0.3.0.yaml
+        decision: docs/decisions/DEC-0018-e11-regional-mechanisms.md
+        verified_implementation: da27a1b
+        report: docs/methodology/e11-regional-mechanisms-results.md
+        review: work/tasks/review-E11-regional-mechanisms.md
+        limitation: two_null_cochange_equivalence_tests_inconclusive
+      e11_attrition_cycle:
+        experiment: E11
+        evidence_level: B
+        status: reproduced_ready_for_author_review
+        task: work/tasks/TASK-E11-ATTRITION.md
+        protocol: hypotheses/protocols/E11-attrition-v0.4.0.yaml
+        decision: docs/decisions/DEC-0019-e11-attrition.md
+        verified_implementation: 3fcd404
+        report: docs/methodology/e11-attrition-results.md
+        review: work/tasks/review-E11-attrition.md
+        next: population_turnover_endogenous_roles_and_contact_budget
+        turnover_exact_control: work/tasks/TASK-E11-TURNOVER-READINESS.md
+      e11_turnover_cycle:
+        experiment: E11
+        evidence_level: B
+        status: reproduced_ready_for_author_review
+        task: work/tasks/TASK-E11-TURNOVER.md
+        protocol: hypotheses/protocols/E11-turnover-v0.5.0.yaml
+        decision: docs/decisions/DEC-0020-e11-turnover.md
+        verified_implementation: 15e3d45
+        report: docs/methodology/e11-turnover-results.md
+        review: work/tasks/review-E11-turnover.md
+        exact_visibility_control: work/tasks/TASK-E11-ID-LINK-READINESS.md
+        next: independently_calibrated_id_linkage_and_endogenous_agent_dynamics
+      e11_linkage_cycle:
+        experiment: E11
+        evidence_level: B
+        status: reproduced_ready_for_author_review
+        task: work/tasks/TASK-E11-LINKAGE-ERRORS.md
+        protocol: hypotheses/protocols/E11-linkage-v0.6.0.yaml
+        decision: docs/decisions/DEC-0021-e11-linkage-errors.md
+        verified_implementation: 02514b9
+        report: docs/methodology/e11-linkage-results.md
+        review: work/tasks/review-E11-linkage.md
+        next: internal_identification_and_dependence_of_candidate_errors
+      e11_candidate_calibration_audit:
+        experiment: E11
+        evidence_level: A
+        status: exact_controls_and_selected_calibration_cells_reproduced
+        task: work/tasks/TASK-E11-CANDIDATE-CALIBRATION.md
+        protocol: hypotheses/protocols/E11-candidate-calibration-v0.1.0.md
+        report: docs/methodology/e11-candidate-calibration.md
+        review: work/tasks/review-E11-candidate-calibration.md
+        limitation: one_uncertain_calibration_parameter_and_known_population_frequency
+      e11_alternate_support_audit:
+        experiment: E11
+        evidence_level: A
+        status: alternative_support_and_archive_blind_interval_reproduced
+        task: work/tasks/TASK-E11-ALTERNATE-SUPPORT.md
+        protocol: hypotheses/protocols/E11-alternate-support-v0.1.0.md
+        report: docs/methodology/e11-alternate-support.md
+        review: work/tasks/review-E11-alternate-support.md
+        limitation: exogenous_support_and_synthetic_activity
+      intermediate_maximum_cycle:
+        experiment: E12
+        evidence_level: B
+        status: ready_for_author_review
+        task: work/tasks/TASK-E12-B.md
+        protocol: hypotheses/protocols/E12-v1.0.0.yaml
+        decision: docs/decisions/DEC-0016-e12-interior-maximum.md
+        verified_implementation: 4e1dfad
+        report: docs/methodology/e12-synthetic-results.md
+      dataset_discovery:
+        status: ready_for_author_review
+        task: work/tasks/TASK-DATENO.md
+        report: docs/methodology/dateno-research-datasets.md
+        tool: tools/dateno_search.py
+        credential_template: .env.example
+        api_tier: free_200_day_500_month
+        condition: author_review_and_publisher_license_check_before_download
+      spatial_readiness_cycle:
+        experiment: E09
+        status: spatial_preflight_reproduced_ready_for_author_review
+        task: work/tasks/TASK-E09-SPATIAL-READINESS.md
+        report: docs/methodology/e09-south-levant-grid-readiness.md
+        verified_implementation: 77ddd16
+        input_manifest: data/manifests/E10-south-levant-2025.json
+        footprints_report: docs/methodology/e09-south-levant-footprints.md
+        footprint_manifest: data/manifests/E09-south-levant-survey-footprints.json
+        sources_task: work/tasks/TASK-E09-SURVEY-DEPENDENCE.md
+        sources_report: docs/methodology/e09-south-levant-survey-dependence.md
+        sources_verified_implementation: cfc2488
+        sources_limitation: all_pooled_cells_connected_by_known_lineage
+        condition: geographic_support_preflight_only
+        religion_source_task: work/tasks/TASK-E09-SCCSR-READINESS.md
+        religion_source_report: docs/methodology/e09-sccsr-readiness.md
+        religion_source_manifest: data/manifests/E09-sccsr.json
+        religion_source_limitation: no_fully_contained_answer_interval_and_no_verified_witness_link
+        merneptah_witness_audit: work/tasks/TASK-E09-MERNEPTAH-WITNESSES.md
+        merneptah_genre_report: docs/methodology/e09-merneptah-genre-control.md
+        merneptah_genre_status: genre_control_prepared_local_W_and_J_unavailable
+        aphek_relations_task: work/tasks/TASK-E09-APHEK-RELATIONS.md
+        aphek_relations_report: docs/methodology/e09-aphek-relations.md
+        aphek_relations_status: specific_reported_operation_unconfirmed_no_coverage_denominator
+        ceramic_provenance_task: work/tasks/TASK-E09-CERAMIC-PROVENANCE.md
+        ceramic_provenance_report: docs/methodology/e09-ceramic-provenance.md
+        ceramic_provenance_status: beth_shean_phase_evidence_without_survey_denominator
+        bonn_naa_task: work/tasks/TASK-E09-BONN-NAA.md
+        bonn_naa_report: docs/methodology/e09-bonn-naa-lineage.md
+        bonn_naa_manifest: data/manifests/E09-bonn-naa.json
+        bonn_naa_status: independently_reproduced_measurement_overlap_and_partial_print_crosswalk
+        bonn_northern_manifest: data/manifests/E09-bonn-naa-northern.json
+        bonn_northern_report: docs/methodology/e09-bonn-naa-northern.md
+        bonn_northern_status: identical_payload_across_182_249_needs_target_phase_crosswalk
+        spatial_cores_task: work/tasks/TASK-E09-SPATIAL-CORES.md
+        spatial_cores_report: docs/methodology/e09-spatial-cores.md
+        spatial_cores_review: work/tasks/review-E09-spatial-cores.md
+        spatial_cores_status: no_label_disjoint_pooled_cores_even_after_buffering
+        bonn_northern_next: crosswalk_9_LH_IIIB2-C_and_separate_3_LH_IIIC_to_lab_context_not_CypH_group; 183_printed_vs_189_rows
+        session: work/sessions/2027-01-01-team-goal.md
+    next_fronts:
+    - priority: P0
+      ref: T06/T07
+      task: work/tasks/TASK-T06.md
+      related:
+      - work/tasks/TASK-T07-FAMILIES.md
+      - work/tasks/TASK-T07-WITNESS-EDITIONS.md
+      - work/tasks/TASK-T05-REGNAL.md
+      status: conditional
+      action: Независимые квалифицированные аннотации W, физические носители, датировка, допустимые семьи. Не подменять
+        экспертную аннотацию.
+    - priority: P0
+      ref: E09
+      task: work/tasks/TASK-E09-BONN-NAA.md
+      related:
+      - work/tasks/TASK-E09-APHEK-RELATIONS.md
+      - work/tasks/TASK-E09-MERNEPTAH-WITNESSES.md
+      - work/tasks/TASK-E09-SPATIAL-CORES.md
+      status: ready_for_assignment
+      action: Уточнить 9+3 поздних типологических проб относительно 183/189 и реальных контекстов; проверить независимые
+        опоры, не превращать химическую группу в фазу.
+    - priority: P0
+      ref: E09/E10
+      task: work/tasks/TASK-E09-SCCSR-READINESS.md
+      related:
+      - work/tasks/TASK-E10-SITES.md
+      - work/tasks/TASK-E09-CERAMIC-PROVENANCE.md
+      status: conditional
+      action: Узкие наблюдаемые исторические J/W, независимый знаменатель и источник; отсутствующее не импутировать.
+        Первый D-тест только по допуску.
+    - priority: P1
+      ref: E02
+      task: work/tasks/TASK-T09.md
+      status: ready_for_assignment
+      action: Уточнить исходный ряд и критерий fit; второй ряд при доступе байтов; сравнение фиксированных кривых. Обмен
+        с II/M03 по контракту, не блокировать I.
+    - priority: P1
+      ref: E04
+      task: work/tasks/TASK-E04-COMBINATORIAL-PRODUCTIVITY.md
+      status: ready_for_assignment
+      action: Динамическое порождение/повторение/воспроизводство и независимая оценка продуктивности с бюджетом.
+    - priority: P1
+      ref: E05
+      task: work/tasks/TASK-E05-ARCHIVE-TRANSFER.md
+      status: ready_for_assignment
+      action: Новый frozen точный контроль ошибок порядка дат/профиля архива; использовать результаты 01.01 без повторного
+        запуска.
+    - priority: P1
+      ref: E11
+      task: work/tasks/TASK-E11-CANDIDATE-CALIBRATION.md
+      related:
+      - work/tasks/TASK-E11-ALTERNATE-SUPPORT.md
+      - work/tasks/TASK-E11-LINKAGE-ERRORS.md
+      status: ready_for_assignment
+      action: Неизвестные ошибки кандидатов и общий архивный режим; эндогенная опора, rotation, независимая проверка
+        W.
+    - priority: P1
+      ref: P1/P2/P3
+      task: null
+      status: proposed
+      action: Поставить методологический публикационный пакет A/B/C по уже полученным отчётам, не заявлять D.
+    - priority: P1
+      ref: E08
+      task: work/tasks/TASK-E08-B.md
+      status: conditional
+      action: Первичный реальный прогноз после допуска W/J/lineage; независимость и фиксированная шкала.
+    - priority: P2
+      ref: E06/E07/E10/E12
+      task: null
+      status: conditional
+      action: Сохраняются открытые контроли и исторические входы согласно cycles, не ждать II.
+  multilevel-interactions:
+    status: active
+    program_version: '1.0'
+    registry: docs/program/worldview-hypernetwork-multilevel-hypotheses-v1.0.yaml
+    hypotheses: H12–H16
+    experiments: E13–E17
+    scientific_progress:
+      theory: program_defined_proposed_hypotheses
+      analytical: not_started
+      synthetic: not_started
+      empirical_validation: not_started
+      published_research: planned_not_submitted
+      note: Формулы программы — кандидаты/эталоны для проверки, нет новых выполненных прогонов.
+    next_fronts:
+    - priority: P0
+      ref: E13
+      task: work/tasks/TASK-M01.md
+      status: ready_for_assignment
+      action: Аналитические эталоны, коллективная агентность, перекрывающиеся членства и редукция при одинаковом N и
+        J.
+    - priority: P0
+      ref: E14
+      task: work/tasks/TASK-M02.md
+      status: ready_for_assignment
+      action: Сверка определений Гумилёва, операциональные критерии коллективов и модель рождения/преемственности/утраты.
+    - priority: P0
+      ref: E15
+      task: work/tasks/TASK-M03.md
+      status: ready_for_assignment
+      action: Минимальный демографический дизайн, независимый организационный параметр, коллинеарность; синтетика и E02,
+        не ждать ABM.
+    - priority: P1
+      ref: E13/E14/E15/E16/E17
+      task: work/tasks/TASK-M04.md
+      status: ready_for_assignment
+      action: Квалифицировать источники организационных отношений/мер, повторно использовать T04–T07 и E09.
+    - priority: P1
+      ref: E16
+      task: work/tasks/TASK-M05.md
+      status: conditional
+      depends_on:
+      - M01
+      - M02
+      action: Сравнить новые формы и воспроизводство W при одной индивидуальной активности; D отдельно по M04 и T06/W.
+    - priority: P1
+      ref: E17
+      task: work/tasks/TASK-M06.md
+      status: conditional
+      depends_on:
+      - M01
+      - M03
+      - M04
+      action: Агрегирование, сетевые часы и переносимость, независимые блоки; не предполагать фрактальность.
+routing:
+  rule: Выбирать готовый научный рубеж по направлению и зависимостям. Не закрывать I ради II, не ждать завершения одного
+    для начала другого. Общие входы переиспользовать по ссылке и версии.
+  task_fields:
+  - direction
+  - program_version
+  - ard_refs
+  - H/E
+  - dependencies
+  - outputs
+  - acceptance
+note: Не объявлять выполненным новый эксперимент из-за оформления программы. Приоритеты обновлены явным решением автора;
+  историческая проверка W не завершена.

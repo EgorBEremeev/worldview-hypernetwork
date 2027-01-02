@@ -1,5 +1,8 @@
 # Exx — <versioned protocol>
 
+- Direction / program version / registry path: <from docs/program/program-manifest.yaml>
+- ARD refs: <ARD-xxx>
+
 - Hypothesis: Hxx
 - Evidence level: A | B | C | D | E
 - Status: proposed

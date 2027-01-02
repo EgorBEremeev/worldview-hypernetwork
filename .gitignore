@@ -43,3 +43,6 @@ conversations*.json
 
 # local research worktrees
 /.worktrees/
+
+# source research downloads and restricted local copies
+/sources/local/

@@ -1,0 +1,329 @@
+schema_version: '1.0'
+as_of: '2027-01-02'
+status: working
+entries:
+- id: BIB-KAPITZA-1992
+  kind: bibliography
+  title: С. П. Капица — статья 1992 года, Math-Net mm2087
+  year: 1992
+  uri: https://www.mathnet.ru/rus/mm2087
+  doi: null
+  family: KAPITZA-MODELS
+  directions: &id001
+  - individual-interactions
+  - multilevel-interactions
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - табл. 1; с. 68–69, табл. 3, с. 72
+  report: docs/methodology/e02-kapitza-edition-audit.md
+  scope: E02 / E15, опубликованные параметры
+  limits: Исходный PDF не получен при проверке, точная функция потерь не установлена.
+- id: BIB-KAPITZA-1996
+  kind: bibliography
+  title: С. П. Капица. Феноменологическая теория роста населения Земли. УФН 166(1), 63–80
+  year: 1996
+  uri: https://ufn.ru/ru/articles/1996/1/c/
+  doi: 10.3367/UFNr.0166.199601c.0063
+  family: KAPITZA-MODELS
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - §3, с. 67–68; табл. 2, табл. 3, с. 71; формула (6)
+  report: docs/methodology/e02-kapitza-edition-audit.md
+  scope: E02 / E15, вариант III
+  limits: Неизвестны полный ряд подгонки и критерий; несогласованная строка не эталон повторного расчёта.
+  artifact:
+    path: sources/bibliography/files/r961c.pdf
+    sha256: 566bbfb5a9eb07507b62cf1a45c9df10b38250b39b453579322f18ff9204b5bc
+    size_bytes: 441343
+    origin: already_tracked_user_file_at_9789e48
+    release_policy: exclude_pending_rights_review
+- id: BIB-KAPITZA-1999
+  kind: bibliography
+  title: С. П. Капица — монография 1999 года
+  year: 1999
+  uri: https://www.demoscope.ru/weekly/knigi/kapica/kapica.pdf
+  doi: null
+  family: KAPITZA-MODELS
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - с. 105–108
+  report: docs/methodology/e02-kapitza-edition-audit.md
+  scope: E02/E15, происхождение оценок
+  limits: Проверенные страницы не восстанавливают выборку III.
+- id: BIB-KAPITZA-2009
+  kind: bibliography
+  title: С. П. Капица — очерк 2009, специальный выпуск Никитского клуба
+  year: 2009
+  uri: https://nikitskyclub.ru/wp-content/uploads/2015/02/%D0%A1%D0%BF%D0%B5%D1%86%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA-2.pdf
+  doi: null
+  family: KAPITZA-MODELS
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - с. 106, формула (5)
+  report: docs/methodology/e02-kapitza-edition-audit.md
+  scope: E02/E15, поздние параметры
+  limits: Отдельная версия параметров, не новая независимая демографическая выборка.
+- id: BIB-KAPITZA-2010
+  kind: bibliography
+  title: С. П. Капица — УФН 180(12), 1337 и далее
+  year: 2010
+  uri: https://doi.org/10.3367/UFNr.0180.201012g.1337
+  doi: 10.3367/UFNr.0180.201012g.1337
+  family: KAPITZA-MODELS
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - с. 1340, (3)–(4)
+  report: docs/methodology/e02-kapitza-edition-audit.md
+  scope: E02/E15, поздняя кривая
+  limits: Десятилетнее усреднение на рисунке не ежегодная траектория.
+- id: BIB-BIRABEN-1979
+  kind: bibliography
+  title: J.-N. Biraben — исторические оценки населения, 1979
+  year: 1979
+  uri: https://www.persee.fr/doc/pop_0032-4663_1979_num_34_1_18032
+  doi: null
+  family: HISTORICAL-DEMOGRAPHY-BIRABEN
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - табл. 2
+  report: docs/methodology/e02-kapitza-edition-audit.md
+  scope: E02/E15, исторический ряд
+  limits: Пересечение с использованными Капицей ориентирами; не независимая калибровка.
+- id: BIB-GUMILEV-ETHNOGENESIS
+  kind: bibliography
+  title: Л. Н. Гумилёв. Этногенез и биосфера Земли (издание уточнить)
+  year: null
+  uri: null
+  doi: null
+  family: GUMILEV-PRIMARY
+  directions: *id001
+  status: discovered
+  rights: unknown_no_redistribution_assumed
+  locators: []
+  report: null
+  scope: H13/E14, определения консорций/конвиксий
+  limits: Кандидат; точное издание, страницы, доступ и термины предстоит проверить.
+- id: BIB-GUMILEV-ETHNOSPHERE
+  kind: bibliography
+  title: Л. Н. Гумилёв. Этносфера (издание уточнить)
+  year: null
+  uri: null
+  doi: null
+  family: GUMILEV-PRIMARY
+  directions: *id001
+  status: discovered
+  rights: unknown_no_redistribution_assumed
+  locators: []
+  report: null
+  scope: H13/E14, структура этнических систем
+  limits: Кандидат; не утверждать содержание/биофизические механизмы без первичной сверки.
+- id: BIB-MERNEPTAH-PETRIE
+  kind: bibliography
+  title: W. M. F. Petrie — Six Temples at Thebes
+  year: 1897
+  uri: https://petrieproject.com/book/six-temples-at-thebes
+  doi: null
+  family: MERNEPTAH-ROYAL-TEXT
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - гл. IX §48, табл. XIII–XIV
+  report: docs/methodology/e09-merneptah-genre-control.md
+  scope: E09/E16, царский текст, физический носитель
+  limits: Редакции одного носителя; не местное самосознание.
+- id: BIB-MERNEPTAH-TLA
+  kind: bibliography
+  title: Thesaurus Linguae Aegyptiae — текст SG4OCAT46JE7JCSYOJBHP33Y3A
+  year: null
+  uri: https://tla.digital/text/SG4OCAT46JE7JCSYOJBHP33Y3A/sentences
+  doi: null
+  family: MERNEPTAH-ROYAL-TEXT
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - первое предложение, датирование
+  report: docs/methodology/e09-merneptah-genre-control.md
+  scope: E09/E16, чтение датировки
+  limits: Прямой просмотр был недоступен, использованы индексированные сведения; независимость с Петри отсутствует.
+- id: BIB-MERNEPTAH-KUENTZ
+  kind: bibliography
+  title: C. Kuentz — Карнакский дублет, BIFAO 21
+  year: 1923
+  uri: https://www.persee.fr/doc/bifao_0255-0962_1923_num_21_1_1794
+  doi: null
+  family: MERNEPTAH-ROYAL-TEXT
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - с. 113–117, строка 38
+  report: docs/methodology/e09-merneptah-genre-control.md
+  scope: E09/E16, второй носитель
+  limits: Та же текстовая семья; в требуемом месте утрата.
+- id: BIB-APHEK-GOREN-2006
+  kind: bibliography
+  title: Goren и др. (2006) — анализ клинописных табличек Афека
+  year: 2006
+  uri: https://austriaca.at/0xc1aa5572%200x0016e78e.pdf
+  doi: null
+  family: APHEK-RESIDENCE
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - с. 161, 164–169, табл. 1
+  report: docs/methodology/e09-aphek-relations.md
+  scope: E09/E16, Aphek 7 и другие носители
+  limits: Заявленная доставка не исполнение; возможны копия/учебная модель.
+- id: BIB-APHEK-HOROWITZ-2006
+  kind: bibliography
+  title: Horowitz, Oshima, Sanders (2006) — каталог клинописных текстов
+  year: 2006
+  uri: https://www.eisenbrauns.org/books/titles/978-1-57506-791-9.html
+  doi: null
+  family: APHEK-RESIDENCE
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - № Aphek 7, с. 35–38
+  report: docs/methodology/e09-aphek-relations.md
+  scope: E09/E16, текст, идентичность носителя
+  limits: Не независимая аттестация того же события.
+- id: BIB-ZUCKERMAN-2010
+  kind: bibliography
+  title: Zuckerman и др. (2010), археометрическое исследование
+  year: 2010
+  uri: https://doi.org/10.1016/j.jas.2009.10.005
+  doi: 10.1016/j.jas.2009.10.005
+  family: BONN-NAA
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators:
+  - с. 410–412, табл. 1–2
+  report: docs/methodology/e09-bonn-naa-northern.md
+  scope: E09/E16, стратиграфический допуск
+  limits: 183 пробы статьи не 189 строк; 9 IIIB2–C и 3 IIIC отдельно; химическая группа не фаза.
+- id: BIB-ZUCKERMAN-2020
+  kind: bibliography
+  title: Zuckerman и др. (2020), отдельная публикация
+  year: 2020
+  uri: https://doi.org/10.1553/AEUNDL30S569
+  doi: 10.1553/AEUNDL30S569
+  family: BONN-NAA
+  directions: *id001
+  status: verified_in_existing_report
+  rights: unknown_no_redistribution_assumed
+  locators: []
+  report: docs/methodology/e09-bonn-naa-northern.md
+  scope: E09, общий лабораторный снимок 182/249
+  limits: Не считать два индекса двумя независимыми файловыми наборами.
+- id: SRC-E02-WPP-2024
+  kind: dataset_manifest
+  title: World Population Prospects 2024, Online Edition
+  manifest: data/manifests/E02-wpp2024.json
+  directions: *id001
+  family: UN-WPP2024
+  status: manifested_existing
+  rights: see_canonical_manifest
+  scope: see linked manifest and source report
+  limits: See manifest and specific source audit; metadata presence not empirical qualification.
+- id: SRC-E09-BONN-NAA-NORTHERN
+  kind: dataset_manifest
+  title: Bonn Archaeometry Database, HISKP, University of Bonn
+  manifest: data/manifests/E09-bonn-naa-northern.json
+  directions: *id001
+  family: BONN-NAA
+  status: manifested_existing
+  rights: see_canonical_manifest
+  scope: E09 / H08 / T07
+  limits: See manifest and specific source audit; metadata presence not empirical qualification.
+- id: SRC-E09-BONN-NAA
+  kind: dataset_manifest
+  title: Bonn Archaeometry Database, HISKP, University of Bonn
+  manifest: data/manifests/E09-bonn-naa.json
+  directions: *id001
+  family: BONN-NAA
+  status: manifested_existing
+  rights: see_canonical_manifest
+  scope: E09 / H08 / T07
+  limits: See manifest and specific source audit; metadata presence not empirical qualification.
+- id: SRC-E09-SCCSR
+  kind: dataset_manifest
+  title: Standard Cross-Cultural Sample of Religion, curated DRH exports
+  manifest: data/manifests/E09-sccsr.json
+  directions: *id001
+  family: SCCSR
+  status: manifested_existing
+  rights: see_canonical_manifest
+  scope: see linked manifest and source report
+  limits: See manifest and specific source audit; metadata presence not empirical qualification.
+- id: SRC-E09-SLV-SURVEY-2025
+  kind: dataset_manifest
+  title: 'From Villages to Empires: Archaeological Settlements of the South Levant from the Chalcolithic to the
+    Byzantine Period'
+  manifest: data/manifests/E09-south-levant-survey-footprints.json
+  directions: *id001
+  family: SLV-2025
+  status: manifested_existing
+  rights: see_canonical_manifest
+  scope: see linked manifest and source report
+  limits: See manifest and specific source audit; metadata presence not empirical qualification.
+- id: SRC-E10-SLV-2025
+  kind: dataset_manifest
+  title: 'From Villages to Empires: Archaeological Settlements of the South Levant from the Chalcolithic to the
+    Byzantine Period'
+  manifest: data/manifests/E10-south-levant-2025.json
+  directions: *id001
+  family: SLV-2025
+  status: manifested_existing
+  rights: see_canonical_manifest
+  scope: see linked manifest and source report
+  limits: See manifest and specific source audit; metadata presence not empirical qualification.
+- id: SRC-001
+  kind: dataset_manifest
+  title: History Database of the Global Environment
+  manifest: data/manifests/SRC-001-hyde33-utrecht.json
+  directions: *id001
+  family: HYDE33
+  status: manifested_existing
+  rights: see_canonical_manifest
+  scope: protocol
+  limits: See manifest and specific source audit; metadata presence not empirical qualification.
+- id: SRC-006
+  kind: dataset_manifest
+  title: Pleiades gazetteer of ancient places
+  manifest: data/manifests/SRC-006-pleiades.yaml
+  directions: *id001
+  family: PLEIADES
+  status: manifested_existing
+  rights: see_canonical_manifest
+  scope:
+  - geographic_reference
+  - toponymic_reference
+  limits: See manifest and specific source audit; metadata presence not empirical qualification.
+- id: SRC-008
+  kind: dataset_manifest
+  title: Open Richly Annotated Cuneiform Corpus, ePSD2 admin/ur3 catalogue
+  manifest: data/manifests/SRC-008-oracc.yaml
+  directions: *id001
+  family: ORACC
+  status: manifested_existing
+  rights: see_canonical_manifest
+  scope:
+  - Документированность административного каталога и кандидаты для проверки свидетельств об отношениях.
+  limits: See manifest and specific source audit; metadata presence not empirical qualification.
